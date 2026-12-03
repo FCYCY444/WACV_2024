@@ -1,0 +1,6 @@
+Original source: https://github.com/VinAIResearch/LP-OVOD
+Resolved source: https://github.com/VinAIResearch/LP-OVOD
+Imported upstream SHA: 133d26a89f28be068f75d46c0b750554b249ca64
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
