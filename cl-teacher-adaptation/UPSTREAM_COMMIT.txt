@@ -1,0 +1,6 @@
+Original source: https://github.com/fszatkowski/cl-teacher-adaptation
+Resolved source: https://github.com/fszatkowski/cl-teacher-adaptation
+Imported upstream SHA: 1383e7aab6d4df8aab8655d0c5841a99bc4fd628
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
