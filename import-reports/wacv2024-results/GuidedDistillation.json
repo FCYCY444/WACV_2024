@@ -1,0 +1,786 @@
+{
+  "folder": "GuidedDistillation",
+  "repo": "facebookresearch/GuidedDistillation",
+  "resolved_repo": "facebookresearch/GuidedDistillation",
+  "status": "imported",
+  "upstream_commit": "b48f2a81578a763a93464daf3b1b1b69137edfae",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "e9d8c8ef8af934ffd552ce898c389abeb659c15e4663b8f43b2f68d83d44c269",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-4.0",
+  "source_file_count": 127,
+  "code_file_count": 88,
+  "source_bytes": 9314468,
+  "example_file": "launch_net.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "9489d9d2af7ea4b9a4492e924408acb6d36e49e3",
+      "mode": "100755",
+      "bytes": 646
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha": "cf9dc244896688c330dba81d06f2cfc5568d7aea",
+      "mode": "100755",
+      "bytes": 3536
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "15a42df716beb1f01e6d6d4e46d054ac5778269c",
+      "mode": "100755",
+      "bytes": 1639
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a115f899f8d09ef3b1def4a16c7bae1a0bd50fbe",
+      "mode": "100644",
+      "bytes": 19334
+    },
+    {
+      "path": "README.md",
+      "sha": "192dffd413e6861b1f23214b9c4f673818b23a67",
+      "mode": "100644",
+      "bytes": 5418
+    },
+    {
+      "path": "cog.yaml",
+      "sha": "4476c3a61c8892d22f85ac27bc0a0f4cf76ab04a",
+      "mode": "100755",
+      "bytes": 907
+    },
+    {
+      "path": "config/__init__.py",
+      "sha": "a5bed7232c65a514d2f9e9e1d2683184bb45b513",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "config/add_cfg.py",
+      "sha": "b6236d20bffccf1e2a13cd19de1d18b3329385ca",
+      "mode": "100644",
+      "bytes": 746
+    },
+    {
+      "path": "config/config.py",
+      "sha": "5ab0cb386638f9f771faad1a83b5ada4e447a2bc",
+      "mode": "100644",
+      "bytes": 9434
+    },
+    {
+      "path": "config/defaults.py",
+      "sha": "0ea9200725d22169aaec6e918fc159f4e7941a2d",
+      "mode": "100644",
+      "bytes": 30185
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/Base-Cityscapes-InstanceSegmentation.yaml",
+      "sha": "28833e72e7173a12f1fd0dc352d18c15b5a996c8",
+      "mode": "100755",
+      "bytes": 1542
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/deit/maskformer2_deit_base_b14_bs16_90k.yaml",
+      "sha": "594df3351c3b60909a0bcef8160bf42d8a4fbc43",
+      "mode": "100644",
+      "bytes": 373
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/dinov2/maskformer2_dinov2_b14_bs16_90k.yaml",
+      "sha": "460984b0f2d54d70fab36c7240e259dfe6125705",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/dinov2/maskformer2_dinov2_l14_bs16_90k.yaml",
+      "sha": "28ed249c999df429c67a6dc1740abd34d495ae7e",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/maskformer2_R101_bs16_90k.yaml",
+      "sha": "1eb38dacd50b7217118211c757eed7ed8975cad5",
+      "mode": "100755",
+      "bytes": 293
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/maskformer2_R50_bs16_90k.yaml",
+      "sha": "16b215bf269b54991c36edb8184f0824dd44f3b9",
+      "mode": "100755",
+      "bytes": 1261
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/swin/maskformer2_swin_base_IN21k_384_bs16_90k.yaml",
+      "sha": "2956571482f8badb00eaccdb1c58fcba9417a5ae",
+      "mode": "100755",
+      "bytes": 411
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/swin/maskformer2_swin_large_IN21k_384_bs16_90k.yaml",
+      "sha": "72860d91f53ac1de36626624250f5753488834ac",
+      "mode": "100755",
+      "bytes": 456
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/swin/maskformer2_swin_small_bs16_90k.yaml",
+      "sha": "156ef9e1f57cfbccb5132a2877509dbd15366b7f",
+      "mode": "100755",
+      "bytes": 378
+    },
+    {
+      "path": "configs/cityscapes/instance-segmentation/swin/maskformer2_swin_tiny_bs16_90k.yaml",
+      "sha": "0c56e2cc5287461bda7982f9b94a2f5a5a081dd4",
+      "mode": "100755",
+      "bytes": 376
+    },
+    {
+      "path": "configs/coco/instance-segmentation/Base-COCO-InstanceSegmentation.yaml",
+      "sha": "98943d9cca85e7445e8fe4c8725e7749a3b0422e",
+      "mode": "100755",
+      "bytes": 1056
+    },
+    {
+      "path": "configs/coco/instance-segmentation/deit/maskformer2_deit_base_bs16_50ep.yaml",
+      "sha": "7d72a18ac0f83bebc63f634633811c543def7025",
+      "mode": "100644",
+      "bytes": 374
+    },
+    {
+      "path": "configs/coco/instance-segmentation/dinov2/maskformer2_dinov2_base_bs16_50ep.yaml",
+      "sha": "b62273fd92b73187bee5c831c953a0f99490103a",
+      "mode": "100644",
+      "bytes": 376
+    },
+    {
+      "path": "configs/coco/instance-segmentation/dinov2/maskformer2_dinov2_large_bs16_50ep.yaml",
+      "sha": "d1bc94110e08aacb3bab5a309b73141ac6c67e38",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "configs/coco/instance-segmentation/dinov2/maskformer2_vit_large_bs16_50ep.yaml",
+      "sha": "fbecc8158b372da2e7fde98f3ddf77f1214dfd86",
+      "mode": "100644",
+      "bytes": 374
+    },
+    {
+      "path": "configs/coco/instance-segmentation/maskformer2_R101_bs16_50ep.yaml",
+      "sha": "77defd0023c63146d2c295c39fcbdca2d809e43d",
+      "mode": "100755",
+      "bytes": 296
+    },
+    {
+      "path": "configs/coco/instance-segmentation/maskformer2_R50_bs16_50ep.yaml",
+      "sha": "4b9e76e32a68a58ad847da991890785d6792d9a5",
+      "mode": "100755",
+      "bytes": 1256
+    },
+    {
+      "path": "configs/coco/instance-segmentation/swin/maskformer2_swin_base_384_bs16_50ep.yaml",
+      "sha": "473299948005414679b15d7e720f39c1afea87e7",
+      "mode": "100755",
+      "bytes": 408
+    },
+    {
+      "path": "configs/coco/instance-segmentation/swin/maskformer2_swin_base_IN21k_384_bs16_50ep.yaml",
+      "sha": "5dde9602fc5f935bb127a6775247293fad4dadf2",
+      "mode": "100755",
+      "bytes": 412
+    },
+    {
+      "path": "configs/coco/instance-segmentation/swin/maskformer2_swin_large_IN21k_384_bs16_100ep.yaml",
+      "sha": "b685cdb9bb469fc728233ded96543319b3a0c4ec",
+      "mode": "100755",
+      "bytes": 510
+    },
+    {
+      "path": "configs/coco/instance-segmentation/swin/maskformer2_swin_small_bs16_50ep.yaml",
+      "sha": "f9b1c56d5fd1abef908e3158a72b298c9163e282",
+      "mode": "100755",
+      "bytes": 379
+    },
+    {
+      "path": "configs/coco/instance-segmentation/swin/maskformer2_swin_tiny_bs16_50ep.yaml",
+      "sha": "7f27bc52489618da5eda8ceba3c2a3b62ccf2f78",
+      "mode": "100755",
+      "bytes": 377
+    },
+    {
+      "path": "data/__init__.py",
+      "sha": "7861251e03ecc364c59bcacd32747419f6a70611",
+      "mode": "100644",
+      "bytes": 874
+    },
+    {
+      "path": "data/build.py",
+      "sha": "f99da32582ae7af19223b6ed0eb3acfaf6f9a2e9",
+      "mode": "100644",
+      "bytes": 21438
+    },
+    {
+      "path": "data/catalog.py",
+      "sha": "537ceb0f89d24d30adf60622ac6efe7a28d06832",
+      "mode": "100644",
+      "bytes": 7371
+    },
+    {
+      "path": "data/datasets/__init__.py",
+      "sha": "88f4d1d0a4d11eea0a2ee720812075902442dffd",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "data/datasets/builtin.py",
+      "sha": "0cd608fed4424dd637752c4dc672dbcc6789f8cf",
+      "mode": "100644",
+      "bytes": 11377
+    },
+    {
+      "path": "data/datasets/cityscapes_images.py",
+      "sha": "7099ad7d3866e75abeaced563cb29ec506104157",
+      "mode": "100644",
+      "bytes": 6438
+    },
+    {
+      "path": "data/datasets/cityscapes_panoptic.py",
+      "sha": "d4d0046fbc8f980711e98a089867cee8127a9d61",
+      "mode": "100644",
+      "bytes": 8841
+    },
+    {
+      "path": "data/datasets/coco.py",
+      "sha": "71698ef5e6c2063bdaa36ff5c3ad8b8ea645c195",
+      "mode": "100644",
+      "bytes": 23674
+    },
+    {
+      "path": "data/datasets/coco_images.py",
+      "sha": "27b4241355bdd78fc1cca7c56fadec6a0cf383ac",
+      "mode": "100644",
+      "bytes": 6261
+    },
+    {
+      "path": "data/datasets/coco_panoptic.py",
+      "sha": "df7de7071af732435fad5eecdefec751c019ba47",
+      "mode": "100644",
+      "bytes": 9134
+    },
+    {
+      "path": "data/datasets/lvis.py",
+      "sha": "bdab804a64f6608e69230a17d0fa48148dec44e6",
+      "mode": "100644",
+      "bytes": 9876
+    },
+    {
+      "path": "data/datasets/pascal_voc.py",
+      "sha": "a911a2f22ad0fb5390a6a182d19bbe9b15024b3e",
+      "mode": "100644",
+      "bytes": 3261
+    },
+    {
+      "path": "data_splits/cityscapes/perc_10.txt",
+      "sha": "da3f21547a9fcad92f048cc2de2426093720268f",
+      "mode": "100644",
+      "bytes": 13345
+    },
+    {
+      "path": "data_splits/cityscapes/perc_20.txt",
+      "sha": "523882bdb38af3a23e2ec5fe2e0fdd88b216746c",
+      "mode": "100644",
+      "bytes": 26855
+    },
+    {
+      "path": "data_splits/cityscapes/perc_30.txt",
+      "sha": "f6e91a50ad53f7a4190f71976b60ea4bb180ef92",
+      "mode": "100644",
+      "bytes": 40285
+    },
+    {
+      "path": "data_splits/cityscapes/perc_5.txt",
+      "sha": "4ba0a7adb10c50e9b4d86670da97134bd5b5011c",
+      "mode": "100644",
+      "bytes": 6475
+    },
+    {
+      "path": "environment.yml",
+      "sha": "7d97cb5dbfebbd6352a9aa0bfe162bd923eb61b8",
+      "mode": "100644",
+      "bytes": 7055
+    },
+    {
+      "path": "illustrations/coco_illustration.png",
+      "sha": "4e41629575e235f79350cbafbee18a2b86805656",
+      "mode": "100644",
+      "bytes": 7019159
+    },
+    {
+      "path": "illustrations/overview.pdf",
+      "sha": "9ee0bbd583db7834dc95d9dcb5b85a9cf7155e81",
+      "mode": "100644",
+      "bytes": 1424304
+    },
+    {
+      "path": "install.md",
+      "sha": "b50330b9d6cd17dffd45217fa8805a5d6db65408",
+      "mode": "100644",
+      "bytes": 1023
+    },
+    {
+      "path": "launch_net.py",
+      "sha": "5f075dec4a0d592addf957e95cca6178c5a6d5e1",
+      "mode": "100755",
+      "bytes": 7574
+    },
+    {
+      "path": "mask2former/__init__.py",
+      "sha": "27d263fb619309cb9e4edeeba62747a66326d562",
+      "mode": "100755",
+      "bytes": 1266
+    },
+    {
+      "path": "mask2former/config.py",
+      "sha": "3fa632f936d345eb6c65c7b87a5e6af214ea46a3",
+      "mode": "100755",
+      "bytes": 4394
+    },
+    {
+      "path": "mask2former/data/__init__.py",
+      "sha": "62b4ea320ca237532a3c78bc408493d5ceb92034",
+      "mode": "100755",
+      "bytes": 221
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/__init__.py",
+      "sha": "21db546b0f495a6cbbdd5ae2294e4142697004b8",
+      "mode": "100755",
+      "bytes": 196
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/coco_image_dataset_mapper.py",
+      "sha": "5f8652547e57a193497ca4ea3a3dd222011ec393",
+      "mode": "100755",
+      "bytes": 6222
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/coco_instance_new_baseline_dataset_mapper.py",
+      "sha": "7679dfc289f085c241baedea29dcb51a51fbec13",
+      "mode": "100755",
+      "bytes": 7351
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/coco_panoptic_new_baseline_dataset_mapper.py",
+      "sha": "a8c069b1cef6b2598e782754b543360e49b9fc1d",
+      "mode": "100755",
+      "bytes": 5958
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/mask_former_image_dataset_mapper.py",
+      "sha": "918d7537859851157225a68a96bd852d363ce85e",
+      "mode": "100755",
+      "bytes": 7021
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/mask_former_instance_dataset_mapper.py",
+      "sha": "0cf0318f0b411763f51b3419f32026bf1d0f8007",
+      "mode": "100755",
+      "bytes": 6742
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/mask_former_panoptic_dataset_mapper.py",
+      "sha": "8105ddafe4e2adce4dcd3a83c1c4758ba50db7a1",
+      "mode": "100755",
+      "bytes": 6377
+    },
+    {
+      "path": "mask2former/data/dataset_mappers/mask_former_semantic_dataset_mapper.py",
+      "sha": "d0c5fc8d156ed3cf5e08c2eacda2e4a3bad66b6b",
+      "mode": "100755",
+      "bytes": 7020
+    },
+    {
+      "path": "mask2former/data/datasets/__init__.py",
+      "sha": "ec04af56233db6799145895cd0f7b6554ca16271",
+      "mode": "100755",
+      "bytes": 443
+    },
+    {
+      "path": "mask2former/data/datasets/register_ade20k_full.py",
+      "sha": "ab031a0d18403bc1469a0139b4f1d1a2298b8831",
+      "mode": "100755",
+      "bytes": 52362
+    },
+    {
+      "path": "mask2former/data/datasets/register_ade20k_instance.py",
+      "sha": "08635eda30575d5b8ac14b839bb1843fe902273d",
+      "mode": "100755",
+      "bytes": 4929
+    },
+    {
+      "path": "mask2former/data/datasets/register_ade20k_panoptic.py",
+      "sha": "d182e9650072b3c0a1a0fe784f5296767a0046da",
+      "mode": "100755",
+      "bytes": 19897
+    },
+    {
+      "path": "mask2former/data/datasets/register_coco_panoptic_annos_semseg.py",
+      "sha": "fb4d34b92f9907be1b4d18e8b4df18436ec935cd",
+      "mode": "100755",
+      "bytes": 7570
+    },
+    {
+      "path": "mask2former/data/datasets/register_coco_stuff_10k.py",
+      "sha": "a51d3214cc3f6e7c3bc23c1a2013cec525646cce",
+      "mode": "100755",
+      "bytes": 13707
+    },
+    {
+      "path": "mask2former/data/datasets/register_mapillary_vistas.py",
+      "sha": "b348845ac8d8235e794676d1d0d80335807caab4",
+      "mode": "100755",
+      "bytes": 13165
+    },
+    {
+      "path": "mask2former/data/datasets/register_mapillary_vistas_panoptic.py",
+      "sha": "85782d5c4ccbeb9fd882bb193b43236fe3fa3a1b",
+      "mode": "100755",
+      "bytes": 16517
+    },
+    {
+      "path": "mask2former/evaluation/__init__.py",
+      "sha": "21db546b0f495a6cbbdd5ae2294e4142697004b8",
+      "mode": "100755",
+      "bytes": 196
+    },
+    {
+      "path": "mask2former/evaluation/instance_evaluation.py",
+      "sha": "2cbe1f90095d18d0d9b23e0e96988c53c7aeaddf",
+      "mode": "100755",
+      "bytes": 4772
+    },
+    {
+      "path": "mask2former/maskformer_model.py",
+      "sha": "1ff66c99cee036af51afe9a16c90ca44c1b870c9",
+      "mode": "100755",
+      "bytes": 26001
+    },
+    {
+      "path": "mask2former/modeling/__init__.py",
+      "sha": "10c9a8b97d77d1c10e4d6a00e369f6fb20c8802b",
+      "mode": "100755",
+      "bytes": 673
+    },
+    {
+      "path": "mask2former/modeling/backbone/__init__.py",
+      "sha": "21db546b0f495a6cbbdd5ae2294e4142697004b8",
+      "mode": "100755",
+      "bytes": 196
+    },
+    {
+      "path": "mask2former/modeling/backbone/deit.py",
+      "sha": "cf28504338a41f7df75d4740d59281fb656e7cbe",
+      "mode": "100644",
+      "bytes": 10703
+    },
+    {
+      "path": "mask2former/modeling/backbone/dinov2.py",
+      "sha": "17f68f25cfbcb884797cc49732dff3d31ab5ddc5",
+      "mode": "100644",
+      "bytes": 4909
+    },
+    {
+      "path": "mask2former/modeling/backbone/swin.py",
+      "sha": "ae21aa4c075c79e0b74f4c0996696e28c78c49cf",
+      "mode": "100755",
+      "bytes": 27623
+    },
+    {
+      "path": "mask2former/modeling/backbone/vit.py",
+      "sha": "93478f7eee51f996ed967219f45dd6258ca17641",
+      "mode": "100644",
+      "bytes": 5071
+    },
+    {
+      "path": "mask2former/modeling/criterion.py",
+      "sha": "b2d2c566c445c06a25c9f91589099b9f1894f782",
+      "mode": "100755",
+      "bytes": 12073
+    },
+    {
+      "path": "mask2former/modeling/matcher.py",
+      "sha": "01d016de5b86ad312348cf04e375d5650f7b881a",
+      "mode": "100755",
+      "bytes": 7662
+    },
+    {
+      "path": "mask2former/modeling/meta_arch/__init__.py",
+      "sha": "21db546b0f495a6cbbdd5ae2294e4142697004b8",
+      "mode": "100755",
+      "bytes": 196
+    },
+    {
+      "path": "mask2former/modeling/meta_arch/mask_former_head.py",
+      "sha": "95c58d6ebf461e5404e861038b1a496d07ed9385",
+      "mode": "100755",
+      "bytes": 5837
+    },
+    {
+      "path": "mask2former/modeling/meta_arch/per_pixel_baseline.py",
+      "sha": "5795ece7ed401ebad908a62772029f1aa468ad92",
+      "mode": "100755",
+      "bytes": 9580
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/__init__.py",
+      "sha": "21db546b0f495a6cbbdd5ae2294e4142697004b8",
+      "mode": "100755",
+      "bytes": 196
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/fpn.py",
+      "sha": "18f26a0d23029a55359bfeee09265753421da379",
+      "mode": "100755",
+      "bytes": 12558
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/msdeformattn.py",
+      "sha": "bc016b77c84ba162e3fce362ac760aad8fc219ca",
+      "mode": "100755",
+      "bytes": 15453
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/functions/__init__.py",
+      "sha": "07f4a9e57b84a7c6c2eefffb60865fac73e3cd86",
+      "mode": "100755",
+      "bytes": 881
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/functions/ms_deform_attn_func.py",
+      "sha": "138bb6c39be66359d4cef70134470971f997f10f",
+      "mode": "100755",
+      "bytes": 3875
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/make.sh",
+      "sha": "7b38cdbf48f3571d986a33e7563b517952b51bb2",
+      "mode": "100755",
+      "bytes": 729
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/modules/__init__.py",
+      "sha": "28da25ff2e54d497795b6bb66f32a0c7db0ead5a",
+      "mode": "100755",
+      "bytes": 867
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/modules/ms_deform_attn.py",
+      "sha": "628437a331ea8851134ec262a01a002a3826d697",
+      "mode": "100755",
+      "bytes": 6952
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/setup.py",
+      "sha": "3caa861daa9a334215d6c4cc458151a60505f173",
+      "mode": "100755",
+      "bytes": 3185
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "48757e2b0156b2c1513b615d2a17e5aee5172ae7",
+      "mode": "100755",
+      "bytes": 1399
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "51bb27e9ee828f967e8aa854c2d55574040c6d7e",
+      "mode": "100755",
+      "bytes": 1282
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "0c465dab3d636dfd6a44523c63f148b6e15084d9",
+      "mode": "100755",
+      "bytes": 7459
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "4f0658e8668a11f0e7d71deff9adac71884f2e87",
+      "mode": "100755",
+      "bytes": 1283
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "c04e0d4ab97d25c1756fcd8d08dd1e5a6d280b7c",
+      "mode": "100755",
+      "bytes": 54837
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/ms_deform_attn.h",
+      "sha": "2f80a1b294c55b37d13bb3558ff7aeadba3b37de",
+      "mode": "100755",
+      "bytes": 1981
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/src/vision.cpp",
+      "sha": "4a08821e0121a77556aa7a263ec8ebfa928b13b6",
+      "mode": "100755",
+      "bytes": 942
+    },
+    {
+      "path": "mask2former/modeling/pixel_decoder/ops/test.py",
+      "sha": "6e1b545459f6fd3235767e721eb5a1090ae14bef",
+      "mode": "100755",
+      "bytes": 4223
+    },
+    {
+      "path": "mask2former/modeling/transformer_decoder/__init__.py",
+      "sha": "86d6a5c975e5dfb0493639dd5054c73d6705bd23",
+      "mode": "100755",
+      "bytes": 349
+    },
+    {
+      "path": "mask2former/modeling/transformer_decoder/mask2former_transformer_decoder.py",
+      "sha": "31e503cbe58a7b40d2582fa23e2694b4cf38fe24",
+      "mode": "100755",
+      "bytes": 18096
+    },
+    {
+      "path": "mask2former/modeling/transformer_decoder/maskformer_transformer_decoder.py",
+      "sha": "02e2b501ff7db2f00c4f612de3d363f3d0898bb3",
+      "mode": "100755",
+      "bytes": 7213
+    },
+    {
+      "path": "mask2former/modeling/transformer_decoder/position_encoding.py",
+      "sha": "cb45c25f50a28166bf1b73a06d08790c1784c25d",
+      "mode": "100755",
+      "bytes": 2663
+    },
+    {
+      "path": "mask2former/modeling/transformer_decoder/transformer.py",
+      "sha": "6a4e4dcb371ff15d27d49ae91ae34966f39c17e7",
+      "mode": "100755",
+      "bytes": 12091
+    },
+    {
+      "path": "mask2former/test_time_augmentation.py",
+      "sha": "5fcb78a2b94caecab6fe9c2cf2f5c2a5b7a5577e",
+      "mode": "100755",
+      "bytes": 3929
+    },
+    {
+      "path": "mask2former/utils/__init__.py",
+      "sha": "9020c2df23e2af280b7bb168b996ae9eaf312eb8",
+      "mode": "100755",
+      "bytes": 51
+    },
+    {
+      "path": "mask2former/utils/misc.py",
+      "sha": "874d9805b482f52bbffc1be620e36e0cffc07c46",
+      "mode": "100755",
+      "bytes": 3897
+    },
+    {
+      "path": "modules/__init__.py",
+      "sha": "21db546b0f495a6cbbdd5ae2294e4142697004b8",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": "modules/defaults.py",
+      "sha": "3ced68d48a062a8cdcf64af4741640d0fc0eb304",
+      "mode": "100644",
+      "bytes": 30410
+    },
+    {
+      "path": "modules/ensemble.py",
+      "sha": "8dd6f328470d68ba2d785c44388a82ec968f06f3",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "modules/train_loop.py",
+      "sha": "4546260bd9c7f41a7fdddfb949cc5f777987f33e",
+      "mode": "100644",
+      "bytes": 35407
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "97598dcf609101c4fb5a0333961fe494b8d0db1a",
+      "mode": "100755",
+      "bytes": 55
+    },
+    {
+      "path": "tools/README.md",
+      "sha": "309f767b8f3ae10208107e72032f64d18f429a8c",
+      "mode": "100755",
+      "bytes": 2774
+    },
+    {
+      "path": "tools/analyze_model.py",
+      "sha": "be26760253d63402709656d7878effea368f9aa9",
+      "mode": "100755",
+      "bytes": 5866
+    },
+    {
+      "path": "tools/convert-pretrained-swin-model-to-d2.py",
+      "sha": "3aaae4cbcc6c9f5ad286d6069fa439352a8bc315",
+      "mode": "100755",
+      "bytes": 982
+    },
+    {
+      "path": "tools/convert-torchvision-to-d2.py",
+      "sha": "060390a2c26297d7d9ee97ceb601453c9372f1d5",
+      "mode": "100755",
+      "bytes": 1434
+    },
+    {
+      "path": "tools/datasets/README.md",
+      "sha": "fc0edabb8a74592132cf3ba3eaeef12bfc68cd14",
+      "mode": "100644",
+      "bytes": 3633
+    },
+    {
+      "path": "tools/datasets/generate_cityscapes_splits.py",
+      "sha": "6d97e1256342c7b58dbfa2e0e10088aa313ee5c7",
+      "mode": "100644",
+      "bytes": 5211
+    },
+    {
+      "path": "tools/datasets/generate_cityscapes_unl.py",
+      "sha": "1f65b5035f1f87c0b3c502ad53ec97e87a99b70e",
+      "mode": "100644",
+      "bytes": 1944
+    },
+    {
+      "path": "tools/datasets/generate_coco_splits.py",
+      "sha": "5a6cfc297b8b0dbc01b07c34062bd590cb667ae0",
+      "mode": "100644",
+      "bytes": 1867
+    },
+    {
+      "path": "tools/datasets/generate_coco_unl.py",
+      "sha": "2b995a59d58e0ca4d4b34bc91a7dde5b95063732",
+      "mode": "100644",
+      "bytes": 1635
+    },
+    {
+      "path": "tools/evaluate_coco_boundary_ap.py",
+      "sha": "7f96a91983e6486d47eb56a01b5c20d46dbbf9a3",
+      "mode": "100755",
+      "bytes": 1640
+    },
+    {
+      "path": "train_net.py",
+      "sha": "0ab688d87c6ab5bec527d05ebcb3eea430c8c6a2",
+      "mode": "100755",
+      "bytes": 17355
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
