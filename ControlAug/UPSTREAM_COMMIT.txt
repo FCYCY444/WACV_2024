@@ -1,0 +1,6 @@
+Original source: https://github.com/FANGAreNotGnu/ControlAug
+Resolved source: https://github.com/FANGAreNotGnu/ControlAug
+Imported upstream SHA: b4e330a1acaaabfb0912d5b08c482c0f8d31d0c9
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,192 @@
+{
+  "folder": "ControlAug",
+  "repo": "FANGAreNotGnu/ControlAug",
+  "resolved_repo": "FANGAreNotGnu/ControlAug",
+  "status": "imported",
+  "upstream_commit": "b4e330a1acaaabfb0912d5b08c482c0f8d31d0c9",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "40c28f2bdd06c981fa2804686790fbdf48d6b2811d5c746823384c538ea40d31",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 28,
+  "code_file_count": 20,
+  "source_bytes": 98074,
+  "example_file": "__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "NOTICE",
+      "sha": "45ec1c7371f91780e30af10a76e5e31440eb1eb5",
+      "mode": "100644",
+      "bytes": 78
+    },
+    {
+      "path": "README.md",
+      "sha": "23869a206789f60eced43b6a8bef75565bcc0dd1",
+      "mode": "100644",
+      "bytes": 1728
+    },
+    {
+      "path": "__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "calculate_clip_score.py",
+      "sha": "b3b0ea62b534f488fe80162d2aff4a4dfc56c90f",
+      "mode": "100644",
+      "bytes": 3019
+    },
+    {
+      "path": "constants.py",
+      "sha": "cb0da5f863312ec929f6d2c181fd2853fdc7f54f",
+      "mode": "100644",
+      "bytes": 348
+    },
+    {
+      "path": "environment/ControlAug_clip.yaml",
+      "sha": "9248c479bc2dc48faece1de37b3d47b1e6b6fce9",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "environment/ControlAug_diffuser.yaml",
+      "sha": "809e5adffd6d40d1bd98971828fbed04ff92250f",
+      "mode": "100644",
+      "bytes": 992
+    },
+    {
+      "path": "environment/ControlAug_mmdet.yaml",
+      "sha": "275daa482977afc57cd9224acc4f7f81b19ac3ab",
+      "mode": "100644",
+      "bytes": 262
+    },
+    {
+      "path": "environment/ControlAug_xpaste.yaml",
+      "sha": "531c52f565f27d5d52b9b0ae1a6bd72146de0d10",
+      "mode": "100644",
+      "bytes": 738
+    },
+    {
+      "path": "examples/pipelines/coco10_cat_pipe.sh",
+      "sha": "7d9ba490a0bf4503d5c6aa0eed4b490780ab86cb",
+      "mode": "100755",
+      "bytes": 1829
+    },
+    {
+      "path": "filter_annotations.py",
+      "sha": "140a94b34d58cc5e7ab58cd06ab5efa9826bb3ca",
+      "mode": "100644",
+      "bytes": 4380
+    },
+    {
+      "path": "generate_with_imprior.py",
+      "sha": "4c83e40d3014afb316e2673d6e8be43a09b7656b",
+      "mode": "100644",
+      "bytes": 11149
+    },
+    {
+      "path": "mix_annotations.py",
+      "sha": "ca82f9d58cd74a59ee44b842ed9269d829412a26",
+      "mode": "100644",
+      "bytes": 10048
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "0dd006bbc37158dd5128c9b63ea0767cd68b0c28",
+      "mode": "100644",
+      "bytes": 14
+    },
+    {
+      "path": "scripts/download_cnet_ckpts.sh",
+      "sha": "4df4d4523855164b6ebb845e894d2d3e68762783",
+      "mode": "100644",
+      "bytes": 203
+    },
+    {
+      "path": "scripts/download_coco_fsod.sh",
+      "sha": "3b061b16847b9abed085107a13613defc2548835",
+      "mode": "100644",
+      "bytes": 125
+    },
+    {
+      "path": "scripts/download_voc_fsod.sh",
+      "sha": "a5169e80d6958ee10e450cccac47fc054fcf99c6",
+      "mode": "100644",
+      "bytes": 245
+    },
+    {
+      "path": "scripts/export_paths.sh",
+      "sha": "2a2902d17e2bd0f489a43deffd10f692dac3135f",
+      "mode": "100755",
+      "bytes": 136
+    },
+    {
+      "path": "vis_prior/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "vis_prior/edge_detector.py",
+      "sha": "ab0ce0a9062964307ea072dfbafb893c95e9ce2a",
+      "mode": "100644",
+      "bytes": 2967
+    },
+    {
+      "path": "vis_prior/pbe_vis_prior_generator.py",
+      "sha": "10c781f4ab2a46e95f4045a9592a9222f648ff22",
+      "mode": "100644",
+      "bytes": 15358
+    },
+    {
+      "path": "vis_prior/prompt_constructor.py",
+      "sha": "3c48d20c3570603d9584ce3adb2d485154342b42",
+      "mode": "100644",
+      "bytes": 3203
+    },
+    {
+      "path": "vis_prior/utils.py",
+      "sha": "77370bd21527d6b4960ce2651e818468a9f79c03",
+      "mode": "100644",
+      "bytes": 4894
+    },
+    {
+      "path": "vis_prior/vis_prior_dataset.py",
+      "sha": "29777721d4673234fb6a5dc82a3c5a6c593e2038",
+      "mode": "100644",
+      "bytes": 2303
+    },
+    {
+      "path": "vis_prior/vis_prior_detector.py",
+      "sha": "5c49d3b987c422761c3ca0fbd1ff4b7ce9279e9e",
+      "mode": "100644",
+      "bytes": 2663
+    },
+    {
+      "path": "vis_prior/vis_prior_generator.py",
+      "sha": "fd70464558b171a83b637aeab5774c9694927be3",
+      "mode": "100644",
+      "bytes": 17362
+    },
+    {
+      "path": "vis_prior/vis_prior_layout.py",
+      "sha": "3b5a5912bab1b44331143dbd37f92acc356980c2",
+      "mode": "100644",
+      "bytes": 2303
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
