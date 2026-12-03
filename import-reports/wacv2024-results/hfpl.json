@@ -1,0 +1,918 @@
+{
+  "folder": "hfpl",
+  "repo": "arvijj/hfpl",
+  "resolved_repo": "arvijj/hfpl",
+  "status": "imported",
+  "upstream_commit": "1038a68f160c96ab746a7ef117b7ccad138b1397",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "92eae200a4e156a2224ebb2ea950739d892a7d0a62ef07557965b9c229a7943e",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 149,
+  "code_file_count": 118,
+  "source_bytes": 23406036,
+  "example_file": "contour_fscore.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "784a0b651ddd2e3e64e19bbd610f194fe8d9f138",
+      "mode": "100644",
+      "bytes": 130
+    },
+    {
+      "path": "LICENSE",
+      "sha": "ea648338b12388358cf83a035b7b93a690ee0e53",
+      "mode": "100644",
+      "bytes": 1063
+    },
+    {
+      "path": "README.md",
+      "sha": "5443999fb4b99ca994cfb51f1e7913e5b6e0f978",
+      "mode": "100644",
+      "bytes": 2940
+    },
+    {
+      "path": "coco/cocoapi/linux/.gitignore",
+      "sha": "ac36886ec310b936a0822d3a9f59f23ee2c3fac3",
+      "mode": "100644",
+      "bytes": 346
+    },
+    {
+      "path": "coco/cocoapi/linux/.travis.yml",
+      "sha": "bc7cd466133f66af68657d0212d0a3f5faabda5c",
+      "mode": "100644",
+      "bytes": 168
+    },
+    {
+      "path": "coco/cocoapi/linux/LuaAPI/CocoApi.lua",
+      "sha": "5aafb95e7267a93512522cc3358c4704d4b04040",
+      "mode": "100644",
+      "bytes": 10726
+    },
+    {
+      "path": "coco/cocoapi/linux/LuaAPI/MaskApi.lua",
+      "sha": "24f1e8d756d0881f98f123ce1bdbd52b6cbefb2e",
+      "mode": "100644",
+      "bytes": 10156
+    },
+    {
+      "path": "coco/cocoapi/linux/LuaAPI/cocoDemo.lua",
+      "sha": "2e6745b5d6730a0e052a44dbf9d8fb63f8ad8d26",
+      "mode": "100644",
+      "bytes": 791
+    },
+    {
+      "path": "coco/cocoapi/linux/LuaAPI/env.lua",
+      "sha": "9aef93ee0a4bae0fcbfe7de29cdd1f899877d0f4",
+      "mode": "100644",
+      "bytes": 436
+    },
+    {
+      "path": "coco/cocoapi/linux/LuaAPI/init.lua",
+      "sha": "f5b20ee68b6ebb8dd0bf753b0b8d17a5537ed879",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "coco/cocoapi/linux/LuaAPI/rocks/coco-scm-1.rockspec",
+      "sha": "7c08eb61347c0ea3c040e6960598bf045ca5749b",
+      "mode": "100644",
+      "bytes": 821
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/CocoApi.m",
+      "sha": "5cd2833097aff9e297afef58155cfc0f79197e5d",
+      "mode": "100644",
+      "bytes": 13117
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/CocoEval.m",
+      "sha": "cd7c451edcffdfb1c2fe5da08c421c63a17f977f",
+      "mode": "100644",
+      "bytes": 22360
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/CocoUtils.m",
+      "sha": "ca026c75fd32ac963ba8b31d8cb2abac6cff51c4",
+      "mode": "100644",
+      "bytes": 16584
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/MaskApi.m",
+      "sha": "59c1eb6064f433d401b2dcecf9326026bcc5a621",
+      "mode": "100644",
+      "bytes": 4979
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/cocoDemo.m",
+      "sha": "cd352603fbc72c751a2b77f2d1fb7294537a7e22",
+      "mode": "100644",
+      "bytes": 1204
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/evalDemo.m",
+      "sha": "65628cf2aa6685e7122192a6fdcfc23b8911e2e7",
+      "mode": "100644",
+      "bytes": 1808
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/gason.m",
+      "sha": "d065073d8d93209a7bd403b9bd146b62b91c08ef",
+      "mode": "100644",
+      "bytes": 2395
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/private/gasonMex.cpp",
+      "sha": "ee93926d53eae995ed1fce79467518113ecdf1d9",
+      "mode": "100644",
+      "bytes": 9227
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/private/gasonMex.mexa64",
+      "sha": "f748ee68e37684b53a775b966f1bf592735fe438",
+      "mode": "100755",
+      "bytes": 38020
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/private/gasonMex.mexmaci64",
+      "sha": "33355c97374245145d59f2ba22688ebeab0c14b6",
+      "mode": "100755",
+      "bytes": 41452
+    },
+    {
+      "path": "coco/cocoapi/linux/MatlabAPI/private/getPrmDflt.m",
+      "sha": "19a189399384d4fe8abb711c6d4791d2ad863dd0",
+      "mode": "100644",
+      "bytes": 2909
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/Makefile",
+      "sha": "ed970476f288488888e9cee9c76a61c6eebbfe25",
+      "mode": "100644",
+      "bytes": 201
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocoDemo.ipynb",
+      "sha": "c68f242796c3867b6268148adfac86dc7c551bb7",
+      "mode": "100644",
+      "bytes": 1790308
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocoEvalDemo.ipynb",
+      "sha": "8b2ff0832b8a66ef43123e6ad2bc11e5a24ff2ef",
+      "mode": "100644",
+      "bytes": 4456
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocotools/__init__.py",
+      "sha": "3f7d85bba884ea8f83fc6ab2a1e6ade80d98d4d9",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocotools/_mask.pyx",
+      "sha": "d065837f99bf74df027aac4e035b24a53a342988",
+      "mode": "100644",
+      "bytes": 11440
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocotools/coco.py",
+      "sha": "e4182c74e45fc30bbfea4a02a5d0774eecabd149",
+      "mode": "100644",
+      "bytes": 18806
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocotools/cocoeval.py",
+      "sha": "f4e3decbab53d64f6a55e7d0b7eaa475dbb3ed53",
+      "mode": "100644",
+      "bytes": 24143
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/pycocotools/mask.py",
+      "sha": "4a68da45637f095ce0888bb74b01fe52ed2942d2",
+      "mode": "100644",
+      "bytes": 4621
+    },
+    {
+      "path": "coco/cocoapi/linux/PythonAPI/setup.py",
+      "sha": "dbf00930307950f57608307d3d19b68e9c292c8e",
+      "mode": "100644",
+      "bytes": 762
+    },
+    {
+      "path": "coco/cocoapi/linux/README.txt",
+      "sha": "65596b09aa76a2e371a1344f39d17277f33a0abd",
+      "mode": "100644",
+      "bytes": 1286
+    },
+    {
+      "path": "coco/cocoapi/linux/common/gason.cpp",
+      "sha": "0f2c00e2669370921d4331c15820922c481a827b",
+      "mode": "100644",
+      "bytes": 9540
+    },
+    {
+      "path": "coco/cocoapi/linux/common/gason.h",
+      "sha": "2e728d9f70763e565077e1174c379cf141c9ede9",
+      "mode": "100644",
+      "bytes": 3483
+    },
+    {
+      "path": "coco/cocoapi/linux/common/maskApi.c",
+      "sha": "917dc28a3fc4e52f1d91a2c5fd2e8daf62da926b",
+      "mode": "100644",
+      "bytes": 8308
+    },
+    {
+      "path": "coco/cocoapi/linux/common/maskApi.h",
+      "sha": "ebc7892da38289b459d6be824e1f849878bd4069",
+      "mode": "100644",
+      "bytes": 2176
+    },
+    {
+      "path": "coco/cocoapi/linux/license.txt",
+      "sha": "495c163a68f29b831246a02eb5405718c9559e4f",
+      "mode": "100644",
+      "bytes": 1533
+    },
+    {
+      "path": "coco/cocoapi/windows/.gitignore",
+      "sha": "c5643680d5755a55d374769d9e8cd9084ab07ca9",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/Makefile",
+      "sha": "ab5e3d23a1aea7f4c2af05eb59d38db616cd4228",
+      "mode": "100644",
+      "bytes": 199
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/demos/pycocoDemo.ipynb",
+      "sha": "ec36beb838b926f6bcd4c166a0e1a8e02a0f5983",
+      "mode": "100644",
+      "bytes": 1792247
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/demos/pycocoEvalDemo.ipynb",
+      "sha": "835da22aa27a19d4585ae2fa319613a4f92e11ea",
+      "mode": "100644",
+      "bytes": 6912
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/pycocotools/__init__.py",
+      "sha": "3f7d85bba884ea8f83fc6ab2a1e6ade80d98d4d9",
+      "mode": "100644",
+      "bytes": 21
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/pycocotools/_mask.pyx",
+      "sha": "d065837f99bf74df027aac4e035b24a53a342988",
+      "mode": "100644",
+      "bytes": 11440
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/pycocotools/coco.py",
+      "sha": "f22febcfb77818297e4f0e8376d8f65174c19176",
+      "mode": "100644",
+      "bytes": 18655
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/pycocotools/cocoeval.py",
+      "sha": "7a4b4adc3e5dd7c59d50ea0fd346805d6e4b0227",
+      "mode": "100644",
+      "bytes": 24143
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/pycocotools/mask.py",
+      "sha": "4a68da45637f095ce0888bb74b01fe52ed2942d2",
+      "mode": "100644",
+      "bytes": 4621
+    },
+    {
+      "path": "coco/cocoapi/windows/PythonAPI/setup.py",
+      "sha": "fb08efd998782580f5d3dbd3a0c04354cc079c46",
+      "mode": "100644",
+      "bytes": 910
+    },
+    {
+      "path": "coco/cocoapi/windows/README.md",
+      "sha": "f5674510832a59564d587ed97f9aa6708a1269a8",
+      "mode": "100644",
+      "bytes": 3285
+    },
+    {
+      "path": "coco/cocoapi/windows/common/gason.cpp",
+      "sha": "0f2c00e2669370921d4331c15820922c481a827b",
+      "mode": "100644",
+      "bytes": 9540
+    },
+    {
+      "path": "coco/cocoapi/windows/common/gason.h",
+      "sha": "2e728d9f70763e565077e1174c379cf141c9ede9",
+      "mode": "100644",
+      "bytes": 3483
+    },
+    {
+      "path": "coco/cocoapi/windows/common/maskApi.c",
+      "sha": "917dc28a3fc4e52f1d91a2c5fd2e8daf62da926b",
+      "mode": "100644",
+      "bytes": 8308
+    },
+    {
+      "path": "coco/cocoapi/windows/common/maskApi.h",
+      "sha": "ebc7892da38289b459d6be824e1f849878bd4069",
+      "mode": "100644",
+      "bytes": 2176
+    },
+    {
+      "path": "coco/cocoapi/windows/img/download.png",
+      "sha": "afa9c7866a7eacfa1be80f25dc7ee2943364945e",
+      "mode": "100644",
+      "bytes": 16216
+    },
+    {
+      "path": "coco/cocoapi/windows/img/install.png",
+      "sha": "8ae871ef98dbe8db565ce09e156c9e40aebabdb8",
+      "mode": "100644",
+      "bytes": 24743
+    },
+    {
+      "path": "coco/cocoapi/windows/img/notebooks.png",
+      "sha": "4c868e620e28078de0f7db17c4984e9ada77b753",
+      "mode": "100644",
+      "bytes": 31438
+    },
+    {
+      "path": "coco/cocoapi/windows/license.txt",
+      "sha": "495c163a68f29b831246a02eb5405718c9559e4f",
+      "mode": "100644",
+      "bytes": 1533
+    },
+    {
+      "path": "coco/config_coco2014.py",
+      "sha": "176c588295ed13be7b5a0cf026ee30d7ea36cfe5",
+      "mode": "100644",
+      "bytes": 1836
+    },
+    {
+      "path": "coco/config_coco2017.py",
+      "sha": "28468eba464a162bb8ccb84867a8909743679118",
+      "mode": "100644",
+      "bytes": 1836
+    },
+    {
+      "path": "coco/data.py",
+      "sha": "de126ccee3576d043d175bf8be4431e840ee8350",
+      "mode": "100644",
+      "bytes": 11439
+    },
+    {
+      "path": "coco/train2014.txt",
+      "sha": "404306dfb2b44befe7023802c1fc482d29e4f74f",
+      "mode": "100644",
+      "bytes": 5049763
+    },
+    {
+      "path": "coco/train2017.txt",
+      "sha": "2162e757b249cea6b2b71ce26fc56d077db4bf78",
+      "mode": "100644",
+      "bytes": 7215507
+    },
+    {
+      "path": "coco/val2014.txt",
+      "sha": "86778ab9c3ab54a3b6a565e68b1b486b78c7a9b5",
+      "mode": "100644",
+      "bytes": 2470744
+    },
+    {
+      "path": "coco/val2017.txt",
+      "sha": "ea2da2765ef7ac75bcb607e39b8e927f7ad84b99",
+      "mode": "100644",
+      "bytes": 305000
+    },
+    {
+      "path": "config_coco.sh",
+      "sha": "52d8020f0d6505e3e01f78ad7c3376e2a6dcd02f",
+      "mode": "100755",
+      "bytes": 1570
+    },
+    {
+      "path": "config_voc.sh",
+      "sha": "dc73c8e442b6778742c94b2427aa6d10caf63053",
+      "mode": "100755",
+      "bytes": 737
+    },
+    {
+      "path": "contour_fscore.py",
+      "sha": "4b31dc6e0e4fec8c97cf70585375faf7de7504de",
+      "mode": "100644",
+      "bytes": 7471
+    },
+    {
+      "path": "eval_cam_coco.py",
+      "sha": "001eb002451be4a94d2bb726d7081cdd08151fa4",
+      "mode": "100644",
+      "bytes": 6412
+    },
+    {
+      "path": "eval_cam_voc.py",
+      "sha": "fb9fed1629171d330d89e00bac2244853ab5ca15",
+      "mode": "100644",
+      "bytes": 5591
+    },
+    {
+      "path": "eval_final_coco.py",
+      "sha": "92d4d6f14ac8d7a8984fc9f61911f6eec93d67be",
+      "mode": "100644",
+      "bytes": 4189
+    },
+    {
+      "path": "eval_final_voc.py",
+      "sha": "55ac4e74eeff6cf37bd813eb17a9d62f266a5a16",
+      "mode": "100644",
+      "bytes": 4189
+    },
+    {
+      "path": "infer_aff_coco.py",
+      "sha": "aa507a9243ae29e1f3570879f1470f04076bce9f",
+      "mode": "100644",
+      "bytes": 6464
+    },
+    {
+      "path": "infer_aff_voc.py",
+      "sha": "1a657c28b4c6887e0fbf2691bd334ca6530c3b05",
+      "mode": "100644",
+      "bytes": 6476
+    },
+    {
+      "path": "infer_cam_coco.py",
+      "sha": "746f805064a4249cb9edfba4cae398f7d9448e5c",
+      "mode": "100644",
+      "bytes": 4959
+    },
+    {
+      "path": "infer_cam_voc.py",
+      "sha": "5b5bb344c3e253017964aa6d901222c78789f6eb",
+      "mode": "100644",
+      "bytes": 4825
+    },
+    {
+      "path": "lib/datasets/ADE20KDataset.py",
+      "sha": "9b005e6db2cd1e8cc00111c5c9b3502b4542ff11",
+      "mode": "100644",
+      "bytes": 5208
+    },
+    {
+      "path": "lib/datasets/BaseDataset.py",
+      "sha": "3cdea6b1ac0024d402348a41bbb59a4179fe1fe5",
+      "mode": "100644",
+      "bytes": 4479
+    },
+    {
+      "path": "lib/datasets/COCODataset.py",
+      "sha": "8f3ccad3e9fbf7129c89944a2f1430676da85313",
+      "mode": "100644",
+      "bytes": 11642
+    },
+    {
+      "path": "lib/datasets/CityscapesDataset.py",
+      "sha": "ce1dd2892b24ba7d52339f8babac24b17651c750",
+      "mode": "100644",
+      "bytes": 8351
+    },
+    {
+      "path": "lib/datasets/ContextDataset.py",
+      "sha": "300e73e3a762d8d1f48f69c1030ef580eac63a4b",
+      "mode": "100644",
+      "bytes": 10448
+    },
+    {
+      "path": "lib/datasets/VOCDataset.py",
+      "sha": "4920abade85c61efa70d98b7095b08a421453fd8",
+      "mode": "100644",
+      "bytes": 8979
+    },
+    {
+      "path": "lib/datasets/__init__.py",
+      "sha": "200245ac428ee3ff5a59cad244a5f32544d4a0be",
+      "mode": "100644",
+      "bytes": 148
+    },
+    {
+      "path": "lib/datasets/generateData.py",
+      "sha": "0ff8881bf244d19889392474f3d5fda24c67d3aa",
+      "mode": "100644",
+      "bytes": 2101
+    },
+    {
+      "path": "lib/datasets/metric.py",
+      "sha": "ee3dd928ed8b11b389736ea5eaa1426a7488081f",
+      "mode": "100644",
+      "bytes": 4883
+    },
+    {
+      "path": "lib/datasets/transform.py",
+      "sha": "a5b702427e05978ce03ad006c2ab1f114f890c51",
+      "mode": "100644",
+      "bytes": 8623
+    },
+    {
+      "path": "lib/net/__init__.py",
+      "sha": "c22e0e9abc32185d4d632c1add7ddd893b7b525c",
+      "mode": "100644",
+      "bytes": 128
+    },
+    {
+      "path": "lib/net/backbone/__init__.py",
+      "sha": "4c92c5acb649ccf460e1f271d01317ac67e44761",
+      "mode": "100644",
+      "bytes": 137
+    },
+    {
+      "path": "lib/net/backbone/builder.py",
+      "sha": "e7383d5c8c0d034bdbf93d682615a1b15ff05e35",
+      "mode": "100644",
+      "bytes": 297
+    },
+    {
+      "path": "lib/net/backbone/resnet.py",
+      "sha": "e2a4b759e6a79377847d3b829b78918c6bfcda92",
+      "mode": "100644",
+      "bytes": 12282
+    },
+    {
+      "path": "lib/net/backbone/resnet38d.py",
+      "sha": "f761b1f86fd1fbf6e28fadfaeea491be3115666c",
+      "mode": "100644",
+      "bytes": 8877
+    },
+    {
+      "path": "lib/net/backbone/xception.py",
+      "sha": "4a578a0ddcdd8403b9434daa46a1f8fb832e0412",
+      "mode": "100644",
+      "bytes": 9650
+    },
+    {
+      "path": "lib/net/deeplabv1.py",
+      "sha": "6b048ce1ee0ff64f75dec8a1308c2d592b1da58f",
+      "mode": "100644",
+      "bytes": 5780
+    },
+    {
+      "path": "lib/net/deeplabv2.py",
+      "sha": "b26bbaffc7043e058d3e5219b2d1308037945e07",
+      "mode": "100644",
+      "bytes": 2922
+    },
+    {
+      "path": "lib/net/deeplabv3.py",
+      "sha": "00873292bd788063e8f259d457f840987c2e65b5",
+      "mode": "100644",
+      "bytes": 1989
+    },
+    {
+      "path": "lib/net/deeplabv3plus.py",
+      "sha": "cd9010e294f451f8f51430d3c5a4666fa78ed67a",
+      "mode": "100644",
+      "bytes": 12682
+    },
+    {
+      "path": "lib/net/generateNet.py",
+      "sha": "aee7e6ab86f5858487c523973d7cae86f0468690",
+      "mode": "100644",
+      "bytes": 1471
+    },
+    {
+      "path": "lib/net/operators/ASPP.py",
+      "sha": "26fe02557c58fb1e7483ad39586d2b4dcb21bff4",
+      "mode": "100644",
+      "bytes": 3545
+    },
+    {
+      "path": "lib/net/operators/PPM.py",
+      "sha": "d67acb3c361ff57f5aead1dfabfb5b9b6de39cc0",
+      "mode": "100644",
+      "bytes": 1313
+    },
+    {
+      "path": "lib/net/operators/__init__.py",
+      "sha": "487efc2a346f81ebc16c36f86bc0c6560bacc96e",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "lib/net/sync_batchnorm/__init__.py",
+      "sha": "bc8709d92c610b36e0bcbd7da20c1eb41dc8cfcf",
+      "mode": "100644",
+      "bytes": 449
+    },
+    {
+      "path": "lib/net/sync_batchnorm/batchnorm.py",
+      "sha": "18318965335b37cc671004a6aceda3229dc7b477",
+      "mode": "100644",
+      "bytes": 13813
+    },
+    {
+      "path": "lib/net/sync_batchnorm/comm.py",
+      "sha": "b64bf6ba3b3e7abbab375c6dd4a87d8239e62138",
+      "mode": "100644",
+      "bytes": 4278
+    },
+    {
+      "path": "lib/net/sync_batchnorm/replicate.py",
+      "sha": "b71c7b8ed51a1d6c55b1f753bdd8d90bad79bd06",
+      "mode": "100644",
+      "bytes": 3226
+    },
+    {
+      "path": "lib/net/sync_batchnorm/sync_batchnorm/__init__.py",
+      "sha": "bc8709d92c610b36e0bcbd7da20c1eb41dc8cfcf",
+      "mode": "100644",
+      "bytes": 449
+    },
+    {
+      "path": "lib/net/sync_batchnorm/sync_batchnorm/batchnorm.py",
+      "sha": "9315f00d332101739e4ad4fe744c7b43213ddc1b",
+      "mode": "100644",
+      "bytes": 12960
+    },
+    {
+      "path": "lib/net/sync_batchnorm/sync_batchnorm/batchnorm_reimpl.py",
+      "sha": "7afcdaff9c56d7ac9c487f2dbe61fe6cb9c353a0",
+      "mode": "100644",
+      "bytes": 2383
+    },
+    {
+      "path": "lib/net/sync_batchnorm/sync_batchnorm/comm.py",
+      "sha": "922f8c4a3adaa9b32fdcaef09583be03b0d7eb2b",
+      "mode": "100644",
+      "bytes": 4449
+    },
+    {
+      "path": "lib/net/sync_batchnorm/sync_batchnorm/replicate.py",
+      "sha": "b71c7b8ed51a1d6c55b1f753bdd8d90bad79bd06",
+      "mode": "100644",
+      "bytes": 3226
+    },
+    {
+      "path": "lib/net/sync_batchnorm/sync_batchnorm/unittest.py",
+      "sha": "bed56f1caa929ac3e9a57c583f8d3e42624f58be",
+      "mode": "100644",
+      "bytes": 746
+    },
+    {
+      "path": "lib/net/sync_batchnorm/tests/test_numeric_batchnorm.py",
+      "sha": "8bd45a930d3dc84912e58659ee575be08e9038f0",
+      "mode": "100644",
+      "bytes": 1615
+    },
+    {
+      "path": "lib/net/sync_batchnorm/tests/test_sync_batchnorm.py",
+      "sha": "45bb3c8cfd36d8f668e6fde756b17587eab72082",
+      "mode": "100644",
+      "bytes": 3571
+    },
+    {
+      "path": "lib/net/sync_batchnorm/unittest.py",
+      "sha": "0675c022e4ba85d38d1f813490f6740150909524",
+      "mode": "100644",
+      "bytes": 835
+    },
+    {
+      "path": "lib/utils/DenseCRF.py",
+      "sha": "1ca70158ec4f2464338340ad7b07713342f0e6b3",
+      "mode": "100644",
+      "bytes": 1922
+    },
+    {
+      "path": "lib/utils/__init__.py",
+      "sha": "9c4de2cb33751e61cb067554008e21129a8cf0e3",
+      "mode": "100644",
+      "bytes": 93
+    },
+    {
+      "path": "lib/utils/configuration.py",
+      "sha": "1f556e8a9dcf93a6ae184177de5928342335b6fb",
+      "mode": "100644",
+      "bytes": 937
+    },
+    {
+      "path": "lib/utils/finalprocess.py",
+      "sha": "4b3b970a96c1696cc6bcb5f6a052448cdf6605b2",
+      "mode": "100644",
+      "bytes": 1408
+    },
+    {
+      "path": "lib/utils/imutils.py",
+      "sha": "4bc4e2c4723da2f06ea9ec01b31e1332c49d1299",
+      "mode": "100644",
+      "bytes": 1659
+    },
+    {
+      "path": "lib/utils/registry.py",
+      "sha": "24b87b8cb339075d6951d441cea74c9192c4c1a0",
+      "mode": "100644",
+      "bytes": 917
+    },
+    {
+      "path": "lib/utils/test_utils.py",
+      "sha": "5566e70a4dbf980ed7a721161c4d20fe7e1f7965",
+      "mode": "100644",
+      "bytes": 1194
+    },
+    {
+      "path": "lib/utils/visualization.py",
+      "sha": "d5ed6aeb12a1ccd78e63ef8cd1a64c4852441748",
+      "mode": "100644",
+      "bytes": 3278
+    },
+    {
+      "path": "make_cls_labels.py",
+      "sha": "12166e2eb81a02e5e6caca4c688506135ec71d0c",
+      "mode": "100644",
+      "bytes": 1227
+    },
+    {
+      "path": "network/resnet38_SEAM.py",
+      "sha": "0fb80589cfc5a32b74af1309b1a910473414ddee",
+      "mode": "100644",
+      "bytes": 3337
+    },
+    {
+      "path": "network/resnet38_SEAM_coco.py",
+      "sha": "3ac53aa25aa0e104c5b681c6c8d30c5a2e495b5b",
+      "mode": "100644",
+      "bytes": 3337
+    },
+    {
+      "path": "network/resnet38_aff.py",
+      "sha": "88fba33071903de17e85f3c5ec52c6bcad7d6cf8",
+      "mode": "100644",
+      "bytes": 3833
+    },
+    {
+      "path": "network/resnet38d.py",
+      "sha": "f2c590d587cbce7f6ca5f10af45ba0f87fde712d",
+      "mode": "100644",
+      "bytes": 7804
+    },
+    {
+      "path": "process_coco.py",
+      "sha": "161a12009d7513ede77483b08ba457433aecef36",
+      "mode": "100644",
+      "bytes": 3336
+    },
+    {
+      "path": "pytorch.def",
+      "sha": "65c5115f9b8357afa3090aa45900d1a28e6450bc",
+      "mode": "100644",
+      "bytes": 467
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "da61bdf5df8e00f1268378e1756c6d9599ea98f4",
+      "mode": "100644",
+      "bytes": 309
+    },
+    {
+      "path": "run_coco.sh",
+      "sha": "7171d8c28e64a1b0adc1bdcf2cd6b7812a1a3a2b",
+      "mode": "100755",
+      "bytes": 2776
+    },
+    {
+      "path": "run_voc.sh",
+      "sha": "1ef2aaf7c12c9fad629ab611a3572afc45629b1d",
+      "mode": "100755",
+      "bytes": 4894
+    },
+    {
+      "path": "tool/imutils.py",
+      "sha": "ebfa92f704e205d2d259b9b0b8b2dde6b9c1a852",
+      "mode": "100644",
+      "bytes": 6707
+    },
+    {
+      "path": "tool/probutils.py",
+      "sha": "59e828d2e8356446a054afa164564b489f246cc3",
+      "mode": "100644",
+      "bytes": 2738
+    },
+    {
+      "path": "tool/pyutils.py",
+      "sha": "9e11e7843551133dc7e932a7f6df7562fd477691",
+      "mode": "100644",
+      "bytes": 5214
+    },
+    {
+      "path": "tool/torchutils.py",
+      "sha": "90bb16616bee4a7e4d4bd24ab00da3821eb475d1",
+      "mode": "100644",
+      "bytes": 5875
+    },
+    {
+      "path": "tool/visualization.py",
+      "sha": "ee0352c6276f20aac28b62e36bc1252b510e7030",
+      "mode": "100644",
+      "bytes": 3644
+    },
+    {
+      "path": "train_aff_coco.py",
+      "sha": "57949c85499bceca48be38b603c82d0fa7f772a0",
+      "mode": "100644",
+      "bytes": 6160
+    },
+    {
+      "path": "train_aff_voc.py",
+      "sha": "d0fdccbb91ab77d2c76372b21280dc06a3f412bd",
+      "mode": "100644",
+      "bytes": 6173
+    },
+    {
+      "path": "train_cam_coco.py",
+      "sha": "07883e4f3d84cd845dfca90198d7019239dbc426",
+      "mode": "100644",
+      "bytes": 12849
+    },
+    {
+      "path": "train_cam_voc.py",
+      "sha": "8e892b3061c540dd520e2565a32aa3f00d97272a",
+      "mode": "100644",
+      "bytes": 12813
+    },
+    {
+      "path": "train_final_coco.py",
+      "sha": "a391d644108ce4e780bb87cee61b01b499a3bafa",
+      "mode": "100644",
+      "bytes": 7019
+    },
+    {
+      "path": "train_final_voc.py",
+      "sha": "62f20f8dd82111d26a158b7e9225872549496fdf",
+      "mode": "100644",
+      "bytes": 7019
+    },
+    {
+      "path": "voc12/cls_labels.npy",
+      "sha": "c058c89b826da106fd4b9f68259825b744f9264b",
+      "mode": "100644",
+      "bytes": 2111652
+    },
+    {
+      "path": "voc12/config_voc2012.py",
+      "sha": "501556dea13c882adab329339781ac1596410c21",
+      "mode": "100644",
+      "bytes": 1832
+    },
+    {
+      "path": "voc12/data.py",
+      "sha": "f6d5855a64af02853d80eb4c449f9932791293d8",
+      "mode": "100644",
+      "bytes": 10752
+    },
+    {
+      "path": "voc12/imagesets/trainaug.txt",
+      "sha": "f5b3dba4ffb4f527920c1fafee9e43ff854b9ffe",
+      "mode": "100644",
+      "bytes": 126984
+    },
+    {
+      "path": "voc12/test.txt",
+      "sha": "3d7f95562f2534fd8065eb348f08920e0b5631da",
+      "mode": "100644",
+      "bytes": 40768
+    },
+    {
+      "path": "voc12/train.txt",
+      "sha": "04cadc093f2869166f556bdc686346b45ffb4f8e",
+      "mode": "100644",
+      "bytes": 96624
+    },
+    {
+      "path": "voc12/train_aug.txt",
+      "sha": "021d7b0e354b2f3ba5721ecae7a2cc9ff526dfe5",
+      "mode": "100644",
+      "bytes": 698412
+    },
+    {
+      "path": "voc12/trainaug_val.txt",
+      "sha": "29dc56ef27348a504eb7164446b77cb3e43f582c",
+      "mode": "100644",
+      "bytes": 794046
+    },
+    {
+      "path": "voc12/val.txt",
+      "sha": "42e342bb415da84a951a0b8ddf065e9a5863c2de",
+      "mode": "100644",
+      "bytes": 95634
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

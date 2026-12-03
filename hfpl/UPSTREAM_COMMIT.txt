@@ -1,0 +1,6 @@
+Original source: https://github.com/arvijj/hfpl
+Resolved source: https://github.com/arvijj/hfpl
+Imported upstream SHA: 1038a68f160c96ab746a7ef117b7ccad138b1397
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
