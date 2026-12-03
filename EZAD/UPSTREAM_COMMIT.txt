@@ -1,0 +1,6 @@
+Original source: https://github.com/dragonlzm/EZAD
+Resolved source: https://github.com/dragonlzm/EZAD
+Imported upstream SHA: a66287c776ec7d50e9c4dcc0176581d5ffee0cd3
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
