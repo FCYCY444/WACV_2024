@@ -1,0 +1,6 @@
+Original source: https://github.com/open-edge-platform/anomalib
+Resolved source: https://github.com/open-edge-platform/anomalib
+Imported upstream SHA: 0b5b91d005df8d3ff76a6fd981d946e9fa20d51f
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
