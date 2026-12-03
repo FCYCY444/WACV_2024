@@ -1,0 +1,5797 @@
+{
+  "folder": "FMA-WSSS",
+  "repo": "HAL-42/FMA-WSSS",
+  "resolved_repo": "HAL-42/FMA-WSSS",
+  "status": "imported",
+  "upstream_commit": "e61d7d75abbfcc8e362b9a7a20e091ae8da95ca1",
+  "ref": "开源",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "7ae3949bf5309d0b1b2a2e00e48fbc897c39d052c88912d954f145b70d8128dc",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 954,
+  "code_file_count": 935,
+  "source_bytes": 15588591,
+  "example_file": "configs/__init__.py",
+  "omitted": [
+    {
+      "path": "others/CLIP-ES",
+      "sha": "bdf3765e3e35205a8b601dfa406a6e78273e310a",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/CoOp",
+      "sha": "90bdb02d603bf193dccda947802ff6a44462b9aa",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/MCAR",
+      "sha": "04a442eb7f1457ab16824647e7724acf065462ad",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/WeakTr",
+      "sha": "daa989c8bd2928a6cf292a3372e59301989c1a18",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/deeplab-pytorch",
+      "sha": "9023e52d59315731b640ef964f42eff741e7aee2",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/mmsegmentation",
+      "sha": "b78f5f9b336ae7188d882d59e87026a978d10a54",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/query2labels",
+      "sha": "55eb05064f4badbe03423b79e5c9d143da2dff2e",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "others/segment-anything",
+      "sha": "229861b19d035e09957d30bf60966bc146a95d57",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "d54d2facc67416c0aeca9e153bd46628ad35406b",
+      "mode": "100644",
+      "bytes": 2835
+    },
+    {
+      "path": ".gitmodules",
+      "sha": "796b8dfb5bf2ed40bfc5c8462c6828bf9d2c4f85",
+      "mode": "100644",
+      "bytes": 927
+    },
+    {
+      "path": "LICENSE",
+      "sha": "81830d3e1417be61fe2a7bdae4faedb647847517",
+      "mode": "100644",
+      "bytes": 11324
+    },
+    {
+      "path": "README.md",
+      "sha": "5bce66a5c919876f920521c098f36caff2862edb",
+      "mode": "100644",
+      "bytes": 20094
+    },
+    {
+      "path": "configs/COCO/__init__.py",
+      "sha": "23eaeaa5ea889bb8e0cc6a52288cd15b71d6f2f3",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "configs/COCO/cls/__init__.py",
+      "sha": "788349e1eff4b37ea87f4017e7c713f416df1408",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/cls/cfg.py",
+      "sha": "8f08f8bdbfbd57cc32dcbaf76c8cefdaae9f6d94",
+      "mode": "100644",
+      "bytes": 766
+    },
+    {
+      "path": "configs/COCO/cls/infer/6150/__init__.py",
+      "sha": "4c58120500122f5dd0813bd3a15eeb9c6a041486",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/cls/infer/6150/aff/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/cls/infer/6150/aff/ann/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/cls/infer/6150/aff/ann/cfg.py",
+      "sha": "037027756d71568e8d1507b1498a4129c1d99f71",
+      "mode": "100644",
+      "bytes": 698
+    },
+    {
+      "path": "configs/COCO/cls/infer/6150/aff/cfg.py",
+      "sha": "ffc4dffe5d5a45c251efa347f4dc49c1e5d2a5ef",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "configs/COCO/cls/infer/6150/cfg.py",
+      "sha": "e0fa225195274a0479b52b01e6640d0a0c482295",
+      "mode": "100644",
+      "bytes": 351
+    },
+    {
+      "path": "configs/COCO/cls/infer/__init__.py",
+      "sha": "b3b9a2333eaacac32fcbcce76c62bf973f81dad4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/sams/__init__.py",
+      "sha": "dc9a14b029e36c19a557292256a7868c57ac1131",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/sams/cfg.py",
+      "sha": "135ebd43a3df54c1142b40ccf9c2fad931d8c59a",
+      "mode": "100644",
+      "bytes": 751
+    },
+    {
+      "path": "configs/COCO/seg/__init__.py",
+      "sha": "788349e1eff4b37ea87f4017e7c713f416df1408",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/seg/cfg.py",
+      "sha": "8eac6e0a84dca622750f44bc2b9b587d42d2fff9",
+      "mode": "100644",
+      "bytes": 1377
+    },
+    {
+      "path": "configs/COCO/seg/infer/45k/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/COCO/seg/infer/45k/ann/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/COCO/seg/infer/45k/ann/cfg.py",
+      "sha": "8f33cb9072824ef404dccdccff867c3045fa9487",
+      "mode": "100644",
+      "bytes": 609
+    },
+    {
+      "path": "configs/COCO/seg/infer/45k/cfg.py",
+      "sha": "cdf6009877a63b00376d3920653d4581a0bf7daf",
+      "mode": "100644",
+      "bytes": 431
+    },
+    {
+      "path": "configs/COCO/seg/infer/__init__.py",
+      "sha": "0902b4da1e1ced813b4775df4ba3f19e9024641b",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/__init__.py",
+      "sha": "83a45d02e7da1899b42644f148baba6b11dbe674",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/cls/__init__.py",
+      "sha": "788349e1eff4b37ea87f4017e7c713f416df1408",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/cls/cfg.py",
+      "sha": "54d1d1ae2e65ee2d89178019e97f22a033fe7b63",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "configs/VOC/cls/infer/__init__.py",
+      "sha": "b3b9a2333eaacac32fcbcce76c62bf973f81dad4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/cls/infer/final/__init__.py",
+      "sha": "4c58120500122f5dd0813bd3a15eeb9c6a041486",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/cls/infer/final/affx2,at_score,att2affx1/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/cls/infer/final/affx2,at_score,att2affx1/ann,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/cls/infer/final/affx2,at_score,att2affx1/ann,affed/cfg.py",
+      "sha": "cd9852cc68d07dc285111991d86d39e60f278870",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "configs/VOC/cls/infer/final/affx2,at_score,att2affx1/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/VOC/sams/__init__.py",
+      "sha": "dc9a14b029e36c19a557292256a7868c57ac1131",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/sams/cfg.py",
+      "sha": "a4fd8cf3e0c804f95c601bc7e10043749d9167a3",
+      "mode": "100644",
+      "bytes": 708
+    },
+    {
+      "path": "configs/VOC/seg/__init__.py",
+      "sha": "788349e1eff4b37ea87f4017e7c713f416df1408",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/seg/cfg.py",
+      "sha": "7608ae1238bab3f5d8c2b872c4e134f8ea7a9a5a",
+      "mode": "100644",
+      "bytes": 848
+    },
+    {
+      "path": "configs/VOC/seg/infer/__init__.py",
+      "sha": "0902b4da1e1ced813b4775df4ba3f19e9024641b",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/seg/infer/final/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/VOC/seg/infer/final/affx2,at_cam,attx1,·5thresh/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/VOC/seg/infer/final/affx2,at_cam,attx1,·5thresh/ann,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/VOC/seg/infer/final/affx2,at_cam,attx1,·5thresh/ann,affed/cfg.py",
+      "sha": "2d71d3e42678080158c5446eefd03d3993373c97",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "configs/VOC/seg/infer/final/affx2,at_cam,attx1,·5thresh/cfg.py",
+      "sha": "2840d3e356c0e40433015e33a238e76f48cf4052",
+      "mode": "100644",
+      "bytes": 511
+    },
+    {
+      "path": "configs/__init__.py",
+      "sha": "1a755f830b2b45292af7a42aa0df6d3f6d9c1bc7",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/aff_voc/__init__.py",
+      "sha": "92c05488e7e2bed1db89373647d5c1f0e068ca6d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/aff_voc/base.py",
+      "sha": "0cd2717067de1a4121f182ec7bbb914df3dc3fad",
+      "mode": "100644",
+      "bytes": 1928
+    },
+    {
+      "path": "configs/aff_voc/coco/__init__.py",
+      "sha": "3bf944343652da2be16fffaab3e995c7feeadbe7",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/aff_voc/coco/att1次,·6阈,aff2次,at_cam.py",
+      "sha": "aa4919301618bfd67b08dcf1ac19c07e3df3691a",
+      "mode": "100644",
+      "bytes": 572
+    },
+    {
+      "path": "configs/aff_voc/coco/base.py",
+      "sha": "c108ce0085b953ca48ff3824b94c3bde1e7012ed",
+      "mode": "100644",
+      "bytes": 927
+    },
+    {
+      "path": "configs/anns_seed/__init__.py",
+      "sha": "c4e621300626702fbdce0648b312d6c67a07104e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/_patches/__init__.py",
+      "sha": "ef2fced957198f233b877202d04f0cc8598254a2",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/_patches/ann_prob.py",
+      "sha": "d41b1facb6620157b030182fc88b5f082cb8037d",
+      "mode": "100644",
+      "bytes": 582
+    },
+    {
+      "path": "configs/anns_seed/_patches/ann_prob_调归γ.py",
+      "sha": "7404238973524d245efdee7819693016cfcb1114",
+      "mode": "100644",
+      "bytes": 900
+    },
+    {
+      "path": "configs/anns_seed/_patches/dp_logit.py",
+      "sha": "b8714f2a5b3c043e72ccb18c00637bbb2ffbb3d4",
+      "mode": "100644",
+      "bytes": 1259
+    },
+    {
+      "path": "configs/anns_seed/_patches/mm_prob.py",
+      "sha": "b21173045768fbb89f2da77131354fbb6136a3ea",
+      "mode": "100644",
+      "bytes": 859
+    },
+    {
+      "path": "configs/anns_seed/_patches/wt_prob.py",
+      "sha": "f6914c1b1e601f3cad6128b108aceb1785001449",
+      "mode": "100644",
+      "bytes": 1000
+    },
+    {
+      "path": "configs/anns_seed/base.py",
+      "sha": "909c7447d15d744674e80eb87d62075ec7d7c3f9",
+      "mode": "100644",
+      "bytes": 1496
+    },
+    {
+      "path": "configs/anns_seed/coco/__init__.py",
+      "sha": "4f9d211fdd3c5732eb7d08675bab84a45f4234e0",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/base.py",
+      "sha": "11f8ab27d6801a5eab25aaffa1867420b582b57b",
+      "mode": "100644",
+      "bytes": 1152
+    },
+    {
+      "path": "configs/anns_seed/coco/v/__init__.py",
+      "sha": "63a67b1b96f0011c174d6a6e8f63a22471b51887",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-CO_s真-2au,ms/__init__.py",
+      "sha": "dcf749b4eebe384b556d67a025e9a368d8b0b891",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-CO_s真-2au,ms/cfg.py",
+      "sha": "585d75fe8d13e0f4f48087430d0853f8227b2d34",
+      "mode": "100644",
+      "bytes": 875
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-CO_s真-2au,ss/__init__.py",
+      "sha": "dcf749b4eebe384b556d67a025e9a368d8b0b891",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-CO_s真-2au,ss/cfg.py",
+      "sha": "fc8f3cc4c0944764185fc4f5546d57765d9a2f38",
+      "mode": "100644",
+      "bytes": 876
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-ES-2au,ms/__init__.py",
+      "sha": "dcf749b4eebe384b556d67a025e9a368d8b0b891",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-ES-2au,ms/cfg.py",
+      "sha": "4818c247244ad322ebb35847d7bb4292d5b4cc3f",
+      "mode": "100644",
+      "bytes": 550
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-ES-2au,ss/__init__.py",
+      "sha": "dcf749b4eebe384b556d67a025e9a368d8b0b891",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=d3p-r1d8-bt16-160e-512x-ES-2au,ss/cfg.py",
+      "sha": "0419b61dd9bcb6c25c9e25c0bba9db1dee7b1a30",
+      "mode": "100644",
+      "bytes": 550
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=m2f-sl22-bt4-80k-512x-ES-50q,ms/__init__.py",
+      "sha": "dcf749b4eebe384b556d67a025e9a368d8b0b891",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=m2f-sl22-bt4-80k-512x-ES-50q,ms/cfg.py",
+      "sha": "539096a367afc83d9741a049e8508e12a9c96382",
+      "mode": "100644",
+      "bytes": 547
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=m2f-sl22-bt4-80k-512x-ES-50q,ss/__init__.py",
+      "sha": "dcf749b4eebe384b556d67a025e9a368d8b0b891",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/coco/v/ann=rsw3,prob=m2f-sl22-bt4-80k-512x-ES-50q,ss/cfg.py",
+      "sha": "52b3a838d0a3b5fc6c44b94b95a39f6bca3cc6fd",
+      "mode": "100644",
+      "bytes": 547
+    },
+    {
+      "path": "configs/anns_seed/t/__init__.py",
+      "sha": "3c8cc1db7509f68f0fec01eddfa2cb645912febe",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/t/ann=l2_nmsf_s1,cam=无背头6,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/t/ann=l2_nmsf_s1,cam=无背头6,affed/cfg.py",
+      "sha": "946df5d9ef417d11a4969c3d1d8879efb02b89fe",
+      "mode": "100644",
+      "bytes": 901
+    },
+    {
+      "path": "configs/anns_seed/t/ann=l2_nmsf_s1_rsw3,cam=无背头6,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/t/ann=l2_nmsf_s1_rsw3,cam=无背头6,affed/cfg.py",
+      "sha": "e3fa45899360a92528295677743e25b8e8729f04",
+      "mode": "100644",
+      "bytes": 906
+    },
+    {
+      "path": "configs/anns_seed/t/ann=l2_nmsf_s1_rsw3,cam=无背头6/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/t/ann=l2_nmsf_s1_rsw3,cam=无背头6/cfg.py",
+      "sha": "eaf952d04a8f270982d3869c81910d8c67e7736f",
+      "mode": "100644",
+      "bytes": 1173
+    },
+    {
+      "path": "configs/anns_seed/t/ann=rsw3,cam=无背头真,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/t/ann=rsw3,cam=无背头真,affed/cfg.py",
+      "sha": "4ef58f740c1958b710315039a01732e00dd92363",
+      "mode": "100644",
+      "bytes": 1111
+    },
+    {
+      "path": "configs/anns_seed/ta/__init__.py",
+      "sha": "3c8cc1db7509f68f0fec01eddfa2cb645912febe",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1,cam=无背头6,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1,cam=无背头6,affed/cfg.py",
+      "sha": "75857ec786bd6ab1651c57bb98b6dff1aa475d01",
+      "mode": "100644",
+      "bytes": 957
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=无背头6,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=无背头6,affed/cfg.py",
+      "sha": "2aec62c6b2eece173f319cbcce8bb8281ef7bb41",
+      "mode": "100644",
+      "bytes": 1015
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=无背头6/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=无背头6/cfg.py",
+      "sha": "002dcd64a102798f6b73334ba9b1afcce25c9acf",
+      "mode": "100644",
+      "bytes": 1166
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=真152,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=真152,affed/cfg.py",
+      "sha": "8801846e99989051d188f11e386b69ab82cad6a4",
+      "mode": "100644",
+      "bytes": 810
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=真152无背,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=真152无背,affed/cfg.py",
+      "sha": "3fc5e11f16e0e92c5dba8d391d0eaf6346cc9ab6",
+      "mode": "100644",
+      "bytes": 836
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=真152无背/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=l2_nmsf_s1_rsw3,cam=真152无背/cfg.py",
+      "sha": "7d00674b3915fe7c05dff9cbb3c7509947c7ff0b",
+      "mode": "100644",
+      "bytes": 782
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=rsw3,cam=无背头真,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/ta/ann=rsw3,cam=无背头真,affed/cfg.py",
+      "sha": "c9d707b515bd52307d2febcdfeed716877213801",
+      "mode": "100644",
+      "bytes": 1210
+    },
+    {
+      "path": "configs/anns_seed/test/__init__.py",
+      "sha": "bf335fa3cc0199a4a1931340fe33b220f8afaeef",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/test/mm/__init__.py",
+      "sha": "bf335fa3cc0199a4a1931340fe33b220f8afaeef",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-40e-512x-背6s-2au,ms/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-40e-512x-背6s-2au,ms/cfg.py",
+      "sha": "10a625b6523c68a84d3c3e6c4ec10136a6f38f88",
+      "mode": "100644",
+      "bytes": 750
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms,2/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms,2/cfg.py",
+      "sha": "8b699f87654f67c8e28396746e6d0fffe9e083ca",
+      "mode": "100644",
+      "bytes": 750
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms,4/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms,4/cfg.py",
+      "sha": "12f4e4c377b87aa291bcc3cb2eb2a4243621ec65",
+      "mode": "100644",
+      "bytes": 750
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/test/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms/cfg.py",
+      "sha": "cb0a40ce142eb162ce9e97ddea2e0a6439172465",
+      "mode": "100644",
+      "bytes": 750
+    },
+    {
+      "path": "configs/anns_seed/val/__init__.py",
+      "sha": "2e470474293e829d5480cc7f95b284c258088561",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/val/dp/__init__.py",
+      "sha": "2e470474293e829d5480cc7f95b284c258088561",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3,logit=c5ps,all_fg/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3,logit=c5ps,all_fg/cfg.py",
+      "sha": "fea51dd0c19e52a053c82ed7df3a3407d05ee7c0",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3,logit=c5ps/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3,logit=c5ps/cfg.py",
+      "sha": "c36f03807a1e6a1c90ce99152a6f78ba2827b0ac",
+      "mode": "100644",
+      "bytes": 772
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3;logit=无背头6,crf/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3;logit=无背头6,crf/cfg.py",
+      "sha": "942ba4a72c0afedf36ba3b41971eb2336ea9dccb",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3;logit=无背头6,sam/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/dp/ann=l2_nmsf_s1_rsw3;logit=无背头6,sam/cfg.py",
+      "sha": "cba7d57b5889424d8bddbdb776c90b64ab5924df",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "configs/anns_seed/val/mm/__init__.py",
+      "sha": "1262e7d7345efb2dcb5be39f2fe89204c0d6e964",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-40e-512x-背6s-2au,ms/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-40e-512x-背6s-2au,ms/cfg.py",
+      "sha": "baebba6c4013e77eb8fdf09b74ad50135a9a6537",
+      "mode": "100644",
+      "bytes": 979
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-gt,ms/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-gt,ms/cfg.py",
+      "sha": "b99bfa2ca786b2b14f9013d50f304d016f71d9e7",
+      "mode": "100644",
+      "bytes": 677
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-gt/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-gt/cfg.py",
+      "sha": "da912137805a04e692c713c088d20c852917feea",
+      "mode": "100644",
+      "bytes": 677
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s,ms/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s,ms/cfg.py",
+      "sha": "d0a781f8e32bd0a78d60f7027c802747f9ebe30f",
+      "mode": "100644",
+      "bytes": 891
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s,调归γ/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s,调归γ/cfg.py",
+      "sha": "9e8b301906142643bf6e152ddb5a81775eb6f4b1",
+      "mode": "100644",
+      "bytes": 1429
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au,ms/cfg.py",
+      "sha": "a332b44a41baaf00b11430a7e6633ef6abed8e72",
+      "mode": "100644",
+      "bytes": 683
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au/__init__.py",
+      "sha": "a5c4557df00bb44e700a941ec065b864f0c8b278",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s-2au/cfg.py",
+      "sha": "8e2badb0b70c5264f98a79324f95f9623162ca8d",
+      "mode": "100644",
+      "bytes": 683
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=d3p-r1d8-bt16-80e-512x-背6s/cfg.py",
+      "sha": "c3018b04161fcc8e7f2cd3a9c79faf869e83bd10",
+      "mode": "100644",
+      "bytes": 680
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=m2f-sb22-bt4-160k-512x-背6,40k,ms/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=m2f-sb22-bt4-160k-512x-背6,40k,ms/cfg.py",
+      "sha": "00dfee72bcc736f6aeaf0bd45776b16ea6223075",
+      "mode": "100644",
+      "bytes": 888
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=m2f-sb22-bt4-160k-512x-背6,40k,ss/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=m2f-sb22-bt4-160k-512x-背6,40k,ss/cfg.py",
+      "sha": "df38ffbfe6d5010e1f3a555a467170ad42db2fad",
+      "mode": "100644",
+      "bytes": 888
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=m2f-sb22-bt4-40k-512x-gt,ss/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/mm/ann=rsw3,prob=m2f-sb22-bt4-40k-512x-gt,ss/cfg.py",
+      "sha": "f93dea0ecb15d0073ba24d98f5ae06513eaa5f11",
+      "mode": "100644",
+      "bytes": 886
+    },
+    {
+      "path": "configs/anns_seed/val/wt/__init__.py",
+      "sha": "95b64607d9154785ffbe995b2f72bd97d82b99a3",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3,logit=官74/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3,logit=官74/cfg.py",
+      "sha": "3ab893b4648e22a66001a794d387dd59ec89f901",
+      "mode": "100644",
+      "bytes": 638
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3,logit=官78/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3,logit=官78/cfg.py",
+      "sha": "a296c8a2bd4ad0aefc5b4f1a5213d0207b2667ac",
+      "mode": "100644",
+      "bytes": 638
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3,logit=官78_V2/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3,logit=官78_V2/cfg.py",
+      "sha": "86a57be5410287e3d07ca7385ce773db7fe354f9",
+      "mode": "100644",
+      "bytes": 641
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,e52/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,e52/cfg.py",
+      "sha": "1b085ce5b606904f5478f440bd41bf5b6b973a9f",
+      "mode": "100644",
+      "bytes": 677
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,ss/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,ss/cfg.py",
+      "sha": "3f6864e39864f0c02fa551fc5d0298e52bbf763d",
+      "mode": "100644",
+      "bytes": 681
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,vit,e48/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,vit,e48/cfg.py",
+      "sha": "f6e6b596a69e9e7866a22b93431f4dc969ac0fa4",
+      "mode": "100644",
+      "bytes": 689
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,vit,ss/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,vit,ss/cfg.py",
+      "sha": "4f1cf5089cdad086d754e22cf07f6e8834482ba1",
+      "mode": "100644",
+      "bytes": 685
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,vit/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c,vit/cfg.py",
+      "sha": "5511dda2dc6d0e59f0d5cb56dba53f0a76b93e32",
+      "mode": "100644",
+      "bytes": 685
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,no_c/cfg.py",
+      "sha": "d6a6b71c576e5583a324400b2ef4875814b92253",
+      "mode": "100644",
+      "bytes": 681
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,ss,no_c,e12/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,ss,no_c,e12/cfg.py",
+      "sha": "8cbb8f7a7cd27da64e21cb48e8afe45887f0b303",
+      "mode": "100644",
+      "bytes": 685
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,ss/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6,ss/cfg.py",
+      "sha": "2fba8f9b5ca1f3cae69517b58989a1a4bd3b61ec",
+      "mode": "100644",
+      "bytes": 673
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=rsw3,无背头6/cfg.py",
+      "sha": "b25affbf1252fd430fe82f1d19e289384586dd1d",
+      "mode": "100644",
+      "bytes": 673
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=无背头6,CRF,e65/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=无背头6,CRF,e65/cfg.py",
+      "sha": "253fd5d09d0b92f6a57eb84b82058c8a94e8789c",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=无背头6,CRF,ss/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=无背头6,CRF,ss/cfg.py",
+      "sha": "a0790a3b1adf8e374a8a581ed280e1d4e20fa827",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=无背头6,CRF/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/ann=l2_nmsf_s1_rsw3;logit=无背头6,CRF/cfg.py",
+      "sha": "313135ae3d1677567d61392538478c84983d4c33",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "configs/anns_seed/val/wt/gt/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val/wt/gt/cfg.py",
+      "sha": "9299358920fe1633d9179a6ab0a530f93e16a4af",
+      "mode": "100644",
+      "bytes": 911
+    },
+    {
+      "path": "configs/anns_seed/val_gt/__init__.py",
+      "sha": "0ded8f3bbce4e1c207fa1f7a3806781fa7d47b7c",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258,affed,双归/__init__.py",
+      "sha": "6e86091009a03d0630f4dd514688afefe1d09a59",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258,affed,双归/cfg.py",
+      "sha": "5ee1ad61cd0969c7601a334ce10bdb5aa4265dd8",
+      "mode": "100644",
+      "bytes": 897
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258,affed/__init__.py",
+      "sha": "6e86091009a03d0630f4dd514688afefe1d09a59",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258,affed/cfg.py",
+      "sha": "1d956c02075493bd83b60b2712936c40ad9a6b19",
+      "mode": "100644",
+      "bytes": 828
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/cfg.py",
+      "sha": "1e51f556cc9c3db528d810ba65419e69870ef604",
+      "mode": "100644",
+      "bytes": 763
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/归一先,affed,调bg指/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/归一先,affed,调bg指/cfg.py",
+      "sha": "860039ad7f83375857cb3ccb89a388befc777ec4",
+      "mode": "100644",
+      "bytes": 1844
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/归一先,和,调bg指/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/归一先,和,调bg指/cfg.py",
+      "sha": "dac11ef7156cb22e07768936facea13a180ffe3b",
+      "mode": "100644",
+      "bytes": 1778
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/归一先,调bg指/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/归一先,调bg指/cfg.py",
+      "sha": "6691d4e2853d33cb000f093a69f6e6d7cc47829e",
+      "mode": "100644",
+      "bytes": 1779
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/调bg指/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=s1258/调bg指/cfg.py",
+      "sha": "f9ae033b5cab2ee50ef583e8517e2d8eec45b0dd",
+      "mode": "100644",
+      "bytes": 1996
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6,affed/cfg.py",
+      "sha": "9bda836d27c95176f7508dfb374385fe7989848a",
+      "mode": "100644",
+      "bytes": 876
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6,双归/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6,双归/cfg.py",
+      "sha": "cb51a2cf04d4baac8251602492f40d4743bba09e",
+      "mode": "100644",
+      "bytes": 880
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6/cfg.py",
+      "sha": "d4a3ab78f81eace620ffad0d31254554b7762968",
+      "mode": "100644",
+      "bytes": 811
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6/归一先,调bg指/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6/归一先,调bg指/cfg.py",
+      "sha": "9e5e41ca0ba0087a3e0bd60d34838a4baaaec5c4",
+      "mode": "100644",
+      "bytes": 1827
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6/调bg指/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/ann=l2_nmsf_s1_rsw3,cam=无背头6/调bg指/cfg.py",
+      "sha": "5bf01a633eeb781400310f1f92e34eded097a050",
+      "mode": "100644",
+      "bytes": 1476
+    },
+    {
+      "path": "configs/anns_seed/val_gt/调ann,cam=s1258/__init__.py",
+      "sha": "bee100367499245cebcf56ca7e0cff5495c0d1a0",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/调ann,cam=s1258/归一先,affed,调bg指,调优先级/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/调ann,cam=s1258/归一先,affed,调bg指,调优先级/cfg.py",
+      "sha": "ef04a4dad521ffe13bf08d8a144228f48053f924",
+      "mode": "100644",
+      "bytes": 2828
+    },
+    {
+      "path": "configs/anns_seed/val_gt/调ann,cam=s1258/归一先,调bg指,调优先级/__init__.py",
+      "sha": "21017bba69af4430ac28450096703687c0403db1",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/anns_seed/val_gt/调ann,cam=s1258/归一先,调bg指,调优先级/cfg.py",
+      "sha": "7dd2bb1b456490c27b4f98d1d13889b08d733002",
+      "mode": "100644",
+      "bytes": 2483
+    },
+    {
+      "path": "configs/clip_cam/__init__.py",
+      "sha": "c96f80ab6d38d2144dffdaeabb8182280f010600",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/_patches/__init__.py",
+      "sha": "219e6509d31413dcdb5cdeed67e6d54994f1fdbc",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/_patches/cl_loss.py",
+      "sha": "7856cd49eca9a6b3862c5d0ef712c464e47528cc",
+      "mode": "100644",
+      "bytes": 697
+    },
+    {
+      "path": "configs/clip_cam/_patches/cls_only.py",
+      "sha": "3dda1557d17dc791936beba88ff41057129e0d1d",
+      "mode": "100644",
+      "bytes": 359
+    },
+    {
+      "path": "configs/clip_cam/_patches/coco.py",
+      "sha": "f5436bf2e9a9badf48c97d56021ebc1dd135c1b1",
+      "mode": "100644",
+      "bytes": 2498
+    },
+    {
+      "path": "configs/clip_cam/_patches/few_shot.py",
+      "sha": "a4f94d1196257117db1faa1e9c59d12b13f7520d",
+      "mode": "100644",
+      "bytes": 1216
+    },
+    {
+      "path": "configs/clip_cam/_patches/l1_only.py",
+      "sha": "e0802389f6e72bb4e71eae984f07fbd02d7ef418",
+      "mode": "100644",
+      "bytes": 326
+    },
+    {
+      "path": "configs/clip_cam/_patches/l2_only.py",
+      "sha": "b6812a352a052bfc1eb46b4c82c59eeccbfb2c2a",
+      "mode": "100644",
+      "bytes": 374
+    },
+    {
+      "path": "configs/clip_cam/_patches/masks/__init__.py",
+      "sha": "68515fe5af9ed570b19b10264de90bf16521ae02",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/_patches/masks/ref_model_io.py",
+      "sha": "59bc9895bd1b32d113b1b40cbe2c65d2210357c7",
+      "mode": "100644",
+      "bytes": 642
+    },
+    {
+      "path": "configs/clip_cam/_patches/ref/__init__.py",
+      "sha": "ac7bba925c0076f229955e93c87a897be8bb8110",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/_patches/ref/coop_ctx-M=16-V1.py",
+      "sha": "64cd2f2cc59195c93d4b3e4d59df1a83db33dca2",
+      "mode": "100644",
+      "bytes": 615
+    },
+    {
+      "path": "configs/clip_cam/_patches/ref/coop_ctx-·125初/__init__.py",
+      "sha": "2381ac679db879099dcad3588bbfe239f78580f9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/_patches/ref/coop_ctx-·125初/base.py",
+      "sha": "20754997c49ff4533e45854acf8261dc2c983398",
+      "mode": "100644",
+      "bytes": 959
+    },
+    {
+      "path": "configs/clip_cam/_patches/ref/coop_ctx-·125初/s性,M=8.py",
+      "sha": "bd8131681114de8b03affe011b50f8ebc381f6b6",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "configs/clip_cam/_patches/ref/coop_ctx-·125初/s真,M=16.py",
+      "sha": "edfa6af8cd53009b98b2f1fbb821b168e5438c31",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "configs/clip_cam/base.py",
+      "sha": "5e35de11ed2958b8b182a6cbdc1989657da3e648",
+      "mode": "100644",
+      "bytes": 6399
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(5,35,5)轮/__init__.py",
+      "sha": "db8c88c74895bae678ac36cfb1f02b7610ae4526",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(5,35,5)轮/cfg.py",
+      "sha": "e93a760cf0abef55635eca75bdab9547547cc81c",
+      "mode": "100644",
+      "bytes": 600
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/__init__.py",
+      "sha": "db8c88c74895bae678ac36cfb1f02b7610ae4526",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/cfg.py",
+      "sha": "b442a4047cd8c37f7b39ceaf1f331903c0016881",
+      "mode": "100644",
+      "bytes": 746
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/(·2,1c,·2)小lr,7·5轮/__init__.py",
+      "sha": "2f6bf3de4421767ebc51d610e25ffd57347ef9a9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/(·2,1c,·2)小lr,7·5轮/cfg.py",
+      "sha": "e794674f139d218147b7e30cb5c5427b7074e86e",
+      "mode": "100644",
+      "bytes": 688
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/(·2,1c,·2)小lr,7·5轮/eta_min=0·0002/__init__.py",
+      "sha": "3b31df872f5fc6e4a1d2647f8865cbad4a264202",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/(·2,1c,·2)小lr,7·5轮/eta_min=0·0002/infer3k/__init__.py",
+      "sha": "3b31df872f5fc6e4a1d2647f8865cbad4a264202",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/(·2,1c,·2)小lr,7·5轮/eta_min=0·0002/infer3k/cfg.py",
+      "sha": "fbc88e505e7d2a111dc20def53620c001bf2c5ab",
+      "mode": "100644",
+      "bytes": 500
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/__init__.py",
+      "sha": "359207335a35ba937e31711e1dc79f195e725d1f",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/·1,·01基lr;5,10,15轮/__init__.py",
+      "sha": "2f6bf3de4421767ebc51d610e25ffd57347ef9a9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/·1,·01基lr;5,10,15轮/cfg.py",
+      "sha": "323ca90b15f2ef7832693387ed29be0a4368c66d",
+      "mode": "100644",
+      "bytes": 638
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/·5,1,2e-4小lr;2·5,5轮/__init__.py",
+      "sha": "2f6bf3de4421767ebc51d610e25ffd57347ef9a9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/·5,1,2e-4小lr;2·5,5轮/cfg.py",
+      "sha": "871fc360e1be6eb675bbfc625fc4e7b670323da4",
+      "mode": "100644",
+      "bytes": 686
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/无预热;0,1,2e-4小lr;2·5,5,7·5轮/__init__.py",
+      "sha": "355f385d814b70c2c01e980afc8b71e19a2c455d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/无预热;0,1,2e-4小lr;2·5,5,7·5轮/cfg.py",
+      "sha": "8e5282357653084607192fe4a4a9b27480d97797",
+      "mode": "100644",
+      "bytes": 769
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/模拟优val/3k,6e-4小lr/__init__.py",
+      "sha": "0fc24f997b5c139c229e2d8d5b6913daffdc9687",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/模拟优val/3k,6e-4小lr/cfg.py",
+      "sha": "f7f6551407462d37088bd8e238e6f564db66b47b",
+      "mode": "100644",
+      "bytes": 1503
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/模拟优val/5·1k,8e-4小lr/__init__.py",
+      "sha": "0fc24f997b5c139c229e2d8d5b6913daffdc9687",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/模拟优val/5·1k,8e-4小lr/cfg.py",
+      "sha": "dc2518c800212c8e8fb13c8829c79b9b0bf65474",
+      "mode": "100644",
+      "bytes": 1503
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr,(5,20c,5)轮/二轮/模拟优val/__init__.py",
+      "sha": "7bb9812bd7a4f706a720bcd1403cfa84741c4f2e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr/__init__.py",
+      "sha": "db8c88c74895bae678ac36cfb1f02b7610ae4526",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/(·2,1c,·2)小lr/cfg.py",
+      "sha": "f57ae0f40644d81124f1633a70c0ea599ff31dad",
+      "mode": "100644",
+      "bytes": 597
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/__init__.py",
+      "sha": "ebe88a1cc45e307ddafeee6946ff19ecd0c13ef8",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/_patches/17k调率,5·1k截.py",
+      "sha": "124636d67dcb52250ec8cbbcfc93286b4048557f",
+      "mode": "100644",
+      "bytes": 383
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/_patches/3.8k,1e-4小lr.py",
+      "sha": "84e10e0de07009489110039de469f9b3b53448d9",
+      "mode": "100644",
+      "bytes": 502
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/_patches/__init__.py",
+      "sha": "f5077a768816b6b31c01fe994d80d48d3d51e8d0",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/base.py",
+      "sha": "61561aa0c7ee1a4803aa4b7809f92899c6162952",
+      "mode": "100644",
+      "bytes": 811
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/__init__.py",
+      "sha": "21ace795bb320279ce307fd21ecad9cba2c08e11",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/resize_crop/224,320cr;3,5,70小占/__init__.py",
+      "sha": "20ced968db13a0ccb0ac96f8557552e40a054806",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/resize_crop/224,320cr;3,5,70小占/cfg.py",
+      "sha": "0c3b8c72a53427fc2d8a9f0168e87ca973348405",
+      "mode": "100644",
+      "bytes": 1164
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/resize_crop/__init__.py",
+      "sha": "8e999688f4946c62159879113de10d71fed3f6dc",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/sc_crop/224,320cr;3,5,70小占/__init__.py",
+      "sha": "20ced968db13a0ccb0ac96f8557552e40a054806",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/sc_crop/224,320cr;3,5,70小占/cfg.py",
+      "sha": "07ea57a391d00d1ed30a7c6324bfcadc56620a90",
+      "mode": "100644",
+      "bytes": 1135
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/sc_crop/__init__.py",
+      "sha": "8e999688f4946c62159879113de10d71fed3f6dc",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/sc_pad/224,320l;320,416,512h/__init__.py",
+      "sha": "20ced968db13a0ccb0ac96f8557552e40a054806",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/sc_pad/224,320l;320,416,512h/cfg.py",
+      "sha": "5921d430bd1552696d30f729a62170c208e8e51e",
+      "mode": "100644",
+      "bytes": 1243
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/sc_pad/__init__.py",
+      "sha": "8e999688f4946c62159879113de10d71fed3f6dc",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/square/224,320,416/__init__.py",
+      "sha": "2426a4be5144c7a38761201f5bcdc9b583926f75",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/square/224,320,416/cfg.py",
+      "sha": "4a5e6b5522bbb7f6b66db9ef2c3dd7684fbcd0da",
+      "mode": "100644",
+      "bytes": 1041
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/缩放/square/__init__.py",
+      "sha": "2426a4be5144c7a38761201f5bcdc9b583926f75",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/2,3,4轮;515std/__init__.py",
+      "sha": "579c1076159c02ca9be8971369e7072190ab6f96",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/2,3,4轮;515std/cfg.py",
+      "sha": "bd8a58fa3713407a1b2ffd69f2ad4b322f0158b6",
+      "mode": "100644",
+      "bytes": 832
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/3·8,17k;515std/__init__.py",
+      "sha": "579c1076159c02ca9be8971369e7072190ab6f96",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/3·8,17k;515std/cfg.py",
+      "sha": "d9cc0a30f1f91885cb1477c69fb4159ed3aa9a01",
+      "mode": "100644",
+      "bytes": 1053
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/5,10,15轮;515std/__init__.py",
+      "sha": "579c1076159c02ca9be8971369e7072190ab6f96",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/5,10,15轮;515std/cfg.py",
+      "sha": "959c0b1100d182f4c73e1ba5b7713a41a9c98050",
+      "mode": "100644",
+      "bytes": 832
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/__init__.py",
+      "sha": "8d0107cf267eb7b180413b3b35aada00af395903",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/__init__.py",
+      "sha": "5364581ab2eb4caa221981b9443765ceb6aae618",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,2轮/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,2轮/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,2轮/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,2轮/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,2轮/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,2轮/cfg.py",
+      "sha": "2d9e6f8af8e491548b7e4c97409f33585c498085",
+      "mode": "100644",
+      "bytes": 493
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,3k/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,3k/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,3k/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,3k/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,3k/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s奇,·005,3k/cfg.py",
+      "sha": "69ff7ccf65bd8acc479a4df586b38bdd1df51991",
+      "mode": "100644",
+      "bytes": 499
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s性,·005,3·8k/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s性,·005,3·8k/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s性,·005,3·8k/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s性,·005,3·8k/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s性,·005,3·8k/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s性,·005,3·8k/cfg.py",
+      "sha": "4c8d367c6f77c40eeb55692db36a9cb924fe52da",
+      "mode": "100644",
+      "bytes": 513
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s机,·015,3轮/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s机,·015,3轮/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s机,·015,3轮/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s机,·015,3轮/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s机,·015,3轮/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s机,·015,3轮/cfg.py",
+      "sha": "07b950ba04e832069573f8d3933d4dc8818d4ffb",
+      "mode": "100644",
+      "bytes": 493
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·005,10·2k/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·005,10·2k/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·005,10·2k/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·005,10·2k/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·005,10·2k/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·005,10·2k/cfg.py",
+      "sha": "f78a048d89c5443898095d8ca43ba910d6983b0a",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮,无背/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮,无背/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮,无背/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮,无背/cfg.py",
+      "sha": "eac45b0abfe5ef5b258a785054731f283e0a8767",
+      "mode": "100644",
+      "bytes": 532
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮/aff2次,at_score,att2aff1次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮/aff2次,at_score,att2aff1次/cfg.py",
+      "sha": "9d557e137b418e113fdcb31ef9e9cfa49e5969f4",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调上下文/infer_bests/s真,·015,2轮/cfg.py",
+      "sha": "5f10eca647f2641b6d7f619a1f83a3c7eabcb874",
+      "mode": "100644",
+      "bytes": 493
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调随机/3·8,17k;0o,12c,+2k/__init__.py",
+      "sha": "579c1076159c02ca9be8971369e7072190ab6f96",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调随机/3·8,17k;0o,12c,+2k/cfg.py",
+      "sha": "bff736eec783c41f15dd4e148f301209f0941948",
+      "mode": "100644",
+      "bytes": 928
+    },
+    {
+      "path": "configs/clip_cam/cl_loss,调基参/调随机/__init__.py",
+      "sha": "29dd5138d7ccc90405e35126c543faaf2f2fb0e0",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/__init__.py",
+      "sha": "c95f634c9bf69332a805a2074e409320e78ec270",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/base.py",
+      "sha": "bb5286749c9a8e7929add8a37c5612b5da6a7d10",
+      "mode": "100644",
+      "bytes": 526
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/__init__.py",
+      "sha": "22f2f3272ca78550cf76e1f81477fdbbf7acc7ea",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/__init__.py",
+      "sha": "bbb866d97699dee7ca5eb09ac5e9b6408ca23975",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/ann=rsw3/cfg.py",
+      "sha": "ec51511fcf251a91306cecd05dd4d6363fbc11c8",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/att1次,·6阈,aff2次,at_cam/__init__.py",
+      "sha": "18fdc4e5cae68df570ab0e89bc040ca86cc850fb",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/att1次,·6阈,aff2次,at_cam/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/att1次,·6阈,aff2次,at_cam/ann=rsw3/cfg.py",
+      "sha": "2475d809384e2c3ef5ac4934315c8d50813031c0",
+      "mode": "100644",
+      "bytes": 586
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/att1次,·6阈,aff2次,at_cam/cfg.py",
+      "sha": "ffc4dffe5d5a45c251efa347f4dc49c1e5d2a5ef",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/pad,真,15·5k迭,4650val/cfg.py",
+      "sha": "be266269325e5110f8e9626761a989c5468e4d6d",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/__init__.py",
+      "sha": "596ab93b6e460c9ba993393e73f2e1eead8b71a1",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/ann=rsw3/cfg.py",
+      "sha": "58c91d9bee2ed29a28e09347498a6a68b7c25884",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/att1次,·6阈,aff2次,at_cam/__init__.py",
+      "sha": "18fdc4e5cae68df570ab0e89bc040ca86cc850fb",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/att1次,·6阈,aff2次,at_cam/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/att1次,·6阈,aff2次,at_cam/ann=rsw3/cfg.py",
+      "sha": "2475d809384e2c3ef5ac4934315c8d50813031c0",
+      "mode": "100644",
+      "bytes": 586
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/att1次,·6阈,aff2次,at_cam/cfg.py",
+      "sha": "ffc4dffe5d5a45c251efa347f4dc49c1e5d2a5ef",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/infer_bests/scale,真,224,1·67,20·5k迭,6150val/cfg.py",
+      "sha": "4ee982bb69d87e695f17c8ff07141014303427f4",
+      "mode": "100644",
+      "bytes": 533
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/pad/2,3,4轮,15std/__init__.py",
+      "sha": "08d7be40df27d899ef13846d3e31c8480cd59122",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/pad/2,3,4轮,15std/cfg.py",
+      "sha": "83077b69248bc76f56030e668136287fa6a594b2",
+      "mode": "100644",
+      "bytes": 708
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/pad/4,6,8,30k;320,384;15std/__init__.py",
+      "sha": "08d7be40df27d899ef13846d3e31c8480cd59122",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/pad/4,6,8,30k;320,384;15std/cfg.py",
+      "sha": "63f59e2b78be11f292597ea6da3055f1e994fe0e",
+      "mode": "100644",
+      "bytes": 776
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/pad/__init__.py",
+      "sha": "118436c3e7cc8115eac6d9061834db89c0a92933",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/pad/base.py",
+      "sha": "da5fd9855d526dbd40c0d5f229fab9d7615f255f",
+      "mode": "100644",
+      "bytes": 679
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/scale/2,3,4轮,15std,调范/__init__.py",
+      "sha": "08d7be40df27d899ef13846d3e31c8480cd59122",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/scale/2,3,4轮,15std,调范/cfg.py",
+      "sha": "529fe9104268494547ee80123b88c5c47c065fbf",
+      "mode": "100644",
+      "bytes": 885
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/scale/4,6,8,30k;15std,voc范/__init__.py",
+      "sha": "08d7be40df27d899ef13846d3e31c8480cd59122",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/scale/4,6,8,30k;15std,voc范/cfg.py",
+      "sha": "5af1b5027758e4c948743d0f7e111500f419a338",
+      "mode": "100644",
+      "bytes": 820
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/scale/__init__.py",
+      "sha": "118436c3e7cc8115eac6d9061834db89c0a92933",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,cl_loss/scale/base.py",
+      "sha": "80031128ced09b65344da0d0ee81fd75a0e1ed18",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/__init__.py",
+      "sha": "c95f634c9bf69332a805a2074e409320e78ec270",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/base.py",
+      "sha": "4b94a978cafa49990d15c117e0b4509bc8ef9c27",
+      "mode": "100644",
+      "bytes": 1081
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/__init__.py",
+      "sha": "ced149beed71a856d2b9eb75cc7cf8cd3c06a2a4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/__init__.py",
+      "sha": "dd2e4e7f6ba0ee6747814e6da2d6ce8a34e561cf",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c,seed/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c,seed/cfg.py",
+      "sha": "2504a461c467106dcab1deeda4d3e0e9689768cb",
+      "mode": "100644",
+      "bytes": 737
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/1/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/1/cfg.py",
+      "sha": "22e0176260a54eca8a2a14fe675bcc33cf4bb2a7",
+      "mode": "100644",
+      "bytes": 506
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·5/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·5/cfg.py",
+      "sha": "b25aa129e6ace8b06e5072131182c6aa1234bf82",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·6/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·6/cfg.py",
+      "sha": "3d689778f05379eccd53c7f0dc5ba71ae6253d14",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·7/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·7/cfg.py",
+      "sha": "37e907d508f7a6a7aa78e6bf4048f2b42492645f",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·8/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·8/cfg.py",
+      "sha": "1751df53a32a7dbe20a13827c38b4e566952f176",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·9/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/ann=rsw3/·9/cfg.py",
+      "sha": "4b4361c6888c1571c474aacb4164bd3424a6afd5",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,·6阈,c/cfg.py",
+      "sha": "e23e784bd942384c761b680870e5f652eb07552a",
+      "mode": "100644",
+      "bytes": 583
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,调阈值,c/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/aff一次,调阈值,c/cfg.py",
+      "sha": "eb5d71e61b6c80f00e516fc6007e5aef5882bd65",
+      "mode": "100644",
+      "bytes": 978
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/1/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/1/cfg.py",
+      "sha": "cecb932984acb9c0b94c1d3371319bdb97300f2b",
+      "mode": "100644",
+      "bytes": 500
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/2/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/2/cfg.py",
+      "sha": "0250d52219abc465c24e5f77ccce392205f4f1fc",
+      "mode": "100644",
+      "bytes": 500
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/·8/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/·8/cfg.py",
+      "sha": "3c98d759c47025ebaa7c432feb85f2b7e8f576d2",
+      "mode": "100644",
+      "bytes": 501
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/·9/__init__.py",
+      "sha": "193693c2ef004ca0917637ee9de8085c42af7071",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/ann=rsw3/·9/cfg.py",
+      "sha": "65c817df6de062ca7c00ca3b8498bd3ec7c7409d",
+      "mode": "100644",
+      "bytes": 501
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/att1次,·6阈,aff2次,at_cam/__init__.py",
+      "sha": "18fdc4e5cae68df570ab0e89bc040ca86cc850fb",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/att1次,·6阈,aff2次,at_cam/ann=rsw3,·6/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/att1次,·6阈,aff2次,at_cam/ann=rsw3,·6/cfg.py",
+      "sha": "e93c04538519d7b75a5e79461ff6be7bdbdcce47",
+      "mode": "100644",
+      "bytes": 504
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/att1次,·6阈,aff2次,at_cam/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/att1次,·6阈,aff2次,at_cam/ann=rsw3/cfg.py",
+      "sha": "2475d809384e2c3ef5ac4934315c8d50813031c0",
+      "mode": "100644",
+      "bytes": 586
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/att1次,·6阈,aff2次,at_cam/cfg.py",
+      "sha": "ffc4dffe5d5a45c251efa347f4dc49c1e5d2a5ef",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/cfg.py",
+      "sha": "512d973f88bbe4e2be37559bed85ec0296100ef8",
+      "mode": "100644",
+      "bytes": 548
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/调aff次,·7阈,c/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/infer_bests/ps真6,共c,真,75k总,45k/调aff次,·7阈,c/cfg.py",
+      "sha": "9bbe1ad0a0000966d5ef2a0e8f01e89f72f0d250",
+      "mode": "100644",
+      "bytes": 969
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/ps自c真6,共ctx,调迭,调范/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/ps自c真6,共ctx,调迭,调范/cfg.py",
+      "sha": "c4b68863e9e05e558b18b71bf60646dd38cbd9f6",
+      "mode": "100644",
+      "bytes": 1557
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/ps自c真6,调迭,调范/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "configs/clip_cam/coco,离线伪真,CI/ps自c真6,调迭,调范/cfg.py",
+      "sha": "9cb5607fe8ae070cf6101d39f1d1b650428f4775",
+      "mode": "100644",
+      "bytes": 980
+    },
+    {
+      "path": "configs/clip_cam/coco_base.py",
+      "sha": "f59ab844e18bbf1d2ff7f66943c35b033ede75f3",
+      "mode": "100644",
+      "bytes": 332
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/16到384,等比迭,50轮/__init__.py",
+      "sha": "4d8de25015d943f346992964d0eccf8a1cc9a125",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/16到384,等比迭,50轮/cfg.py",
+      "sha": "042932f0288d5afff9825ac6fd6ff456c5b33a86",
+      "mode": "100644",
+      "bytes": 970
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/__init__.py",
+      "sha": "fc33f9426c895729d5d4c399bc6e48302d2d0b9f",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/__init__.py",
+      "sha": "8cfdc326487b2996bd7703d1471faeffdaea089e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/cfg.py",
+      "sha": "c5959923f3fbb4cfb284b6cfe640327d98c8e675",
+      "mode": "100644",
+      "bytes": 789
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/__init__.py",
+      "sha": "65d4eb67d318fb59e702513f9ebc527eeea285fe",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/__init__.py",
+      "sha": "7c3bf28ee76bdefa60b377445a5d7b407b17058b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final,val/aff2次,at_cam,att1次,ce_nopp_crf,mask/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final,val/aff2次,at_cam,att1次,ce_nopp_crf,mask/cfg.py",
+      "sha": "2cfcd1afc2694100fcf694863cd74c35f98b139b",
+      "mode": "100644",
+      "bytes": 855
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final,val/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final,val/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "d7ecaa5ab21dc30b7d390fa2da79d89ce60065a0",
+      "mode": "100644",
+      "bytes": 781
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final,val/cfg.py",
+      "sha": "ba430c20ac54c481e163c3e2a09d5a5f8fdea172",
+      "mode": "100644",
+      "bytes": 453
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/__init__.py",
+      "sha": "7c3bf28ee76bdefa60b377445a5d7b407b17058b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff,crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff,crf/cfg.py",
+      "sha": "a59cc1ebf1e9e9b8b6ad76ee734063a8cd25ebb6",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,ce_nopp_crf,mask/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,ce_nopp_crf,mask/cfg.py",
+      "sha": "56ca45b3e45ae42e3e854cf784cd6b50e2bfed3e",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,调crf/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,调crf/dp_clip_es/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,调crf/dp_clip_es/cfg.py",
+      "sha": "780a18a53fe64603e3a5854128250d9f138e8099",
+      "mode": "100644",
+      "bytes": 1079
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,调crf/调scale/__init__.py",
+      "sha": "139aaa6c2bbc82c7e36266843e5bbd5045b27372",
+      "mode": "100644",
+      "bytes": 188
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,att1次,调crf/调scale/cfg.py",
+      "sha": "fd8c5732d8f455e78a85767f8aaf3e7d598dce04",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,调att次,mask阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_cam,调att次,mask阈/cfg.py",
+      "sha": "ab252cb517a0df4b0cd03cae8fde3e68e32cef0b",
+      "mode": "100644",
+      "bytes": 1105
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "5c97645b5a587740b6783c62ad28dd1ad1ca861d",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/ce_nopp,反调aff次,at_x,att次/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/ce_nopp,反调aff次,at_x,att次/cfg.py",
+      "sha": "d6c3ffd82b066ea1c2ab8b76bfdb9be0e0eef7a4",
+      "mode": "100644",
+      "bytes": 1056
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/cfg.py",
+      "sha": "fe277ea98c841f107c6875cbb3c75f3f18961ddf",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/调aff_at,aff次数/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/ini,aug/rand_seed=20/infer/final/调aff_at,aff次数/cfg.py",
+      "sha": "11fdd1ad0e82c31a722e9b7182f383669fb3602e",
+      "mode": "100644",
+      "bytes": 900
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/采小样/__init__.py",
+      "sha": "fc33f9426c895729d5d4c399bc6e48302d2d0b9f",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/32,调随机/采小样/cfg.py",
+      "sha": "19ea8e4bf2d254cd215b19742b0db2773f2d87c8",
+      "mode": "100644",
+      "bytes": 918
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/__init__.py",
+      "sha": "2e84cd40b36a5c21ba860b8b7e68d25b1582711c",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,l1_only,小样/base.py",
+      "sha": "1f8101ca897780ed34317fd1d068bfe817aaa511",
+      "mode": "100644",
+      "bytes": 1135
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/__init__.py",
+      "sha": "e6e1b70e74c72d38d964fef0a757571e7d1c6202",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/base.py",
+      "sha": "78b290279f8a6bc27b3531acbd2437ca22553633",
+      "mode": "100644",
+      "bytes": 451
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l12,加权,is训max/__init__.py",
+      "sha": "4aa0ae0f31c277bf135b53f4520c5e4521db4ccf",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l12,加权,is训max/cfg.py",
+      "sha": "5513d5aac0def8a7f03cbc7f5ddc6b9f207e5d6a",
+      "mode": "100644",
+      "bytes": 805
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l2,bx2f,2到16kx2/__init__.py",
+      "sha": "0738f30a77fa4e052a3765cbc01eb49d0db0a659",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l2,bx2f,2到16kx2/cfg.py",
+      "sha": "a91a86fe39fdf2b3a9b89c8e271ebc1d91ce75ba",
+      "mode": "100644",
+      "bytes": 768
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l2,fb等权,8到64k乘2/__init__.py",
+      "sha": "0738f30a77fa4e052a3765cbc01eb49d0db0a659",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l2,fb等权,8到64k乘2/cfg.py",
+      "sha": "b59320db0e32b6a720efd7707625ceb374cfeaa7",
+      "mode": "100644",
+      "bytes": 771
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l2,调权/__init__.py",
+      "sha": "0738f30a77fa4e052a3765cbc01eb49d0db0a659",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/gcam,调CI/l2,调权/cfg.py",
+      "sha": "e997b7b6e3a665b3fb7a2f97f184ec010c2505b6",
+      "mode": "100644",
+      "bytes": 653
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/__init__.py",
+      "sha": "ebe88a1cc45e307ddafeee6946ff19ecd0c13ef8",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/base.py",
+      "sha": "a72af591c3d94fab0bdfa0fcba0e9c0a33d65e84",
+      "mode": "100644",
+      "bytes": 433
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/4,64c,x2之n_ctx/__init__.py",
+      "sha": "1efdd43091e8ffc3f20a1409f989a3727c5d5437",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/4,64c,x2之n_ctx/cfg.py",
+      "sha": "a2ef18aab8cc1c47a54b3fbd14853ca67dfe8831",
+      "mode": "100644",
+      "bytes": 630
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/__init__.py",
+      "sha": "88e030db47561b9e054863affb8c3272a373a13b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/4,64c,x2之n_ctx/__init__.py",
+      "sha": "1efdd43091e8ffc3f20a1409f989a3727c5d5437",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/4,64c,x2之n_ctx/cfg.py",
+      "sha": "3520fc5308b0b5d21676a838afbb5bd8feb16185",
+      "mode": "100644",
+      "bytes": 1347
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/4,8,16之n_ctx,csc/__init__.py",
+      "sha": "1efdd43091e8ffc3f20a1409f989a3727c5d5437",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/4,8,16之n_ctx,csc/cfg.py",
+      "sha": "62ffe079bcd503b8d5b3ec12b89c935f9d55e075",
+      "mode": "100644",
+      "bytes": 847
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/8,16,32之n_ctx,csc,头中/__init__.py",
+      "sha": "1efdd43091e8ffc3f20a1409f989a3727c5d5437",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/8,16,32之n_ctx,csc,头中/cfg.py",
+      "sha": "f7eb485b17b2aa51c0426b1aca53002f1374a769",
+      "mode": "100644",
+      "bytes": 924
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/8,16,32之n_ctx,csc,无类名/__init__.py",
+      "sha": "2d23acce3c54db6ff9cfcfb3fe397c23f9a52509",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/8,16,32之n_ctx,csc,无类名/cfg.py",
+      "sha": "17a7a9a66432bd54c321d732dc5cace5a1884af9",
+      "mode": "100644",
+      "bytes": 1863
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/M=8,16,csc,bg无类名,头/__init__.py",
+      "sha": "2d23acce3c54db6ff9cfcfb3fe397c23f9a52509",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/M=8,16,csc,bg无类名,头/cfg.py",
+      "sha": "a69988cba26db94dff47bc60b9ec6c346c02f466",
+      "mode": "100644",
+      "bytes": 1254
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/M=8,16;25bg无类名,头尾/__init__.py",
+      "sha": "2d23acce3c54db6ff9cfcfb3fe397c23f9a52509",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/M=8,16;25bg无类名,头尾/cfg.py",
+      "sha": "cafc829924f9833a83cff6fdacb12c95b2fbc351",
+      "mode": "100644",
+      "bytes": 942
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调上下文/r0流,·125初ctx/__init__.py",
+      "sha": "c4e4233e98c6d7f8d0b512d8f4f3034d034f4098",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调随机/M16_V1,变数据流/__init__.py",
+      "sha": "5355252b781be1dd10f9810626ad96f98e95b7c1",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调随机/M16_V1,变数据流/cfg.py",
+      "sha": "7a9ecc1c91aaff8a79d215f49188691dcabb7709",
+      "mode": "100644",
+      "bytes": 660
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调随机/__init__.py",
+      "sha": "c38f006f05dea3e5f66076d101b5cfedc852ab58",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调随机/r0数据流,变初ctx/__init__.py",
+      "sha": "5355252b781be1dd10f9810626ad96f98e95b7c1",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/l1_only,调基参/调随机/r0数据流,变初ctx/cfg.py",
+      "sha": "a061c43bf48b52f0ef3168d58d612279fb726c03",
+      "mode": "100644",
+      "bytes": 2320
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/__init__.py",
+      "sha": "adc28144b1f6603319649a62f7c572d7187e24eb",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/__init__.py",
+      "sha": "3a20f8c024a4281eb53db712cabda758d61875b2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/base.py",
+      "sha": "2dc6016999130df2aa8874ac6b9a494f76a501b1",
+      "mode": "100644",
+      "bytes": 397
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100,VL/__init__.py",
+      "sha": "1164b613bc55a583db82dd6ec2527a54c72bf0f9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100,VL/cfg.py",
+      "sha": "0d84251251eff317d6a52c388f3e9c756207e67f",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100,clip336/__init__.py",
+      "sha": "1164b613bc55a583db82dd6ec2527a54c72bf0f9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100,clip336/cfg.py",
+      "sha": "48e5e8ddb87d445314edfdcc01b7de67fe1c6955",
+      "mode": "100644",
+      "bytes": 1018
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/__init__.py",
+      "sha": "1164b613bc55a583db82dd6ec2527a54c72bf0f9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/cfg.py",
+      "sha": "051b6c208080a8d203e1d98275d44b3ce092ba29",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/__init__.py",
+      "sha": "ae203eb9d838e6803e7f6c615dcb5bebf135d21d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/aff2次,at_cam,att1次,ce_nopp_crf,mask/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/aff2次,at_cam,att1次,ce_nopp_crf,mask/cfg.py",
+      "sha": "56ca45b3e45ae42e3e854cf784cd6b50e2bfed3e",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/aff2次,at_cam,att1次,·5掩阈,ce_npp,mask/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/aff2次,at_cam,att1次,·5掩阈,ce_npp,mask/cfg.py",
+      "sha": "7180c0081b95ed3d0bc5cce50f8f9c4bceb5a928",
+      "mode": "100644",
+      "bytes": 913
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "5c97645b5a587740b6783c62ad28dd1ad1ca861d",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/10200/cfg.py",
+      "sha": "bf3fafc6e98458a7fe90a0ae1fadfcd8737b0154",
+      "mode": "100644",
+      "bytes": 391
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/__init__.py",
+      "sha": "30fcf91479f47b64343360d4fb06667d3cd73060",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "c864569932a93c499d9db7dbfa7856fdcf1eb8e8",
+      "mode": "100644",
+      "bytes": 898
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final,val/cfg.py",
+      "sha": "1166f173e3291fcdfd5c21842a63f271ddab1e27",
+      "mode": "100644",
+      "bytes": 436
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/__init__.py",
+      "sha": "c44eb4a621183d7acd08604b29264601ced8c8cb",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/aff2次,at_cam,att1次,ce_nopp_crf,mask/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/aff2次,at_cam,att1次,ce_nopp_crf,mask/cfg.py",
+      "sha": "56ca45b3e45ae42e3e854cf784cd6b50e2bfed3e",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/aff2次,at_cam,att1次,·5掩阈,ce_npp,mask/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/aff2次,at_cam,att1次,·5掩阈,ce_npp,mask/cfg.py",
+      "sha": "7180c0081b95ed3d0bc5cce50f8f9c4bceb5a928",
+      "mode": "100644",
+      "bytes": 913
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自cl_loss,5100/infer/final/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "5c97645b5a587740b6783c62ad28dd1ad1ca861d",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自真152a无背,csc/__init__.py",
+      "sha": "543f0546472fe5f12cd6b8782ab5b46617c81a78",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自真152a无背,csc/bg无类名,头名,s机,M=16/__init__.py",
+      "sha": "f460934c0c9a1c2d23e72495272b84a7bea9624e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/ps自真152a无背,csc/bg无类名,头名,s机,M=16/cfg.py",
+      "sha": "8e86266e935b1ccdd53276b6ca7eb4459f701e93",
+      "mode": "100644",
+      "bytes": 849
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/__init__.py",
+      "sha": "c44b4ff92ace67aa5c237f5649cab0b19e8f7cc3",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/__init__.py",
+      "sha": "543f0546472fe5f12cd6b8782ab5b46617c81a78",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/__init__.py",
+      "sha": "f460934c0c9a1c2d23e72495272b84a7bea9624e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/cfg.py",
+      "sha": "cf2c26c5d719d66a83b3fca5fa55d68862382f21",
+      "mode": "100644",
+      "bytes": 907
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/__init__.py",
+      "sha": "0902b4da1e1ced813b4775df4ba3f19e9024641b",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,train/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "6e3e4ad70e9114492c703fadeeff7da63c3c1b41",
+      "mode": "100644",
+      "bytes": 770
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈/cfg.py",
+      "sha": "f4fbca5b20c22dec89cf247c3860b3187e1fea23",
+      "mode": "100644",
+      "bytes": 543
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,train/cfg.py",
+      "sha": "d1a701f4a6ed3b3ae46570d2b9eca85123858eaf",
+      "mode": "100644",
+      "bytes": 654
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "c864569932a93c499d9db7dbfa7856fdcf1eb8e8",
+      "mode": "100644",
+      "bytes": 898
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,val/aff2次,at_cam,att1次,·5掩阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,val/aff2次,at_cam,att1次,·5掩阈/cfg.py",
+      "sha": "ba6318fd5ea5e6d23add0371db7526ccf7a159c8",
+      "mode": "100644",
+      "bytes": 541
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final,val/cfg.py",
+      "sha": "54c58dc6fd10826f0ab3c092a431c631a53ad33e",
+      "mode": "100644",
+      "bytes": 652
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "86bea311783d302bb870337709c71a622e45f5b7",
+      "mode": "100644",
+      "bytes": 739
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈/cfg.py",
+      "sha": "2840d3e356c0e40433015e33a238e76f48cf4052",
+      "mode": "100644",
+      "bytes": 511
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,头名,s机,M=16/infer/final/cfg.py",
+      "sha": "8e11c3dcbb2e089c405bc1481991235f5d49eb38",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/__init__.py",
+      "sha": "4e356060a4400625b960e792062a7a7e79e99c46",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/cfg.py",
+      "sha": "1eeca7e05a27259810ce390f4dcb27efe59f3104",
+      "mode": "100644",
+      "bytes": 860
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/infer/__init__.py",
+      "sha": "0902b4da1e1ced813b4775df4ba3f19e9024641b",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/infer/final,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "c864569932a93c499d9db7dbfa7856fdcf1eb8e8",
+      "mode": "100644",
+      "bytes": 898
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/bg无类名,尾名,s随,M=8/infer/final,val/cfg.py",
+      "sha": "659c401b2b8d63084f58e3d82693c892b58033a2",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/s随,M=16/__init__.py",
+      "sha": "f460934c0c9a1c2d23e72495272b84a7bea9624e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/s随,M=16/cfg.py",
+      "sha": "207b287cfbb026ef9e22408a0d89d78dea201871",
+      "mode": "100644",
+      "bytes": 829
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/头名,s真,M=16/__init__.py",
+      "sha": "f460934c0c9a1c2d23e72495272b84a7bea9624e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,csc/头名,s真,M=16/cfg.py",
+      "sha": "c850cc73681a3a7873a48ff8b7465593b43afcd5",
+      "mode": "100644",
+      "bytes": 875
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/__init__.py",
+      "sha": "1164b613bc55a583db82dd6ec2527a54c72bf0f9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/cfg.py",
+      "sha": "c3aff3a4c54e73ec9f63c083f25347c32164c4e1",
+      "mode": "100644",
+      "bytes": 601
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/infer/__init__.py",
+      "sha": "30fcf91479f47b64343360d4fb06667d3cd73060",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/infer/final,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "c864569932a93c499d9db7dbfa7856fdcf1eb8e8",
+      "mode": "100644",
+      "bytes": 898
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s性,M=8/infer/final,val/cfg.py",
+      "sha": "f25dee502f1be61d8bb150a5320e62b994d75d36",
+      "mode": "100644",
+      "bytes": 486
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s真/__init__.py",
+      "sha": "1164b613bc55a583db82dd6ec2527a54c72bf0f9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自cl_loss,5100,s真/cfg.py",
+      "sha": "f4c43efb5ab925b1acfb9ac46d3584eceba58da3",
+      "mode": "100644",
+      "bytes": 602
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/__init__.py",
+      "sha": "543f0546472fe5f12cd6b8782ab5b46617c81a78",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/__init__.py",
+      "sha": "f460934c0c9a1c2d23e72495272b84a7bea9624e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/cfg.py",
+      "sha": "51977888d9f843797b95060d034b9b4d42c90fd8",
+      "mode": "100644",
+      "bytes": 843
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/__init__.py",
+      "sha": "0902b4da1e1ced813b4775df4ba3f19e9024641b",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "6e3e4ad70e9114492c703fadeeff7da63c3c1b41",
+      "mode": "100644",
+      "bytes": 770
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,seed/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,seed/cfg.py",
+      "sha": "67bc27ccd1add57c4f789291b901a39aa892ce1f",
+      "mode": "100644",
+      "bytes": 749
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,seed/vote,sam_default/__init__.py",
+      "sha": "e3ff03aaa2cdb98cd6b492d930573827075c7be4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈,seed/vote,sam_default/cfg.py",
+      "sha": "86d2018456a5144ac02a486fe343ecf0e8027add",
+      "mode": "100644",
+      "bytes": 817
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/aff2次,at_cam,att1次,·5掩阈/cfg.py",
+      "sha": "f4fbca5b20c22dec89cf247c3860b3187e1fea23",
+      "mode": "100644",
+      "bytes": 543
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final,train/cfg.py",
+      "sha": "67e8eb549bb2e8b5b0a9008efc02fa53f9a7eabd",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff0次,seed/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff0次,seed/cfg.py",
+      "sha": "39085f640eaf418e4938bd8e368b7e2a4ebfb85e",
+      "mode": "100644",
+      "bytes": 666
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff0次,seed/vote,sam_default/__init__.py",
+      "sha": "e3ff03aaa2cdb98cd6b492d930573827075c7be4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff0次,seed/vote,sam_default/cfg.py",
+      "sha": "98386d681eea6a88862a100faffdae6b4edadb19",
+      "mode": "100644",
+      "bytes": 790
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "86bea311783d302bb870337709c71a622e45f5b7",
+      "mode": "100644",
+      "bytes": 739
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,seed/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,seed/cfg.py",
+      "sha": "bebc1e3b25b8b4a054b7ae5fbb348d4850b2e759",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,seed/vote,sam_default/__init__.py",
+      "sha": "e3ff03aaa2cdb98cd6b492d930573827075c7be4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈,seed/vote,sam_default/cfg.py",
+      "sha": "c2d5df5882e404a06424c5c846a5fbf46183f44f",
+      "mode": "100644",
+      "bytes": 835
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/aff2次,at_cam,att1次,·5掩阈/cfg.py",
+      "sha": "2840d3e356c0e40433015e33a238e76f48cf4052",
+      "mode": "100644",
+      "bytes": 511
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/ann=rsw3/__init__.py",
+      "sha": "93472e5594914f1bf5faf5f1021119809ef70280",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/离线伪真,CI/l1/·125初/ps自真152a,csc/bg无类名,头名,s机,M=16/infer/final/ann=rsw3/cfg.py",
+      "sha": "8a6f88d32dc05d7c23d3cccb42c0b8e0a4a31c27",
+      "mode": "100644",
+      "bytes": 1044
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/__init__.py",
+      "sha": "d863eebe40360a9428aa9dad90e6f25f150ff500",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls,l1/__init__.py",
+      "sha": "43d68975c2477b22e3ea52a92bfaebcb38fef898",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls,l1/cfg.py",
+      "sha": "1b275da5e506620a794ae75af5f394b2bc339acd",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls,l1/infer/__init__.py",
+      "sha": "2d70855e9e577dd5524f27812eb7cb5bae2c1f35",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls,l1/infer/final/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls,l1/infer/final/cfg.py",
+      "sha": "b72e1f755939faa555c318ef582d4a887bed88a6",
+      "mode": "100644",
+      "bytes": 386
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls_only/__init__.py",
+      "sha": "43d68975c2477b22e3ea52a92bfaebcb38fef898",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls_only/cfg.py",
+      "sha": "15803571935810e79ec21bc251359f4fcf3fdcfa",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls_only/infer/__init__.py",
+      "sha": "2d70855e9e577dd5524f27812eb7cb5bae2c1f35",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls_only/infer/final/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/cls_only/infer/final/cfg.py",
+      "sha": "829482949b675ee33867866a2fdb6505f6cc312d",
+      "mode": "100644",
+      "bytes": 389
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/__init__.py",
+      "sha": "43d68975c2477b22e3ea52a92bfaebcb38fef898",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/cfg.py",
+      "sha": "2e11781acb8666b68a8ee9fc9c28e05bf438257a",
+      "mode": "100644",
+      "bytes": 680
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff,crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff,crf/cfg.py",
+      "sha": "a59cc1ebf1e9e9b8b6ad76ee734063a8cd25ebb6",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff/cfg.py",
+      "sha": "6d451c0f733521079fdc2c776bd3a818e0e3b14b",
+      "mode": "100644",
+      "bytes": 466
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,ce_npp,mask/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,ce_npp,mask/cfg.py",
+      "sha": "7180c0081b95ed3d0bc5cce50f8f9c4bceb5a928",
+      "mode": "100644",
+      "bytes": 913
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调crf/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调crf/dp_clip_es/__init__.py",
+      "sha": "8526aa8b93e6e7813a3241b57bd968e552cd1d31",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调crf/dp_clip_es/cfg.py",
+      "sha": "3fed7a154d3a7f070a5bb804ab835ab050efcac6",
+      "mode": "100644",
+      "bytes": 1097
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调crf/调scale/__init__.py",
+      "sha": "139aaa6c2bbc82c7e36266843e5bbd5045b27372",
+      "mode": "100644",
+      "bytes": 188
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调crf/调scale/cfg.py",
+      "sha": "79ea54b1333103f74c80c62b7e3e902b3c5dd00a",
+      "mode": "100644",
+      "bytes": 1087
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调to_io_bbox/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,att1次,·5掩阈,调to_io_bbox/cfg.py",
+      "sha": "08142cb8e15d0584d35f8a3ff4ff74dd8fce8d75",
+      "mode": "100644",
+      "bytes": 1001
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,调att次,mask阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_cam,调att次,mask阈/cfg.py",
+      "sha": "ab252cb517a0df4b0cd03cae8fde3e68e32cef0b",
+      "mode": "100644",
+      "bytes": 1105
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "5c97645b5a587740b6783c62ad28dd1ad1ca861d",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/cfg.py",
+      "sha": "fe9e2a0c79e07d39340655b3d30277046d4987b2",
+      "mode": "100644",
+      "bytes": 449
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/调aff_at,aff次数/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,cuda/调aff_at,aff次数/cfg.py",
+      "sha": "11fdd1ad0e82c31a722e9b7182f383669fb3602e",
+      "mode": "100644",
+      "bytes": 900
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,fp16/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,fp16/cfg.py",
+      "sha": "dfc5a564ab1c9c312c8263d61f05705e55bce1a6",
+      "mode": "100644",
+      "bytes": 437
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,val/aff2次,at_cam,att1次,·5掩阈,ce_npp/cfg.py",
+      "sha": "c864569932a93c499d9db7dbfa7856fdcf1eb8e8",
+      "mode": "100644",
+      "bytes": 898
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,val/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,val/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "d7ecaa5ab21dc30b7d390fa2da79d89ce60065a0",
+      "mode": "100644",
+      "bytes": 781
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final,val/cfg.py",
+      "sha": "64f8681daddbcba354c04d600e669df95939fed6",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only,amp/infer/final/cfg.py",
+      "sha": "22836b6c74646be9174c28640093a98b746440df",
+      "mode": "100644",
+      "bytes": 392
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only/__init__.py",
+      "sha": "43d68975c2477b22e3ea52a92bfaebcb38fef898",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only/cfg.py",
+      "sha": "5802dcb934def3d90f1c10ad2eb35bf8242b3760",
+      "mode": "100644",
+      "bytes": 491
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only/infer/__init__.py",
+      "sha": "2d70855e9e577dd5524f27812eb7cb5bae2c1f35",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only/infer/final/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调GCAM损/l1_only/infer/final/cfg.py",
+      "sha": "1ab6b120023e76a0b80c24ea8d381a825d6a4039",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "configs/clip_cam/调cls/__init__.py",
+      "sha": "724f4e014e20e33711075da76db6917411c362c3",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/base.py",
+      "sha": "9256accc5e4e52f81c1e96a453ea3c022eb21b01",
+      "mode": "100644",
+      "bytes": 435
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/__init__.py",
+      "sha": "1184dd10fbfdde636b25a3cde176d392c4745fb2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/base.py",
+      "sha": "246056fc475a89dfa039216466027c806edd5af2",
+      "mode": "100644",
+      "bytes": 1064
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/可学投,1s,-20b,e-1-3lr/__init__.py",
+      "sha": "da6f98109478b28eb1c6b2c83436a63c5303961b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/可学投,1s,-20b,e-1-3lr/cfg.py",
+      "sha": "a1bcf0dbf2e99919159b76d4b185e49b1718d49c",
+      "mode": "100644",
+      "bytes": 506
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/可学投,1s,-20b,e-1-3lr/infer,proj_lr=0.001/10200/__init__.py",
+      "sha": "ae203eb9d838e6803e7f6c615dcb5bebf135d21d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/可学投,1s,-20b,e-1-3lr/infer,proj_lr=0.001/10200/cfg.py",
+      "sha": "b98e29b2bb88513eecc606309869f713560738af",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "configs/clip_cam/调cls/bce/可学投,1s,-20b,e-1-3lr/infer,proj_lr=0.001/__init__.py",
+      "sha": "30fcf91479f47b64343360d4fb06667d3cd73060",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl,·2sm_logits_sharp/__init__.py",
+      "sha": "1184dd10fbfdde636b25a3cde176d392c4745fb2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl,·2sm_logits_sharp/base.py",
+      "sha": "06b62b498a7af515a2fd5d26565b63cb6c20a9ba",
+      "mode": "100644",
+      "bytes": 1147
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl,·2sm_logits_sharp/is_bt_mean/__init__.py",
+      "sha": "17e6cfcbc6c40f195044b669efea7e9eca7d1cfa",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl,·2sm_logits_sharp/is_bt_mean/cfg.py",
+      "sha": "2990247ee582786aa19a9addb93fe3dbb296b64a",
+      "mode": "100644",
+      "bytes": 530
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl,·2sm_logits_sharp/sharp,CV,CV2/__init__.py",
+      "sha": "17e6cfcbc6c40f195044b669efea7e9eca7d1cfa",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl,·2sm_logits_sharp/sharp,CV,CV2/cfg.py",
+      "sha": "885b47463edf444b823e35cb28334246b8ed38f0",
+      "mode": "100644",
+      "bytes": 538
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss,sample_mean/__init__.py",
+      "sha": "1184dd10fbfdde636b25a3cde176d392c4745fb2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss,sample_mean/cfg.py",
+      "sha": "8f7537958bcdf4df961a31015ede390b2a03e8c1",
+      "mode": "100644",
+      "bytes": 683
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss,sample_mean/重现/2子迭/__init__.py",
+      "sha": "d0b9f09adb70e0ba2d4b260399f6f36d47f20631",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss,sample_mean/重现/2子迭/cfg.py",
+      "sha": "3a65f72ee98a4cfa12e843220a4e622b0afc9a78",
+      "mode": "100644",
+      "bytes": 334
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss,sample_mean/重现/__init__.py",
+      "sha": "7d786ce319cea4302baa2b2d0deaa20454bf57df",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/__init__.py",
+      "sha": "1184dd10fbfdde636b25a3cde176d392c4745fb2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/cfg.py",
+      "sha": "78d43141bd7527c54fe1539367785db00bcfc945",
+      "mode": "100644",
+      "bytes": 680
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100,val/__init__.py",
+      "sha": "8194a3095975c0d532c14943ce081bb2bae2160b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100,val/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100,val/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "d7ecaa5ab21dc30b7d390fa2da79d89ce60065a0",
+      "mode": "100644",
+      "bytes": 781
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100,val/cfg.py",
+      "sha": "23429b79d1149085f125a272eaae6ed8dfafb13f",
+      "mode": "100644",
+      "bytes": 418
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/__init__.py",
+      "sha": "ae203eb9d838e6803e7f6c615dcb5bebf135d21d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff,crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff,crf/cfg.py",
+      "sha": "a59cc1ebf1e9e9b8b6ad76ee734063a8cd25ebb6",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff/cfg.py",
+      "sha": "6d451c0f733521079fdc2c776bd3a818e0e3b14b",
+      "mode": "100644",
+      "bytes": 466
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,att2aff1次,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,att2aff1次,ce_npp_crf,mask/cfg.py",
+      "sha": "47eae30253777efa11a53359fa4536c1559f92d1",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "5c97645b5a587740b6783c62ad28dd1ad1ca861d",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调att次,mask阈/__init__.py",
+      "sha": "b1a2b1fa8a180436829cdfd5a3dbd295cf4fcf66",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调att次,mask阈/cfg.py",
+      "sha": "13a4cf5cd1af7447f4ada0dcbaf3e3c8e5867368",
+      "mode": "100644",
+      "bytes": 1107
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/base.py",
+      "sha": "a66db480a965a95aeeb731d34364107a131acc61",
+      "mode": "100644",
+      "bytes": 757
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/clip_es,no_pp/__init__.py",
+      "sha": "e48cce79aa5444b12386e4f1022db0be256ca6de",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/clip_es,no_pp/cfg.py",
+      "sha": "92d9bb0db85b98a644509ae1d04d317dc2f539a1",
+      "mode": "100644",
+      "bytes": 536
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/clip_es/__init__.py",
+      "sha": "e48cce79aa5444b12386e4f1022db0be256ca6de",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/clip_es/cfg.py",
+      "sha": "ae3f203659231f38eaca78dfd90380385c0fae9a",
+      "mode": "100644",
+      "bytes": 404
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/调scale/__init__.py",
+      "sha": "e48cce79aa5444b12386e4f1022db0be256ca6de",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,at_score,调crf/调scale/cfg.py",
+      "sha": "92f83931fc37f3913b40b8cb24af8e913abf04a3",
+      "mode": "100644",
+      "bytes": 580
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,crf/cfg.py",
+      "sha": "6b9b171b80be0865a22ce45b34d77f7b8dacc151",
+      "mode": "100644",
+      "bytes": 571
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,调to_io_bbox/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff2次,调to_io_bbox/cfg.py",
+      "sha": "875852eecbc06d6482d2fe1f22447b1bd92bf899",
+      "mode": "100644",
+      "bytes": 1026
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff_at_score,crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/aff_at_score,crf/cfg.py",
+      "sha": "b0d2cbd88ae7239c6f9691ab9222d429d6a2b29a",
+      "mode": "100644",
+      "bytes": 932
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/cfg.py",
+      "sha": "0d64c00c2ecdd521647c4f00f3ebd826d6220aef",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/调aff次,aff_at_score/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/调aff次,aff_at_score/cfg.py",
+      "sha": "c7e0bf996777cc4627d789366d8bf02e8f834fde",
+      "mode": "100644",
+      "bytes": 767
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/调aff次/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/5100/调aff次/cfg.py",
+      "sha": "cd3d0d4107542baa8211818e7cdbed0331cb6e49",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/__init__.py",
+      "sha": "30fcf91479f47b64343360d4fb06667d3cd73060",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/迭3·4k,17k,3.4k/__init__.py",
+      "sha": "ae203eb9d838e6803e7f6c615dcb5bebf135d21d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/infer/迭3·4k,17k,3.4k/cfg.py",
+      "sha": "242d86830c9e5536357f8263c3ff7ceae7b547d0",
+      "mode": "100644",
+      "bytes": 1638
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/重现/1子迭/__init__.py",
+      "sha": "d0b9f09adb70e0ba2d4b260399f6f36d47f20631",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/重现/1子迭/cfg.py",
+      "sha": "950bb35e56ca7d3350a77328eca5773d8e88ac36",
+      "mode": "100644",
+      "bytes": 287
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/重现/2子迭/__init__.py",
+      "sha": "d0b9f09adb70e0ba2d4b260399f6f36d47f20631",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/重现/2子迭/cfg.py",
+      "sha": "495da7e8e1c2837f239512ec828e03fd99e0414b",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "configs/clip_cam/调cls/cl_loss/重现/__init__.py",
+      "sha": "0b66281293b18e01e82e0895268b40f709282b80",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/__init__.py",
+      "sha": "1184dd10fbfdde636b25a3cde176d392c4745fb2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/base.py",
+      "sha": "dfd65f12c41d74ba1febd64f5e4d4dadc526a73d",
+      "mode": "100644",
+      "bytes": 762
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/学阈,20初,e-1-3lr/__init__.py",
+      "sha": "191cc625e3077960283993d304b814e6dd533e7d",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/学阈,20初,e-1-3lr/cfg.py",
+      "sha": "fb208aca05c2ef0d99c703ad3d149689ebf904af",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/无阈/__init__.py",
+      "sha": "191cc625e3077960283993d304b814e6dd533e7d",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/无阈/cfg.py",
+      "sha": "b3cc8d92f68d80b33984dd5df70f5851a0e09117",
+      "mode": "100644",
+      "bytes": 382
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/无阈/infer/5100/__init__.py",
+      "sha": "ae203eb9d838e6803e7f6c615dcb5bebf135d21d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/无阈/infer/5100/cfg.py",
+      "sha": "778eb8b414b8d4c953dd19f95621033d33a6413a",
+      "mode": "100644",
+      "bytes": 390
+    },
+    {
+      "path": "configs/clip_cam/调cls/su/无阈/infer/__init__.py",
+      "sha": "30fcf91479f47b64343360d4fb06667d3cd73060",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/debug/__init__.py",
+      "sha": "43d68975c2477b22e3ea52a92bfaebcb38fef898",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/debug/cfg.py",
+      "sha": "1b275da5e506620a794ae75af5f394b2bc339acd",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "configs/debug/infer/__init__.py",
+      "sha": "2d70855e9e577dd5524f27812eb7cb5bae2c1f35",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/debug/infer/final/__init__.py",
+      "sha": "15f57c547544fff86a1d2edf61230e3926283a15",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/debug/infer/final/cfg.py",
+      "sha": "e9a86693eb8e37838490f353b6e13c0e46dfdc33",
+      "mode": "100644",
+      "bytes": 366
+    },
+    {
+      "path": "configs/infer_voc/__init__.py",
+      "sha": "49fdd8dd1016b81d36a25f1c2e1dc43f3fff76ce",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/_patches/__init__.py",
+      "sha": "1ebff3aa5c994a4e58e0b2eaa2e97ecbf4307eac",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/_patches/coco.py",
+      "sha": "9df5841722376236908232f018f099eb7002474a",
+      "mode": "100644",
+      "bytes": 661
+    },
+    {
+      "path": "configs/infer_voc/align/__init__.py",
+      "sha": "f0048124dd94eb22062663b44f0c8ca87f2af58a",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/__init__.py",
+      "sha": "b3e0790af7ce439353009c427c421ccf20d30781",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/aff2次;·6阈,调att次,调cs/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/aff2次;·6阈,调att次,调cs/cfg.py",
+      "sha": "adea4c4a22f40df21bd905c6111db829e0607ee6",
+      "mode": "100644",
+      "bytes": 995
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/aff;调阈值,aff次,cs/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/aff;调阈值,aff次,cs/cfg.py",
+      "sha": "8d8de8f4b97ce4792e68ef87f15dda421579a4bc",
+      "mode": "100644",
+      "bytes": 911
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/ann=rsw3/cfg.py",
+      "sha": "b235a0190f93f7e36134b420c98ffbc8116585bb",
+      "mode": "100644",
+      "bytes": 579
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/att1次,·6阈,aff2次,at_cam/__init__.py",
+      "sha": "18fdc4e5cae68df570ab0e89bc040ca86cc850fb",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/att1次,·6阈,aff2次,at_cam/ann=rsw3/__init__.py",
+      "sha": "57664b093e39d2a6b520e721ebc91203552439ab",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/att1次,·6阈,aff2次,at_cam/ann=rsw3/cfg.py",
+      "sha": "5c51911f14d350e6e7b108ea142051ae0b119849",
+      "mode": "100644",
+      "bytes": 533
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/att1次,·6阈,aff2次,at_cam/cfg.py",
+      "sha": "ffc4dffe5d5a45c251efa347f4dc49c1e5d2a5ef",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/cfg.py",
+      "sha": "f4aeb448cc8fc77bb619876d1dc68c5b285d876b",
+      "mode": "100644",
+      "bytes": 412
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/调aff次;调阈值,aff1次,c/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,coco/调aff次;调阈值,aff1次,c/cfg.py",
+      "sha": "8ef892bf38ce16a9a1aafddde102074f3ccf115a",
+      "mode": "100644",
+      "bytes": 1002
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,fp16,resize_later/__init__.py",
+      "sha": "b3e0790af7ce439353009c427c421ccf20d30781",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,fp16,resize_later/cfg.py",
+      "sha": "f3203752f5897444be5d324b3d9ba0593bc1b90c",
+      "mode": "100644",
+      "bytes": 477
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,fp16/__init__.py",
+      "sha": "b3e0790af7ce439353009c427c421ccf20d30781",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami,fp16/cfg.py",
+      "sha": "a9386d4b06fc9701d4f64d291fbd62c9780e5d66",
+      "mode": "100644",
+      "bytes": 397
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/__init__.py",
+      "sha": "b3e0790af7ce439353009c427c421ccf20d30781",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/aff,crf/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/aff,crf/cfg.py",
+      "sha": "a59cc1ebf1e9e9b8b6ad76ee734063a8cd25ebb6",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/aff/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/aff/cfg.py",
+      "sha": "6d451c0f733521079fdc2c776bd3a818e0e3b14b",
+      "mode": "100644",
+      "bytes": 466
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/aff2次,at_score,ce_npp_crf,mask/__init__.py",
+      "sha": "eaf03ecca63bee523a73c9d9ce90a233b526a190",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/aff2次,at_score,ce_npp_crf,mask/cfg.py",
+      "sha": "f19ed2ea15f1ffb1b21678a869ae4e98b8685801",
+      "mode": "100644",
+      "bytes": 647
+    },
+    {
+      "path": "configs/infer_voc/align/a_clean_origami/cfg.py",
+      "sha": "44337faf17e04cb6f1bf8bef39503b6571ce2ee6",
+      "mode": "100644",
+      "bytes": 352
+    },
+    {
+      "path": "configs/infer_voc/align/a_photo_of_a/__init__.py",
+      "sha": "b3e0790af7ce439353009c427c421ccf20d30781",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/a_photo_of_a/cfg.py",
+      "sha": "77d766ee86461a64253d672ad719a30a4f2fcae8",
+      "mode": "100644",
+      "bytes": 349
+    },
+    {
+      "path": "configs/infer_voc/align/base.py",
+      "sha": "536d63f15c4f4beaaaae1bdc28cce266f24e2082",
+      "mode": "100644",
+      "bytes": 274
+    },
+    {
+      "path": "configs/infer_voc/align/rand_ini/__init__.py",
+      "sha": "b3e0790af7ce439353009c427c421ccf20d30781",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/align/rand_ini/cfg.py",
+      "sha": "5c652b5a476765cec06cc4c52439d6acda423473",
+      "mode": "100644",
+      "bytes": 300
+    },
+    {
+      "path": "configs/infer_voc/base.py",
+      "sha": "66a40fb31ecc585d0ed47b1fcc4ab116c5645088",
+      "mode": "100644",
+      "bytes": 3064
+    },
+    {
+      "path": "configs/infer_voc/base_coco.py",
+      "sha": "a1e4d174b8abd9e64e206957c328de3aa2001c3e",
+      "mode": "100644",
+      "bytes": 335
+    },
+    {
+      "path": "configs/infer_voc/patch_train_infer_coco.py",
+      "sha": "ea3ddf8b5d5ab2ef24997cddad61163ca4abcca3",
+      "mode": "100644",
+      "bytes": 465
+    },
+    {
+      "path": "configs/infer_voc/patch_val.py",
+      "sha": "58a17cb4850b04add48de3e4b006ce1e69b7a968",
+      "mode": "100644",
+      "bytes": 629
+    },
+    {
+      "path": "configs/infer_voc/patch_val_coco.py",
+      "sha": "bf0c9a6a7e38b692ae51b6ea2e51e0a57f281d36",
+      "mode": "100644",
+      "bytes": 386
+    },
+    {
+      "path": "configs/infer_voc/square/__init__.py",
+      "sha": "bc04d4f1a7f439fc85a3d3f0aee46af5b247524a",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/infer_voc/square/base.py",
+      "sha": "b428597b84d1b456b5b2c5e09e214ad8cf98e079",
+      "mode": "100644",
+      "bytes": 437
+    },
+    {
+      "path": "configs/infer_voc/square/base_coco.py",
+      "sha": "ae084ce3fd5815a07ac46a7c588f83de66a85eaf",
+      "mode": "100644",
+      "bytes": 441
+    },
+    {
+      "path": "configs/paper_viz/__init__.py",
+      "sha": "7791ca3a7b3145e2d9332543946fc88bc3bd1e71",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/__init__.py",
+      "sha": "5c5ab6337c0ae8dc110541c99e6ab53e097a8178",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/t/__init__.py",
+      "sha": "5c5ab6337c0ae8dc110541c99e6ab53e097a8178",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/t/ann=heavy,反优先级,cam=无背头真,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/t/ann=heavy,反优先级,cam=无背头真,affed/cfg.py",
+      "sha": "0f60bc038e9592cd80958ca713793efe3afb3d32",
+      "mode": "100644",
+      "bytes": 801
+    },
+    {
+      "path": "configs/paper_viz/sams/t/ann=l2_nmsf_s1_rsw3,cam=真152,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/t/ann=l2_nmsf_s1_rsw3,cam=真152,affed/cfg.py",
+      "sha": "db5dc7efa90990b80cb1a3c40180568cbfa0697e",
+      "mode": "100644",
+      "bytes": 725
+    },
+    {
+      "path": "configs/paper_viz/sams/t/ann=rsw3_heavy,cam=无背头真,affed/__init__.py",
+      "sha": "b27177d50dce28a998a29b292428574f9e87a007",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/t/ann=rsw3_heavy,cam=无背头真,affed/cfg.py",
+      "sha": "db3e01990145a226491e4116b425ff43a17480ca",
+      "mode": "100644",
+      "bytes": 1068
+    },
+    {
+      "path": "configs/paper_viz/sams/ta/__init__.py",
+      "sha": "e83b8ea45b07e776dc2c48b9fc54ad91ac47b843",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/ta/bg无类名,头名,s机,M=16,viz/__init__.py",
+      "sha": "e83b8ea45b07e776dc2c48b9fc54ad91ac47b843",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/paper_viz/sams/ta/bg无类名,头名,s机,M=16,viz/cfg.py",
+      "sha": "031d357ed0098d9a901660e06bbf890876c64b4d",
+      "mode": "100644",
+      "bytes": 678
+    },
+    {
+      "path": "configs/paper_viz/sams/ta/s真,·015,2轮,viz/__init__.py",
+      "sha": "abe98d2fcec81dbc0c1505bb09608076a0fd0ade",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/paper_viz/sams/ta/s真,·015,2轮,viz/cfg.py",
+      "sha": "82ccf7644193906dd86e527f2a7c5dbc88a0546b",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "configs/patterns/__init__.py",
+      "sha": "2eb002c81f4f55b75c3c866bebee4d529f66dccd",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/aug/__init__.py",
+      "sha": "ca25b8192c58b6ff3d233e9e8a89eb3f3e2994a9",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/aug/coco_rand_range.py",
+      "sha": "ebada95c8e4e566687aa930c28b525af4351f62c",
+      "mode": "100644",
+      "bytes": 1573
+    },
+    {
+      "path": "configs/patterns/aug/coco_scale_long_pad.py",
+      "sha": "0aed6a4fa0d8d9b4869788f039d6656da723c573",
+      "mode": "100644",
+      "bytes": 725
+    },
+    {
+      "path": "configs/patterns/aug/voc_rand_range.py",
+      "sha": "53b19cea17b13eaff4008490d2ae690fd06add1b",
+      "mode": "100644",
+      "bytes": 1253
+    },
+    {
+      "path": "configs/patterns/aug/voc_resize_crop.py",
+      "sha": "0f6390070a62e4aacd4abab138af567f05407c68",
+      "mode": "100644",
+      "bytes": 869
+    },
+    {
+      "path": "configs/patterns/aug/voc_scale_long_pad.py",
+      "sha": "0aed6a4fa0d8d9b4869788f039d6656da723c573",
+      "mode": "100644",
+      "bytes": 725
+    },
+    {
+      "path": "configs/patterns/coco_names/__init__.py",
+      "sha": "f04fc6eaa38aae78e21828a88fc7401723da1980",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/coco_names/clip_es.py",
+      "sha": "43a7d5cb7313870898c2055458cb3e21eb9a8852",
+      "mode": "100644",
+      "bytes": 1922
+    },
+    {
+      "path": "configs/patterns/crf/__init__.py",
+      "sha": "c2c2198f390a1141f386b0b3a1e859d629fb6072",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/crf/base.py",
+      "sha": "cb92318ed56d1a6c2f1ebafa1720b3fc81ae6e13",
+      "mode": "100644",
+      "bytes": 734
+    },
+    {
+      "path": "configs/patterns/crf/clip_es_crf,no_pp.py",
+      "sha": "89dac63118d4c7e66df718b8222ba9bea5bb7582",
+      "mode": "100644",
+      "bytes": 436
+    },
+    {
+      "path": "configs/patterns/crf/clip_es_crf.py",
+      "sha": "1adc38eff898bfc1135e81ea63ebfcf698f7e52a",
+      "mode": "100644",
+      "bytes": 814
+    },
+    {
+      "path": "configs/patterns/crf/crf_eval.py",
+      "sha": "821bd241140f751efdfde0054baf0f6740b84529",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "configs/patterns/crf/deeplab_crf.py",
+      "sha": "3ae10acde40a2da515f2a0f9a1bb0a8e5a0b1f7b",
+      "mode": "100644",
+      "bytes": 436
+    },
+    {
+      "path": "configs/patterns/crf/scale_crf.py",
+      "sha": "f4d97fc73ab3e514d9953180a34c5887c768c7c6",
+      "mode": "100644",
+      "bytes": 541
+    },
+    {
+      "path": "configs/patterns/seed/__init__.py",
+      "sha": "44f25b165d9d2ad3eafcc32479e909091d7aef62",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/seed/save_best_·95mask.py",
+      "sha": "dfbb0453389d7556564ef942d60886c072ee6b19",
+      "mode": "100644",
+      "bytes": 592
+    },
+    {
+      "path": "configs/patterns/seg_metrics/__init__.py",
+      "sha": "06b558364a464bac407b033b2cb6fb7e4c6cf09d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/seg_metrics/cls_m_IoU,pra.py",
+      "sha": "9795739aaf8a0756bf23604f2a2cdcbbaa083f36",
+      "mode": "100644",
+      "bytes": 352
+    },
+    {
+      "path": "configs/patterns/voc_names/__init__.py",
+      "sha": "0ddffd4abae1857b656933557ec1cb30fe31f058",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/patterns/voc_names/clip_es.py",
+      "sha": "d2026220463be352972908651fb1cb7dc0b02627",
+      "mode": "100644",
+      "bytes": 971
+    },
+    {
+      "path": "configs/sam_auto_seg/__init__.py",
+      "sha": "5f1365cbcedaf759f72a0f310c6e8b5a5913be1a",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/base.py",
+      "sha": "cc5dc2d3824dcd096c46c2b58153535dba247679",
+      "mode": "100644",
+      "bytes": 2080
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/__init__.py",
+      "sha": "229381240cd334c34d2b91240a2ed04b9b2eecac",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/all/__init__.py",
+      "sha": "5a4e3738c7deab6cec32df006ff9bbbf58e9bd83",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/all/cfg.py",
+      "sha": "381f46508d44bd33a1b38f36f8b043d6e9fc77da",
+      "mode": "100644",
+      "bytes": 638
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part0_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part0_8/cfg.py",
+      "sha": "df4171a3ba568d1f05b068c4708ca9224a7a13e2",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part1_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part1_8/cfg.py",
+      "sha": "dcbdfedbdf6390af6e918226d00ff9f5275d70e6",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part2_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part2_8/cfg.py",
+      "sha": "d9a5ef6c7f5dcaae1618d4ef15251e9f9f530381",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part3_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part3_8/cfg.py",
+      "sha": "5c097bc4b2a76830057f1bdf8b95f23925ca2f0d",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part4_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part4_8/cfg.py",
+      "sha": "b65f2efd7e60b449ccf153baf02350ad701772b7",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part5_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part5_8/cfg.py",
+      "sha": "4da47123e5e707b831455d7312dc9352641d5220",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part6_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part6_8/cfg.py",
+      "sha": "7c1116c0b05b4ce3723bbb9b02860784391d7c2d",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part7_8/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,t/part7_8/cfg.py",
+      "sha": "cbbfd3f41fa3e7d80b40f4a591e59cacc2970a96",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/__init__.py",
+      "sha": "229381240cd334c34d2b91240a2ed04b9b2eecac",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/all/__init__.py",
+      "sha": "5a4e3738c7deab6cec32df006ff9bbbf58e9bd83",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/all/cfg.py",
+      "sha": "142271f026ca5c47ab9ab52b11b42a18096f1a66",
+      "mode": "100644",
+      "bytes": 636
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part0_4/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part0_4/cfg.py",
+      "sha": "6bab535bb862f2fa3a12b45c02f2c566dfeb55aa",
+      "mode": "100644",
+      "bytes": 668
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part1_4/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part1_4/cfg.py",
+      "sha": "6150742a8f0bd3ce1de20b84a3ef0f3c7f30ec57",
+      "mode": "100644",
+      "bytes": 668
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part2_4/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part2_4/cfg.py",
+      "sha": "1c52b0f4298ff49938726b5bf0585ab5cfde503c",
+      "mode": "100644",
+      "bytes": 668
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part3_4/__init__.py",
+      "sha": "6f6399d3fa22f2f68b5c7f2f769a6b60100d2e52",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/co,v/part3_4/cfg.py",
+      "sha": "92df2ff5afcb751ea28ca6fe5634bab8acdf9428",
+      "mode": "100644",
+      "bytes": 668
+    },
+    {
+      "path": "configs/sam_auto_seg/patterns/__init__.py",
+      "sha": "3ca03000bc5f377370555c5bfb7b4660cced01b4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/patterns/coco.py",
+      "sha": "fea077bc4c9b167fae72ea43ceae16217c8a67fe",
+      "mode": "100644",
+      "bytes": 627
+    },
+    {
+      "path": "configs/sam_auto_seg/patterns/mask_gen_ini.py",
+      "sha": "adc1f1208c5cfbd82395e3f990dabf371977e43d",
+      "mode": "100644",
+      "bytes": 9064
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,t/__init__.py",
+      "sha": "a01541d4c389ddba358e63ff50b301679cb5aa16",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,t/cfg.py",
+      "sha": "96416e30fe94da6d558846f9e6102f0ab56a4826",
+      "mode": "100644",
+      "bytes": 1338
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta,official_default/__init__.py",
+      "sha": "a01541d4c389ddba358e63ff50b301679cb5aa16",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta,official_default/all/__init__.py",
+      "sha": "56862cd8f91e8f6f9b62eae87fbc58405bad6e8e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta,official_default/all/cfg.py",
+      "sha": "d4c5409564a03e89024b36568be98fa0500d2ea8",
+      "mode": "100644",
+      "bytes": 807
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta,official_default/splits/__init__.py",
+      "sha": "56862cd8f91e8f6f9b62eae87fbc58405bad6e8e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta,official_default/splits/cfg.py",
+      "sha": "12357acbc305efbdd43c2b7ebd549b4e14b02e9a",
+      "mode": "100644",
+      "bytes": 902
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta/__init__.py",
+      "sha": "a01541d4c389ddba358e63ff50b301679cb5aa16",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,ta/cfg.py",
+      "sha": "4bbade9809b64085b02e04b0aca1e575efca6378",
+      "mode": "100644",
+      "bytes": 1285
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,test/__init__.py",
+      "sha": "a01541d4c389ddba358e63ff50b301679cb5aa16",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,test/cfg.py",
+      "sha": "978f376a9ef90a68939ccc8a916d4a6c192a2130",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,val/__init__.py",
+      "sha": "a01541d4c389ddba358e63ff50b301679cb5aa16",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/sam_auto_seg/vh,val/cfg.py",
+      "sha": "2fedff9f5c23e5666ef2c2870bbc3dad6be36b22",
+      "mode": "100644",
+      "bytes": 1334
+    },
+    {
+      "path": "configs/seed_vote/__init__.py",
+      "sha": "e1fa16b0309ba66a1c83f64f65a4626fdf46cf0c",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/seed_vote/base.py",
+      "sha": "f361ed971d814636a0a4028eceec71ec63cf41dc",
+      "mode": "100644",
+      "bytes": 952
+    },
+    {
+      "path": "configs/seed_vote/sa=vh,val/__init__.py",
+      "sha": "a01541d4c389ddba358e63ff50b301679cb5aa16",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "configs/seed_vote/sa=vh,val/s1258/__init__.py",
+      "sha": "c004a06b039597600f3689ea2781a6a32b27bf71",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "configs/seed_vote/sa=vh,val/s1258/cfg.py",
+      "sha": "1279cf20055160cd519dc201c1277b9400dbb8b0",
+      "mode": "100644",
+      "bytes": 1851
+    },
+    {
+      "path": "docs/overview.png",
+      "sha": "29c5b904bd9867e5c5f53944ca1484112c430cf2",
+      "mode": "100644",
+      "bytes": 3557617
+    },
+    {
+      "path": "others/MCTformer/MCTformer-V1.png",
+      "sha": "8abfc908d407c994f1916c5846a6239f9ac49e4e",
+      "mode": "100644",
+      "bytes": 1351578
+    },
+    {
+      "path": "others/MCTformer/MCTformer-V2.png",
+      "sha": "64dd76db53ac45aa2c7bb51f4a6f0561feb7dbc8",
+      "mode": "100644",
+      "bytes": 1959138
+    },
+    {
+      "path": "others/MCTformer/README.md",
+      "sha": "5c71d8fff7c1b2fcc64688a3bae4d6900aba2d29",
+      "mode": "100644",
+      "bytes": 2902
+    },
+    {
+      "path": "others/MCTformer/coco/empty.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "others/MCTformer/coco/train_id.txt",
+      "sha": "b2424d0503b0626cd1361ab73b00b942e9c6a5f3",
+      "mode": "100644",
+      "bytes": 2317924
+    },
+    {
+      "path": "others/MCTformer/coco/val_id.txt",
+      "sha": "1eac76df562b61b51384576462194c204ccc15c2",
+      "mode": "100644",
+      "bytes": 1053104
+    },
+    {
+      "path": "others/MCTformer/datasets.py",
+      "sha": "fbdc99ed10ad3e2ebdc69b1ef1923ff354be9f9c",
+      "mode": "100644",
+      "bytes": 8896
+    },
+    {
+      "path": "others/MCTformer/engine.py",
+      "sha": "2bdb6785ef6b0d8cecc26f7f686ec7c8cda5d2b5",
+      "mode": "100644",
+      "bytes": 10031
+    },
+    {
+      "path": "others/MCTformer/evaluation.py",
+      "sha": "75c1de98ac1eaa4e93163be0e4e156945d34df86",
+      "mode": "100644",
+      "bytes": 6089
+    },
+    {
+      "path": "others/MCTformer/main.py",
+      "sha": "4c41ad6f65596a870246c8e4790021cff55cee6b",
+      "mode": "100644",
+      "bytes": 14638
+    },
+    {
+      "path": "others/MCTformer/models.py",
+      "sha": "c40e444dc2b1a75e80139018646b11d3fa30ccad",
+      "mode": "100644",
+      "bytes": 9039
+    },
+    {
+      "path": "others/MCTformer/psa/infer_aff.py",
+      "sha": "6db3dd0be3f1c6a42707a372b70b07d0a41f2b27",
+      "mode": "100644",
+      "bytes": 4979
+    },
+    {
+      "path": "others/MCTformer/psa/network/resnet38_aff.py",
+      "sha": "01758af60d09711b16f8c3448191681bc577a2f1",
+      "mode": "100644",
+      "bytes": 3571
+    },
+    {
+      "path": "others/MCTformer/psa/network/resnet38d.py",
+      "sha": "6ebca4832c0e89377f15770599f313176c7399d9",
+      "mode": "100644",
+      "bytes": 7738
+    },
+    {
+      "path": "others/MCTformer/psa/tool/imutils.py",
+      "sha": "5a9cd3d744a157bfc3022a3288bc2ba4ff938540",
+      "mode": "100644",
+      "bytes": 5847
+    },
+    {
+      "path": "others/MCTformer/psa/tool/pyutils.py",
+      "sha": "513fac2affe1120375991dbd4d6fe11a8f901151",
+      "mode": "100644",
+      "bytes": 4168
+    },
+    {
+      "path": "others/MCTformer/psa/tool/torchutils.py",
+      "sha": "90bb16616bee4a7e4d4bd24ab00da3821eb475d1",
+      "mode": "100644",
+      "bytes": 5875
+    },
+    {
+      "path": "others/MCTformer/psa/train_aff.py",
+      "sha": "d2a586e94275362e9a250558c8a805b7c77e1448",
+      "mode": "100644",
+      "bytes": 5648
+    },
+    {
+      "path": "others/MCTformer/psa/voc12/data.py",
+      "sha": "f216366df91907156c84c7db43940fd83c1a0480",
+      "mode": "100644",
+      "bytes": 9570
+    },
+    {
+      "path": "others/MCTformer/psa/voc12/train.txt",
+      "sha": "04cadc093f2869166f556bdc686346b45ffb4f8e",
+      "mode": "100644",
+      "bytes": 96624
+    },
+    {
+      "path": "others/MCTformer/psa/voc12/train_aug.txt",
+      "sha": "021d7b0e354b2f3ba5721ecae7a2cc9ff526dfe5",
+      "mode": "100644",
+      "bytes": 698412
+    },
+    {
+      "path": "others/MCTformer/requirements.txt",
+      "sha": "a85ae40f70c4528dd470735fd2ac13c065b59779",
+      "mode": "100644",
+      "bytes": 301
+    },
+    {
+      "path": "others/MCTformer/seg/infer_seg.py",
+      "sha": "c38aa7fa5306ec54eeb08419503af1ce777d4cbf",
+      "mode": "100644",
+      "bytes": 5235
+    },
+    {
+      "path": "others/MCTformer/seg/network/resnet38_seg.py",
+      "sha": "19f2fc415067111deb87c4744b6bb3ecceb64812",
+      "mode": "100644",
+      "bytes": 1717
+    },
+    {
+      "path": "others/MCTformer/seg/network/resnet38d.py",
+      "sha": "6ebca4832c0e89377f15770599f313176c7399d9",
+      "mode": "100644",
+      "bytes": 7738
+    },
+    {
+      "path": "others/MCTformer/seg/tool/exutils.py",
+      "sha": "85d304b7bace312112c3c68abbd6ad062a2cfa54",
+      "mode": "100644",
+      "bytes": 4750
+    },
+    {
+      "path": "others/MCTformer/seg/tool/imutils.py",
+      "sha": "67e1370451688c94259ba12f28e21afcb5c2f746",
+      "mode": "100644",
+      "bytes": 631
+    },
+    {
+      "path": "others/MCTformer/seg/tool/metrics.py",
+      "sha": "38f1ae751c146e87e51a594d88d2b67e74e86be8",
+      "mode": "100644",
+      "bytes": 2645
+    },
+    {
+      "path": "others/MCTformer/seg/tool/pyutils.py",
+      "sha": "3b2db437b7a18535c50d4b2182cffee85ad358bb",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "others/MCTformer/seg/tool/torchutils.py",
+      "sha": "683b84366721739616c61f14da1ce61d64679054",
+      "mode": "100644",
+      "bytes": 1813
+    },
+    {
+      "path": "others/MCTformer/seg/train_seg.py",
+      "sha": "c05f071bb50fcfb82dc4e8a763d10be7c5963cac",
+      "mode": "100644",
+      "bytes": 4008
+    },
+    {
+      "path": "others/MCTformer/utils.py",
+      "sha": "7769573069332c583d9343a2869f982a2a94ae87",
+      "mode": "100644",
+      "bytes": 6896
+    },
+    {
+      "path": "others/MCTformer/vision_transformer.py",
+      "sha": "7bf98b3a2e24dc23a397921d47163233b5d19c5e",
+      "mode": "100644",
+      "bytes": 15000
+    },
+    {
+      "path": "others/MCTformer/voc12/cls_labels.npy",
+      "sha": "c058c89b826da106fd4b9f68259825b744f9264b",
+      "mode": "100644",
+      "bytes": 2111652
+    },
+    {
+      "path": "others/MCTformer/voc12/train_aug_id.txt",
+      "sha": "f5b3dba4ffb4f527920c1fafee9e43ff854b9ffe",
+      "mode": "100644",
+      "bytes": 126984
+    },
+    {
+      "path": "others/MCTformer/voc12/train_id.txt",
+      "sha": "7e9b6e0f53ed3842fa08b25f1e00570bc4efc50e",
+      "mode": "100644",
+      "bytes": 17568
+    },
+    {
+      "path": "others/MCTformer/voc12/val_id.txt",
+      "sha": "f9ea438ca9be239895f7fef6ba0cfc09d75c0df0",
+      "mode": "100644",
+      "bytes": 17387
+    },
+    {
+      "path": "others/__init__.py",
+      "sha": "a16b4a7fbd18f34dc0350288424f012e86eab1b8",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/__init__.py",
+      "sha": "dcc0412a7e49a3d67b4c79879490ac094316ecdb",
+      "mode": "100644",
+      "bytes": 186
+    },
+    {
+      "path": "src/libs/__init__.py",
+      "sha": "a16b4a7fbd18f34dc0350288424f012e86eab1b8",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/libs/clip/__init__.py",
+      "sha": "dcc5619538c0f7c782508bdbd9587259d805e0d9",
+      "mode": "100644",
+      "bytes": 20
+    },
+    {
+      "path": "src/libs/clip/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "src/libs/clip/clip.py",
+      "sha": "96bd1f11584592d0ea6f8fa2e4d85b55a5cedf27",
+      "mode": "100644",
+      "bytes": 9518
+    },
+    {
+      "path": "src/libs/clip/model.py",
+      "sha": "f86804c9e4644f21be61226b78864649972694ef",
+      "mode": "100644",
+      "bytes": 17835
+    },
+    {
+      "path": "src/libs/clip/simple_tokenizer.py",
+      "sha": "0a66286b7d5019c6e221932a813768038f839c91",
+      "mode": "100644",
+      "bytes": 4632
+    },
+    {
+      "path": "src/libs/coop/__init__.py",
+      "sha": "ba2fba75b39d23319007ee21823d80bd96fec7f4",
+      "mode": "100644",
+      "bytes": 212
+    },
+    {
+      "path": "src/libs/coop/custom_clips/__init__.py",
+      "sha": "8f13dc6f78ec5d97c0a435f0d7e672fb8687fe4b",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/libs/coop/custom_clips/cam_clips.py",
+      "sha": "957b737be3ab3dda16ee2d21697921452d91ef4c",
+      "mode": "100644",
+      "bytes": 6149
+    },
+    {
+      "path": "src/libs/coop/getters.py",
+      "sha": "588b527764109fdb35366e698cec5d5e033f6df6",
+      "mode": "100644",
+      "bytes": 1882
+    },
+    {
+      "path": "src/libs/coop/image_encoders.py",
+      "sha": "345580c2ed9fc6a10374d783e3ca123dd517af45",
+      "mode": "100644",
+      "bytes": 10454
+    },
+    {
+      "path": "src/libs/coop/prompt_learners.py",
+      "sha": "e56ba8cc5d1e62f852c99d2216e1be434f5fde21",
+      "mode": "100644",
+      "bytes": 6959
+    },
+    {
+      "path": "src/libs/coop/text_encoders.py",
+      "sha": "e49561d85467d9393ead4d6ac5314e92bfdff97e",
+      "mode": "100644",
+      "bytes": 1420
+    },
+    {
+      "path": "src/libs/data/__init__.py",
+      "sha": "0604869a9ca68eb77f5dc1cbb61f0fc73cf8d67d",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "src/libs/data/coco_dt.py",
+      "sha": "06d6c622023703b1bb927026060b1862623095db",
+      "mode": "100644",
+      "bytes": 9768
+    },
+    {
+      "path": "src/libs/data/few_shot_dt.py",
+      "sha": "330c0829ca0cf130747baa7c43e557ffe70d5290",
+      "mode": "100644",
+      "bytes": 2501
+    },
+    {
+      "path": "src/libs/data/voc_auger.py",
+      "sha": "701fbaf4a3a12451ce88276566dd9b76acc2b058",
+      "mode": "100644",
+      "bytes": 7923
+    },
+    {
+      "path": "src/libs/data/voc_dt.py",
+      "sha": "7f2aea418f726ab7f19a560db49f02587745e1ea",
+      "mode": "100644",
+      "bytes": 2784
+    },
+    {
+      "path": "src/libs/io/__init__.py",
+      "sha": "85dde5b5a9e75f67bfb6472db2ed2af13e918714",
+      "mode": "100644",
+      "bytes": 229
+    },
+    {
+      "path": "src/libs/io/comm.py",
+      "sha": "3ce63c22a4db7b1fa093abb5626c05acc373e18c",
+      "mode": "100644",
+      "bytes": 414
+    },
+    {
+      "path": "src/libs/io/coop.py",
+      "sha": "e29999c80f46e0cea6f0d227d3cf0ffe76156d6f",
+      "mode": "100644",
+      "bytes": 644
+    },
+    {
+      "path": "src/libs/loss/__init__.py",
+      "sha": "cf4b295ebda4753831a84b6f18a25946a1cbc3da",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/libs/loss/cam_lb.py",
+      "sha": "8cef1ae76202b572d39f74b18083a0ca806bd013",
+      "mode": "100644",
+      "bytes": 3662
+    },
+    {
+      "path": "src/libs/loss/multi_cls/__init__.py",
+      "sha": "e84217d3325597cf80ab1280cc141e9208426861",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/libs/loss/multi_cls/bce_loss/ASL.py",
+      "sha": "4a7f7bf1dba8656d02dc492f24653e4abe4a781b",
+      "mode": "100644",
+      "bytes": 6132
+    },
+    {
+      "path": "src/libs/loss/multi_cls/bce_loss/__init__.py",
+      "sha": "ab3a2e0cb0183f5f8ae10489cc29cfbb3cb1bb07",
+      "mode": "100644",
+      "bytes": 235
+    },
+    {
+      "path": "src/libs/loss/multi_cls/bce_loss/scaled_ASL.py",
+      "sha": "07fdc933e1c5b4546d62262038631aff58d8bff6",
+      "mode": "100644",
+      "bytes": 2785
+    },
+    {
+      "path": "src/libs/loss/multi_cls/cl_loss.py",
+      "sha": "b2a3521df219c689e222bc6c9ea1426b4fabd2ad",
+      "mode": "100644",
+      "bytes": 2934
+    },
+    {
+      "path": "src/libs/loss/multi_cls/sharpness.py",
+      "sha": "85587ca7cc98d023f49f2037fec60dcda327089b",
+      "mode": "100644",
+      "bytes": 2491
+    },
+    {
+      "path": "src/libs/loss/multi_cls/su_loss.py",
+      "sha": "db8148c3ae5f374978aa076d598115a73927565f",
+      "mode": "100644",
+      "bytes": 4189
+    },
+    {
+      "path": "src/libs/sam/__init__.py",
+      "sha": "647d168536ba6164a2e5df7f2403913c6ae5579d",
+      "mode": "100644",
+      "bytes": 216
+    },
+    {
+      "path": "src/libs/sam/custom_sam/__init__.py",
+      "sha": "e713645417510b97074cf753a54080c5b65ff7fe",
+      "mode": "100644",
+      "bytes": 214
+    },
+    {
+      "path": "src/libs/sam/custom_sam/sam_auto.py",
+      "sha": "34f6e592e387a2db44bdf56e1a7076a1acdfaefe",
+      "mode": "100644",
+      "bytes": 22432
+    },
+    {
+      "path": "src/libs/seed_voter/__init__.py",
+      "sha": "6667d0a287606f039027565ad5914ecf17d3ffbf",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/libs/seed_voter/max_iou_imp2.py",
+      "sha": "9390dad0f9e5478b56f1890ad3fbff46f253a5f6",
+      "mode": "100644",
+      "bytes": 3261
+    },
+    {
+      "path": "src/libs/seeding/__init__.py",
+      "sha": "5a66192ea403710aab3392c9c3d65ccb498c11cb",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/libs/seeding/aff/__init__.py",
+      "sha": "4eea2b44bc68691d85a395c8fdcd692bba48db3e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/libs/seeding/aff/caller.py",
+      "sha": "4b28d853d09b4045e439a7f705f6edcadde126f6",
+      "mode": "100644",
+      "bytes": 2068
+    },
+    {
+      "path": "src/libs/seeding/aff/tools.py",
+      "sha": "ba12df1a46117a2611ba74453c003e7b99e007e2",
+      "mode": "100644",
+      "bytes": 4115
+    },
+    {
+      "path": "src/libs/seeding/aff/utils.py",
+      "sha": "a07e45a24899b49f254cfb32849e958c44034fd1",
+      "mode": "100644",
+      "bytes": 2036
+    },
+    {
+      "path": "src/libs/seeding/mask.py",
+      "sha": "543f0238341094966406fe26ab320a1cc3eb1426",
+      "mode": "100644",
+      "bytes": 891
+    },
+    {
+      "path": "src/libs/seeding/score.py",
+      "sha": "fbcf738128e76704990d81a15d0f8921a83947f1",
+      "mode": "100644",
+      "bytes": 4323
+    },
+    {
+      "path": "src/libs/seeding/seed_anns/__init__.py",
+      "sha": "7f76c58262ca4f4b1db4a9230401fc62835c6034",
+      "mode": "100644",
+      "bytes": 214
+    },
+    {
+      "path": "src/libs/seeding/seed_anns/score_cw.py",
+      "sha": "e317324fcd1beb2234fcf35276627b76ee8c5f43",
+      "mode": "100644",
+      "bytes": 4534
+    },
+    {
+      "path": "src/libs/seeding/seed_anns/utils.py",
+      "sha": "85b79a67546f9ddc8212f2bd3530eeba14b79929",
+      "mode": "100644",
+      "bytes": 4360
+    },
+    {
+      "path": "src/libs/seeding/seed_argmax.py",
+      "sha": "ac0021fbb92ffdc5521fe0116c3e3a1f803cbf8b",
+      "mode": "100644",
+      "bytes": 1916
+    },
+    {
+      "path": "src/libs/viz/__init__.py",
+      "sha": "38138da5c5150bbea6651b9f6d9548b671f2c0e8",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/libs/viz/viz_anns.py",
+      "sha": "3e02848b78033ed5bb574602922a66bb3187e871",
+      "mode": "100644",
+      "bytes": 1804
+    },
+    {
+      "path": "src/tasks/__init__.py",
+      "sha": "a16b4a7fbd18f34dc0350288424f012e86eab1b8",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/tasks/aff_cam/__init__.py",
+      "sha": "503cfff00842246dc8a0dd844d3c29e3fdb79e3e",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/aff_cam/par_run.py",
+      "sha": "fba943b7ddef404accdcc4617e84216a493c510a",
+      "mode": "100644",
+      "bytes": 2338
+    },
+    {
+      "path": "src/tasks/aff_cam/run.py",
+      "sha": "ccf6ce70401dbfadd2ead676f6b1a5f40928310e",
+      "mode": "100644",
+      "bytes": 7288
+    },
+    {
+      "path": "src/tasks/anns_seed/__init__.py",
+      "sha": "737062bdaa36d1ff5e4453c9d78fa59ea37d6645",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/anns_seed/par_run.py",
+      "sha": "64f3ab67779afbb8a5adb95f70f4558386938600",
+      "mode": "100644",
+      "bytes": 1970
+    },
+    {
+      "path": "src/tasks/anns_seed/run.py",
+      "sha": "a421c450be8c9813377207f796b90182a2b1c9a6",
+      "mode": "100644",
+      "bytes": 8563
+    },
+    {
+      "path": "src/tasks/few_shot_coop/__init__.py",
+      "sha": "0447bebee2b41ba778c127ba75171c0476c94606",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/tasks/gen_cls_lb.py",
+      "sha": "c649b62c9b8e3d2e4643685c1ab08cb546f66b21",
+      "mode": "100644",
+      "bytes": 2374
+    },
+    {
+      "path": "src/tasks/infer_cam/__init__.py",
+      "sha": "ef54519562819f46dc703b28b566bc9701921e6a",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/infer_cam/par_run.py",
+      "sha": "3e059882face574ff5b95f00e1069234cf09fe52",
+      "mode": "100644",
+      "bytes": 2305
+    },
+    {
+      "path": "src/tasks/infer_cam/run.py",
+      "sha": "a4ab05df3532fe496edbefe6a8ddf403758e7d21",
+      "mode": "100644",
+      "bytes": 9996
+    },
+    {
+      "path": "src/tasks/plot/__init__.py",
+      "sha": "c9b775839ae1427d74b469adb00ddc61ac24fd5f",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/plot/comm.ipynb",
+      "sha": "68f6c539517d3649f690b8c9c9fa924a9075e956",
+      "mode": "100644",
+      "bytes": 1658
+    },
+    {
+      "path": "src/tasks/sam_auto_seg/__init__.py",
+      "sha": "ac45af308bb4e61172bb454c32a9b5dd1c31e0ad",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/sam_auto_seg/par_run.py",
+      "sha": "ded84d68db76238be3fe3705a465bdafd92ee046",
+      "mode": "100644",
+      "bytes": 2186
+    },
+    {
+      "path": "src/tasks/sam_auto_seg/run.py",
+      "sha": "43e24fd69d9115a344d6733599d4ddbfb39a8808",
+      "mode": "100644",
+      "bytes": 3905
+    },
+    {
+      "path": "src/tasks/seed_vote/__init__.py",
+      "sha": "401e18a1258da21bb86b3b9d3e913e8b21d8d04b",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/seed_vote/par_run.py",
+      "sha": "beab54e395571c4189e5f6743dd03b344987b61c",
+      "mode": "100644",
+      "bytes": 2062
+    },
+    {
+      "path": "src/tasks/seed_vote/run.py",
+      "sha": "5bbbd5f529d6728d2f291c4f63d0d18add4dcd16",
+      "mode": "100644",
+      "bytes": 4425
+    },
+    {
+      "path": "src/tasks/train_coop/__init__.py",
+      "sha": "2c5e574ccbc51723ad713cd69cd43da47da6ba98",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/tasks/train_coop/par_run.py",
+      "sha": "afca766e66c9db20811b659be510bfd08396a4b4",
+      "mode": "100644",
+      "bytes": 2358
+    },
+    {
+      "path": "src/tasks/train_coop/run.py",
+      "sha": "d80297fb6f5ae625ef890fe46d107028e78babbf",
+      "mode": "100644",
+      "bytes": 12747
+    },
+    {
+      "path": "src/tasks/实验清理/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/tasks/实验清理/清理CAM.py",
+      "sha": "940745f39aa9e2f3606bbf081e6742b74db72d68",
+      "mode": "100644",
+      "bytes": 3382
+    },
+    {
+      "path": "src/tasks/标签处理/__init__.py",
+      "sha": "065993590ff4da2d016e46645424894393c396e2",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/tasks/标签处理/coco上色.py",
+      "sha": "1011a3fc8c47808a195c02540f41a84767a757c2",
+      "mode": "100644",
+      "bytes": 2329
+    },
+    {
+      "path": "src/tasks/标签处理/coco重命名.py",
+      "sha": "ff5f1827980aa69f27f5cd4a04e57846758e47c0",
+      "mode": "100644",
+      "bytes": 890
+    },
+    {
+      "path": "src/tasks/标签处理/convert_coco81to91.py",
+      "sha": "02aeb2c62bca55a8a9780181de8939039839d900",
+      "mode": "100644",
+      "bytes": 1137
+    },
+    {
+      "path": "src/tasks/标签处理/convert_coco91to81.py",
+      "sha": "e526ecebcad833165466b37ec4cea04b34a3f504",
+      "mode": "100644",
+      "bytes": 1137
+    },
+    {
+      "path": "src/tasks/标签处理/crf_eval_probs.py",
+      "sha": "920445db0a2ec5a14267aa337b9a1f7196406b14",
+      "mode": "100644",
+      "bytes": 2532
+    },
+    {
+      "path": "src/tasks/标签处理/plot_voc_image_gt.py",
+      "sha": "70dda9f7b991abd10d8d7dc58049804725587b7b",
+      "mode": "100644",
+      "bytes": 1031
+    },
+    {
+      "path": "src/tasks/标签处理/voc上色.py",
+      "sha": "911bdf14adad5b996edc439d78397c08946337ac",
+      "mode": "100644",
+      "bytes": 2318
+    },
+    {
+      "path": "src/tasks/标签处理/生成DummyTest.py",
+      "sha": "8f3973394b7986819bb17906aedc43aef4774427",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "src/tasks/标签处理/转VOC上传.py",
+      "sha": "61102d0b3d57e546adffad85c0b20e2d56654108",
+      "mode": "100644",
+      "bytes": 1751
+    },
+    {
+      "path": "src/tests/__init__.py",
+      "sha": "446c6a27171e9435f9d12f45daef85b2f73bcd13",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/tests/test_custom_clip.py",
+      "sha": "b6f35d4f9ccacc36e5c5b086eb6c5f7d72bd6636",
+      "mode": "100644",
+      "bytes": 2609
+    },
+    {
+      "path": "src/utils/__init__.py",
+      "sha": "a16b4a7fbd18f34dc0350288424f012e86eab1b8",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "src/utils/cache_dir.py",
+      "sha": "2e478ff7d648ddfba3eb9b452c501fcfcb64e740",
+      "mode": "100644",
+      "bytes": 5726
+    },
+    {
+      "path": "src/utils/crf.py",
+      "sha": "258a5ddb9e43defbd5818bdba4bbdb858a315a79",
+      "mode": "100644",
+      "bytes": 2672
+    },
+    {
+      "path": "src/utils/eval_cams.py",
+      "sha": "e2d2086f134820661004577dfe5a3eb1501ba49d",
+      "mode": "100644",
+      "bytes": 11313
+    },
+    {
+      "path": "src/utils/inf_loader.py",
+      "sha": "18eb40a2b030e88632de15facae247e45a673e78",
+      "mode": "100644",
+      "bytes": 683
+    },
+    {
+      "path": "src/utils/loss_items.py",
+      "sha": "d0c2bd26f97120157738b824b4cd0e4203b97a50",
+      "mode": "100644",
+      "bytes": 1260
+    },
+    {
+      "path": "src/utils/lr_scheduler.py",
+      "sha": "db6e61639a318274cb32f254a389c35ec8a1d75c",
+      "mode": "100644",
+      "bytes": 74488
+    },
+    {
+      "path": "src/utils/norm.py",
+      "sha": "44ece1028a5a34df731cc2ba4a96ac848f3bccf9",
+      "mode": "100644",
+      "bytes": 1500
+    },
+    {
+      "path": "src/utils/resize.py",
+      "sha": "37c21209149dd090c7d144dd4131d06f963a1180",
+      "mode": "100644",
+      "bytes": 1333
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

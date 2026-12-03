@@ -1,0 +1,6 @@
+Original source: https://github.com/HAL-42/FMA-WSSS
+Resolved source: https://github.com/HAL-42/FMA-WSSS
+Imported upstream SHA: e61d7d75abbfcc8e362b9a7a20e091ae8da95ca1
+Branch: 开源
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
