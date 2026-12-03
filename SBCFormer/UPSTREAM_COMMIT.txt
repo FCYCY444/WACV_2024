@@ -1,0 +1,6 @@
+Original source: https://github.com/xyongLu/SBCFormer
+Resolved source: https://github.com/xyongLu/SBCFormer
+Imported upstream SHA: a2ed517068c1e0e591547a0f0b56e25ac6e66296
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

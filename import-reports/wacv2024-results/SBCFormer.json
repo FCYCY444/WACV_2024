@@ -1,0 +1,138 @@
+{
+  "folder": "SBCFormer",
+  "repo": "xyongLu/SBCFormer",
+  "resolved_repo": "xyongLu/SBCFormer",
+  "status": "imported",
+  "upstream_commit": "a2ed517068c1e0e591547a0f0b56e25ac6e66296",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "e215462bc322bb7c3407ce4a8e4921760e973167d7c8147dcf5f6b6f50aef4f6",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 19,
+  "code_file_count": 15,
+  "source_bytes": 506333,
+  "example_file": "datasets.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "953e8b134cb7881a3664f790a2bdf5124a4a68c5",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "README.md",
+      "sha": "b2bdd21260fe8afcfeee0960f85a117e1e0fd642",
+      "mode": "100644",
+      "bytes": 2983
+    },
+    {
+      "path": "data/acc_latency_cpus.png",
+      "sha": "b39f2219a305500f62ce6a529eded088c98d1ad9",
+      "mode": "100644",
+      "bytes": 225554
+    },
+    {
+      "path": "data/sbcformer.png",
+      "sha": "786c3166366d7a3cc92d8cb54a87880fd21da823",
+      "mode": "100644",
+      "bytes": 143099
+    },
+    {
+      "path": "datasets.py",
+      "sha": "a7840347188fd8c28e6610adc2d4205947d75bc3",
+      "mode": "100644",
+      "bytes": 6399
+    },
+    {
+      "path": "engine.py",
+      "sha": "ef8ef07ea542f6bdd89eeb6c750d461e103f63dd",
+      "mode": "100644",
+      "bytes": 3536
+    },
+    {
+      "path": "losses.py",
+      "sha": "b3867692bfab77ba61a142d3228957c80cfa4d2f",
+      "mode": "100644",
+      "bytes": 3388
+    },
+    {
+      "path": "main.py",
+      "sha": "5accfeae01b8924315d8952e9aa5085549463b0b",
+      "mode": "100644",
+      "bytes": 21439
+    },
+    {
+      "path": "mixup.py",
+      "sha": "d8c60faf5d69eb92f74b9fd6093edbda8eea6e99",
+      "mode": "100644",
+      "bytes": 14720
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "8550b6226f997efe02ac57613a7305a136cddd87",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "models/deit.py",
+      "sha": "6dbd9d2de8417ec596b1724117f97b83016b2b0a",
+      "mode": "100644",
+      "bytes": 8128
+    },
+    {
+      "path": "models/edgevit.py",
+      "sha": "1d9ce40cdd50a84c18373ba067c5ddf48e6743de",
+      "mode": "100644",
+      "bytes": 14281
+    },
+    {
+      "path": "models/mobilenetv2.py",
+      "sha": "d8c868e584b0a46e1ddf39466166c93403b81b67",
+      "mode": "100644",
+      "bytes": 5017
+    },
+    {
+      "path": "models/pvt_v2.py",
+      "sha": "ef58a529fc3e18ad15d44349cc3eb095d92d4175",
+      "mode": "100644",
+      "bytes": 15443
+    },
+    {
+      "path": "models/sbcformer.py",
+      "sha": "ba2278970c1363a84084f678cdb87f8c900492ee",
+      "mode": "100644",
+      "bytes": 15104
+    },
+    {
+      "path": "samplers.py",
+      "sha": "e67dc6ddd2048a0032c1892540f3289bba4465ea",
+      "mode": "100644",
+      "bytes": 2292
+    },
+    {
+      "path": "transforms.py",
+      "sha": "7e4219c0f9ba56f10bc84571ec7faaa11f843027",
+      "mode": "100644",
+      "bytes": 5961
+    },
+    {
+      "path": "transforms_factory.py",
+      "sha": "a4dc06080c51ac4d7e0bbfccbdb0c9ea58bb14bb",
+      "mode": "100644",
+      "bytes": 8423
+    },
+    {
+      "path": "utils.py",
+      "sha": "df47b26764ba6b348eb61bd8473b7faaf33b6e7b",
+      "mode": "100644",
+      "bytes": 9381
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
