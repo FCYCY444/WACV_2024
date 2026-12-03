@@ -1,0 +1,6 @@
+Original source: https://github.com/tensorflow/models
+Resolved source: https://github.com/tensorflow/models
+Imported upstream SHA: bdd08ddf6f23b0ee43f18dc3c531b0ca3daff9cd
+Branch: master
+Scope: official, orbit, tensorflow_models
+Snapshot checked on: 2026-12-03
