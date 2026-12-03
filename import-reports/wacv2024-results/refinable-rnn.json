@@ -1,0 +1,276 @@
+{
+  "folder": "refinable-rnn",
+  "repo": "LarsHaalck/refinable-rnn",
+  "resolved_repo": "LarsHaalck/refinable-rnn",
+  "status": "imported",
+  "upstream_commit": "0f2482f62de4f147115ef6bbaec035e09af35ea2",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "316c59d537b8f7947400d9c6a1b31582d87002debbaeb055d27809477f338782",
+  "scope_paths": [],
+  "license_label": "GPL-3.0",
+  "source_file_count": 42,
+  "code_file_count": 34,
+  "source_bytes": 170451,
+  "example_file": "eval_recurrent.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".flake8",
+      "sha": "43d7a3a1262a42cbf5354da8f6279ec2edb72108",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": ".gitignore",
+      "sha": "08a10ec6061a95a6ecc51d192847991dc7e1d55c",
+      "mode": "100644",
+      "bytes": 1848
+    },
+    {
+      "path": "LICENSE",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "mode": "100644",
+      "bytes": 35149
+    },
+    {
+      "path": "README.md",
+      "sha": "edad1c6759549f6e133068e1a2babf124553fb38",
+      "mode": "100644",
+      "bytes": 440
+    },
+    {
+      "path": "env.yml",
+      "sha": "d2902ce651400e8eae453bd51cb53eb52e45557c",
+      "mode": "100644",
+      "bytes": 5225
+    },
+    {
+      "path": "eval_recurrent.py",
+      "sha": "9a76b5e61aa86bf21fd815a60a0b1611d8d0902a",
+      "mode": "100644",
+      "bytes": 15415
+    },
+    {
+      "path": "helper/yolofy.py",
+      "sha": "b751ff0914c020acd10f98ea78009f117b43cb12",
+      "mode": "100644",
+      "bytes": 1967
+    },
+    {
+      "path": "infer_single.py",
+      "sha": "03b670423052e227d4b67000f308f64f94d4ddfd",
+      "mode": "100644",
+      "bytes": 4850
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "05f3512bca00696df3c634c5bb3b23f7fcbb1899",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "setup.py",
+      "sha": "0182a9259bde6c1fb5e80444dbcf6a0ff723dc6f",
+      "mode": "100644",
+      "bytes": 233
+    },
+    {
+      "path": "slurm/README.md",
+      "sha": "675d7230a33264bd01345ce3ccd63837c3d363eb",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "slurm/torch.def",
+      "sha": "cd90374e3499b2f39f94fefcc8e34c34ba74c5ce",
+      "mode": "100644",
+      "bytes": 402
+    },
+    {
+      "path": "slurm/train_recurrent.sh",
+      "sha": "c30b55e6ab9c91ba84a96cffb902a8a6ec1e4f06",
+      "mode": "100644",
+      "bytes": 314
+    },
+    {
+      "path": "slurm/train_single.sh",
+      "sha": "c9cbc1eb5e9b6dff80110b0de80af422049dd858",
+      "mode": "100644",
+      "bytes": 308
+    },
+    {
+      "path": "tod/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tod/io/__init__.py",
+      "sha": "6c125b1e45b39fb4b10a574730f5eddef7d16f9f",
+      "mode": "100644",
+      "bytes": 102
+    },
+    {
+      "path": "tod/io/input_type.py",
+      "sha": "af0e57d6b0b4c7ae3cddc4eae07ab0e9acf93871",
+      "mode": "100644",
+      "bytes": 100
+    },
+    {
+      "path": "tod/io/latot.py",
+      "sha": "ccde51fa3ee0f89d5c59b45b98743be891563a17",
+      "mode": "100644",
+      "bytes": 7835
+    },
+    {
+      "path": "tod/io/video_dataset.py",
+      "sha": "3bff603e6c5bdf546d6aaa87d6a7efeff70b45a8",
+      "mode": "100644",
+      "bytes": 11561
+    },
+    {
+      "path": "tod/model/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tod/model/base.py",
+      "sha": "e62e4b659bf40b40b7dbd2e9f80fc6f28796a53e",
+      "mode": "100644",
+      "bytes": 1223
+    },
+    {
+      "path": "tod/model/definition.py",
+      "sha": "baa138580a3664586acbac5e91043b464a3b8778",
+      "mode": "100644",
+      "bytes": 5400
+    },
+    {
+      "path": "tod/model/embedding.py",
+      "sha": "3682a5cfd5227b39492a619c0a31661f2ee178a4",
+      "mode": "100644",
+      "bytes": 1625
+    },
+    {
+      "path": "tod/model/encoder.py",
+      "sha": "ab93f93352f5cbfd1fb9fcec5e15c4b4e89f2399",
+      "mode": "100644",
+      "bytes": 2635
+    },
+    {
+      "path": "tod/model/hourglass.py",
+      "sha": "556d9348d6b9f4f33bcf1121710c788b098555f1",
+      "mode": "100644",
+      "bytes": 2642
+    },
+    {
+      "path": "tod/model/hourglass_base.py",
+      "sha": "4354750a7c1a6bdfcea6f540c70c3b97533e9b6e",
+      "mode": "100644",
+      "bytes": 9145
+    },
+    {
+      "path": "tod/model/hourglass_squeeze.py",
+      "sha": "a1a0cefe79f9ae99162e2715cafdb31f77b62460",
+      "mode": "100644",
+      "bytes": 4444
+    },
+    {
+      "path": "tod/model/projector.py",
+      "sha": "10a83a4a890dffc87dc22a10ecc09eefaaf3923a",
+      "mode": "100644",
+      "bytes": 3106
+    },
+    {
+      "path": "tod/model/recurrent.py",
+      "sha": "26fbb0c571b0307b888b9ff4ab7e70cc12b25d81",
+      "mode": "100644",
+      "bytes": 2414
+    },
+    {
+      "path": "tod/model/type.py",
+      "sha": "8ce5365af41f2fd82f11c42e720c0c588959673b",
+      "mode": "100644",
+      "bytes": 213
+    },
+    {
+      "path": "tod/samplers/__init__.py",
+      "sha": "bdc80e4d76e34d6a42230d438b900eba216d4d07",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": "tod/samplers/video_samplers.py",
+      "sha": "709587c2b1ae111b241ebbb05f610014b706bbe5",
+      "mode": "100644",
+      "bytes": 2342
+    },
+    {
+      "path": "tod/transforms/__init__.py",
+      "sha": "c6ed9582de859c051864164ea1500402012da188",
+      "mode": "100644",
+      "bytes": 32
+    },
+    {
+      "path": "tod/transforms/video_transforms.py",
+      "sha": "159387725764c623c9dc9a96ebb82672b749805b",
+      "mode": "100644",
+      "bytes": 13469
+    },
+    {
+      "path": "tod/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tod/utils/center_pred.py",
+      "sha": "331d54bab6c739a5819b8dc21fbbc53ea2bcd818",
+      "mode": "100644",
+      "bytes": 386
+    },
+    {
+      "path": "tod/utils/device.py",
+      "sha": "d0b4e695e37d1784f4764f0838acbc9d529ae1e5",
+      "mode": "100644",
+      "bytes": 310
+    },
+    {
+      "path": "tod/utils/logger.py",
+      "sha": "6fb7211d2857237349ec1e1b1afb69e0f8d8d01d",
+      "mode": "100644",
+      "bytes": 1584
+    },
+    {
+      "path": "tod/utils/misc.py",
+      "sha": "fb31b4e3b4ab9b7aea45c12c7d9fecc23439f2e8",
+      "mode": "100644",
+      "bytes": 2453
+    },
+    {
+      "path": "tod/utils/vis.py",
+      "sha": "9e884117defb08556cd7f55ae06baa98adb528d7",
+      "mode": "100644",
+      "bytes": 8623
+    },
+    {
+      "path": "train_recurrent.py",
+      "sha": "a2de392c794f3febe122d1ef111a00259a1a4c96",
+      "mode": "100644",
+      "bytes": 12279
+    },
+    {
+      "path": "train_single.py",
+      "sha": "3f55dbea8b4fa0449ba2b32f7341b5628b2404e3",
+      "mode": "100644",
+      "bytes": 10172
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

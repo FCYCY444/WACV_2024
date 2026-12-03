@@ -1,0 +1,6 @@
+Original source: https://github.com/LarsHaalck/refinable-rnn
+Resolved source: https://github.com/LarsHaalck/refinable-rnn
+Imported upstream SHA: 0f2482f62de4f147115ef6bbaec035e09af35ea2
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
