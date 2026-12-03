@@ -1,0 +1,6 @@
+Original source: https://github.com/AkideLiu/BPKD
+Resolved source: https://github.com/AkideLiu/BPKD
+Imported upstream SHA: 83014fa25316390800bca1ffd93f5347b3ef29f2
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

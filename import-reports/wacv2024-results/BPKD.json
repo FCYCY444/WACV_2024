@@ -1,0 +1,295 @@
+{
+  "folder": "BPKD",
+  "repo": "AkideLiu/BPKD",
+  "resolved_repo": "AkideLiu/BPKD",
+  "status": "imported",
+  "upstream_commit": "83014fa25316390800bca1ffd93f5347b3ef29f2",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "c1027a4ae777f62b2f3b06d15e85a2639ca29e76f4832dafc609289597625c97",
+  "scope_paths": [],
+  "license_label": "AdelaiDet noncommercial license",
+  "source_file_count": 44,
+  "code_file_count": 31,
+  "source_bytes": 27992526,
+  "example_file": "eval/__init__.py",
+  "omitted": [
+    {
+      "path": "resources/2306.08075v2.pdf",
+      "sha": "f8912f4b2bcca23b91acd744bc011d44547d4928",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/static.yml",
+      "sha": "6ee98fb78e0f30528b2dc67b2021c41b8f182b03",
+      "mode": "100644",
+      "bytes": 1250
+    },
+    {
+      "path": ".gitignore",
+      "sha": "df309478bdc425de0c15de0e249875b4cbdcc236",
+      "mode": "100644",
+      "bytes": 8
+    },
+    {
+      "path": "CNAME",
+      "sha": "78e89f2abc2cf3a94c845c6e2ced82962f464e17",
+      "mode": "100644",
+      "bytes": 11
+    },
+    {
+      "path": "LICENSE",
+      "sha": "bf907cf26798df173f4a1f306ef39d8ff76f7d55",
+      "mode": "100644",
+      "bytes": 1425
+    },
+    {
+      "path": "README.md",
+      "sha": "948b6b68686b88a16f43a17ab31d11f5e5dfe9fe",
+      "mode": "100644",
+      "bytes": 29350
+    },
+    {
+      "path": "eval/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "eval/configs/_base_/datasets/mmseg/ade20k.py",
+      "sha": "cb975ba0d20cefedf42e87d41bb62c26fa239749",
+      "mode": "100644",
+      "bytes": 1844
+    },
+    {
+      "path": "eval/configs/_base_/datasets/mmseg/cityscapes.py",
+      "sha": "f21867c63e1835f6fceb61f066e802fd8fd2a735",
+      "mode": "100644",
+      "bytes": 1780
+    },
+    {
+      "path": "eval/configs/_base_/datasets/mmseg/pascal_context_59.py",
+      "sha": "37585abab89834b95cd5bdd993b994fca1db65f6",
+      "mode": "100644",
+      "bytes": 2024
+    },
+    {
+      "path": "eval/configs/_base_/mmseg_runtime.py",
+      "sha": "b564cc4e7e7d9a67dacaaddecb100e4d8f5c005b",
+      "mode": "100644",
+      "bytes": 321
+    },
+    {
+      "path": "eval/configs/_base_/models/deeplabv3_r50-d8.py",
+      "sha": "d7a43bee01422ad4795dd27874e0cd4bb6cbfecf",
+      "mode": "100644",
+      "bytes": 1273
+    },
+    {
+      "path": "eval/configs/_base_/models/deeplabv3plus_r50-d8.py",
+      "sha": "1ecc7c0872e442586c9758fd7a9dfe6b3066abe2",
+      "mode": "100644",
+      "bytes": 1342
+    },
+    {
+      "path": "eval/configs/_base_/models/fcn_hr18.py",
+      "sha": "c3e299bc89ada56ca14bbffcbdb08a586b8ed9e9",
+      "mode": "100644",
+      "bytes": 1646
+    },
+    {
+      "path": "eval/configs/_base_/models/isanet_r50-d8.py",
+      "sha": "c0221a371ddc06b503a8722789a7a82a7442d41f",
+      "mode": "100644",
+      "bytes": 1291
+    },
+    {
+      "path": "eval/configs/_base_/models/pspnet_r50-d8.py",
+      "sha": "f451e08ad2eb0732dcb806b1851eb978d4acf136",
+      "mode": "100644",
+      "bytes": 1271
+    },
+    {
+      "path": "eval/configs/_base_/models/upernet_r50.py",
+      "sha": "10974962fdd7136031fd06de1700f497d355ceaa",
+      "mode": "100644",
+      "bytes": 1301
+    },
+    {
+      "path": "eval/configs/_base_/models/upernet_swin.py",
+      "sha": "20fcb3a20c09b24962c358e7579b6cdbce34ac52",
+      "mode": "100644",
+      "bytes": 1589
+    },
+    {
+      "path": "eval/configs/_base_/schedules/mmseg/schedule_160k.py",
+      "sha": "39630f215bd5b952407f8bbf1f0e6f91038767a5",
+      "mode": "100644",
+      "bytes": 397
+    },
+    {
+      "path": "eval/configs/_base_/schedules/mmseg/schedule_40k.py",
+      "sha": "d2c502325944a1c5aa894283f28c610d67ab4da8",
+      "mode": "100644",
+      "bytes": 394
+    },
+    {
+      "path": "eval/configs/_base_/schedules/mmseg/schedule_80k.py",
+      "sha": "8365a878e9e19fff1080b0268ee26405eea34e43",
+      "mode": "100644",
+      "bytes": 394
+    },
+    {
+      "path": "eval/configs/baseline/deeplabv3plus/deeplabv3plus_m-v2-d8_480x480_80k_pascal_context_59.py",
+      "sha": "84e7b53462b47a96082b1b107b5b8cb1f41a6fde",
+      "mode": "100644",
+      "bytes": 729
+    },
+    {
+      "path": "eval/configs/baseline/deeplabv3plus/deeplabv3plus_m-v2-d8_512x1024_80k_cityscapes.py",
+      "sha": "5950a39a83df0e0d8e607da13b7aa5c46b2cb24c",
+      "mode": "100644",
+      "bytes": 950
+    },
+    {
+      "path": "eval/configs/baseline/deeplabv3plus/deeplabv3plus_m-v2-d8_512x512_80k_ade20k.py",
+      "sha": "3ad3a663233e9feccd8668f1690ffe5b8c9353d5",
+      "mode": "100644",
+      "bytes": 863
+    },
+    {
+      "path": "eval/configs/baseline/hrnet/fcn_hr18s_480x480_80k_pascal_context_59.py",
+      "sha": "abbaf087ca1052c306daa60a3a5c806e654b76c0",
+      "mode": "100644",
+      "bytes": 732
+    },
+    {
+      "path": "eval/configs/baseline/hrnet/fcn_hr18s_512x1024_80k_cityscapes.py",
+      "sha": "9faadc696a71326d48f8f920ec2a87e9cc080570",
+      "mode": "100644",
+      "bytes": 528
+    },
+    {
+      "path": "eval/configs/baseline/hrnet/fcn_hr18s_512x512_80k_ade20k.py",
+      "sha": "8edb188df53b4c38c912a7c7e255d2d4b6511f53",
+      "mode": "100644",
+      "bytes": 549
+    },
+    {
+      "path": "eval/configs/baseline/isanet/isanet_r101-d8_512x512_80k_context.py",
+      "sha": "8cd4e77e9e85f2f39a6def162a41080e023335dc",
+      "mode": "100644",
+      "bytes": 484
+    },
+    {
+      "path": "eval/configs/baseline/isanet/isanet_r18-d8_480x480_80k_context.py",
+      "sha": "7c52f7e0dc109a446718fe4bc2e6b1a69d7d7d16",
+      "mode": "100644",
+      "bytes": 523
+    },
+    {
+      "path": "eval/configs/baseline/isanet/isanet_r18-d8_512x1024_80k_cityscapes.py",
+      "sha": "df9b37cb09efcc4a4af5d1f4c5a5b9faf7ee6719",
+      "mode": "100644",
+      "bytes": 414
+    },
+    {
+      "path": "eval/configs/baseline/isanet/isanet_r18-d8_512x512_80k_ade20k.py",
+      "sha": "19078ca449e19c171470fd250186ca8f37f005a0",
+      "mode": "100644",
+      "bytes": 482
+    },
+    {
+      "path": "eval/configs/baseline/pspnet/pspnet_r18-d8_480x480_80k_pascal_context_59.py",
+      "sha": "a725ba7f85f3561bae3ca8680d098a019bc4945e",
+      "mode": "100644",
+      "bytes": 650
+    },
+    {
+      "path": "eval/configs/baseline/pspnet/pspnet_r18-d8_512x1024_80k_cityscapes.py",
+      "sha": "f0f81b2aee980470556c9048b5582937f4e97046",
+      "mode": "100644",
+      "bytes": 414
+    },
+    {
+      "path": "eval/configs/baseline/pspnet/pspnet_r18-d8_512x512_80k_ade20k.py",
+      "sha": "1c5b0637c80ff2da68c5e8983900056a95aaa2de",
+      "mode": "100644",
+      "bytes": 482
+    },
+    {
+      "path": "eval/process.bash",
+      "sha": "0093600625a35c4d50a5bfa726b22345c6012268",
+      "mode": "100644",
+      "bytes": 687
+    },
+    {
+      "path": "eval/tools/model_converters.py",
+      "sha": "36b013c357e4e7b99bd13a9cfcf29926e51bbe3e",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "eval/tools/test.py",
+      "sha": "238920ef467088aacad3f7e73eb74941ed59a6c1",
+      "mode": "100644",
+      "bytes": 12515
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "49bff8c6c0c95bcd36d41324b82e2a7bde3a8f0d",
+      "mode": "100644",
+      "bytes": 192
+    },
+    {
+      "path": "resources/2306.08075v1.pdf",
+      "sha": "5cee8f2fcb4b3b03f52abbcd0d1554c235bfe888",
+      "mode": "100644",
+      "bytes": 20225833
+    },
+    {
+      "path": "resources/ade_viz.png",
+      "sha": "d11402a5221a0a8ff7b019a33aa34746bf997804",
+      "mode": "100644",
+      "bytes": 1869160
+    },
+    {
+      "path": "resources/cam_img.png",
+      "sha": "889c25cfb828724314974856bf5f1c80cb891df9",
+      "mode": "100644",
+      "bytes": 919769
+    },
+    {
+      "path": "resources/city_viz.png",
+      "sha": "f75a0932a914bb6814bb5931c45f9eba05b5b09b",
+      "mode": "100644",
+      "bytes": 1566849
+    },
+    {
+      "path": "resources/image-20230616azcXmW.png",
+      "sha": "18db0fc977a0e1ddc3a15866aaa7f9f3f1a96a05",
+      "mode": "100755",
+      "bytes": 1577714
+    },
+    {
+      "path": "resources/pascal_viz.png",
+      "sha": "b4578e6cf0150ecc5ff9b480ceabe7845641a116",
+      "mode": "100644",
+      "bytes": 1761350
+    },
+    {
+      "path": "resources/viz.md",
+      "sha": "9f73b8b23b02d24d30d3f7c5ae0f60915bacad49",
+      "mode": "100644",
+      "bytes": 357
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
