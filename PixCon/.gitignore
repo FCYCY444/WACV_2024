@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+mmselfsup/.mim/
+/work_dirs/
+/data/
+.DS_Store
+/tools/benchmarks/detectron2/datasets/

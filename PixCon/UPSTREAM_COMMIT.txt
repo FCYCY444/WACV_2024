@@ -1,0 +1,6 @@
+Original source: https://github.com/pangzss/PixCon
+Resolved source: https://github.com/pangzss/PixCon
+Imported upstream SHA: b2353e902dda979732881ca6bed57734f93e0cdc
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
