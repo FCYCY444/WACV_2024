@@ -1,0 +1,96 @@
+{
+  "folder": "FreMIM",
+  "repo": "Rubics-Xuan/FreMIM",
+  "resolved_repo": "Rubics-Xuan/FreMIM",
+  "status": "imported",
+  "upstream_commit": "67c1c0c5bcd6c070559f085bc16d879eccc962cb",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "b2964efb1f7b78b6b1bc5f29198c233d2c69c4674a448eea367264982d9dbbea",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 12,
+  "code_file_count": 9,
+  "source_bytes": 105691,
+  "example_file": "data_augmentation/BraTS_pre_training.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "58eecfc0d6472862e10a5af7804e121271b171a7",
+      "mode": "100644",
+      "bytes": 1444
+    },
+    {
+      "path": "data_augmentation/BraTS_pre_training.py",
+      "sha": "a5cdb3890e665353a8e32434ae1f08c21e049dc7",
+      "mode": "100644",
+      "bytes": 11165
+    },
+    {
+      "path": "data_augmentation/config.py",
+      "sha": "5ce352e857f044c62d60be95aa7c391e16917c9b",
+      "mode": "100644",
+      "bytes": 627
+    },
+    {
+      "path": "models/Swin_UNTER/pretrain_frequency_2d.py",
+      "sha": "26bb8384846cc98f612bd6c27daa43db5a96512d",
+      "mode": "100644",
+      "bytes": 43695
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "b8ef4c562e19cc8eae4de00f516b472820acea4b",
+      "mode": "100644",
+      "bytes": 183
+    },
+    {
+      "path": "models/head.py",
+      "sha": "1161024dfa67c2004aff8dc51ad7593cfedf7426",
+      "mode": "100644",
+      "bytes": 8007
+    },
+    {
+      "path": "requirement.txt",
+      "sha": "04364025b653458131f6f487c2aa23f13a51f1fe",
+      "mode": "100644",
+      "bytes": 2361
+    },
+    {
+      "path": "run_frequency.sh",
+      "sha": "c35e642c8b32b9414cee7fc84046eda24f8b416d",
+      "mode": "100644",
+      "bytes": 145
+    },
+    {
+      "path": "tools/criterions.py",
+      "sha": "ed0e2c8b86f63411a5d4953e8fed085fd33a62cc",
+      "mode": "100644",
+      "bytes": 5061
+    },
+    {
+      "path": "tools/loss.py",
+      "sha": "a603db8281d85bda7df6d59930cf10a3855f5741",
+      "mode": "100644",
+      "bytes": 7185
+    },
+    {
+      "path": "train_2d_FreMIM/train_frequency_pretrain_2D_fore.py",
+      "sha": "bd87d7d5025dea17f2f2e99671e9cee218bf103d",
+      "mode": "100644",
+      "bytes": 14461
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

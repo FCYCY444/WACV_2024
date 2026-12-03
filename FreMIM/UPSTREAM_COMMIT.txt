@@ -1,0 +1,6 @@
+Original source: https://github.com/Rubics-Xuan/FreMIM
+Resolved source: https://github.com/Rubics-Xuan/FreMIM
+Imported upstream SHA: 67c1c0c5bcd6c070559f085bc16d879eccc962cb
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
