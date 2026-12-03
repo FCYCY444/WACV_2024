@@ -1,0 +1,6 @@
+Original source: https://github.com/clovaai/EResFD
+Resolved source: https://github.com/clovaai/EResFD
+Imported upstream SHA: 6ba3f1ff0ab25fb361d4874723a7367e3696a4a0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

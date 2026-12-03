@@ -1,0 +1,288 @@
+{
+  "folder": "EResFD",
+  "repo": "clovaai/EResFD",
+  "resolved_repo": "clovaai/EResFD",
+  "status": "imported",
+  "upstream_commit": "6ba3f1ff0ab25fb361d4874723a7367e3696a4a0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "226adbb708696c7bbc3dc1054af01dd20a6c3aed8ec3aca4082651c992bfa558",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 44,
+  "code_file_count": 17,
+  "source_bytes": 4909481,
+  "example_file": "demo.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "8573ae99a21ef8f614bdaf62301ef059e9e20232",
+      "mode": "100644",
+      "bytes": 11352
+    },
+    {
+      "path": "NOTICE",
+      "sha": "ba8a8d607bbed35f5b3719c28208b2ed5b78fea8",
+      "mode": "100644",
+      "bytes": 29786
+    },
+    {
+      "path": "README.md",
+      "sha": "232f0a8703f93a0ed5f87615352ac830f4dd38ae",
+      "mode": "100644",
+      "bytes": 3020
+    },
+    {
+      "path": "data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data/config.py",
+      "sha": "1819d461262d7bb4b5a26b83d7bbe0e8afdf7b5d",
+      "mode": "100644",
+      "bytes": 2286
+    },
+    {
+      "path": "demo.py",
+      "sha": "cce6b87b873fa8649c155bc0b9f266ad69eb0027",
+      "mode": "100644",
+      "bytes": 6138
+    },
+    {
+      "path": "eval_tools/bbox_setup.py",
+      "sha": "aa2f90b1edc3fe6afaefc0d9eb23a6656c9cb86d",
+      "mode": "100644",
+      "bytes": 330
+    },
+    {
+      "path": "eval_tools/box_overlaps.pyx",
+      "sha": "e14780ddd99a2a202fc632a143a808198629a1c5",
+      "mode": "100644",
+      "bytes": 1756
+    },
+    {
+      "path": "eval_tools/evaluation.py",
+      "sha": "4376ec3fcb4a9b8938763e498f0146a4dd0ade0d",
+      "mode": "100644",
+      "bytes": 10602
+    },
+    {
+      "path": "eval_tools/wider_face_test_file_list.mat",
+      "sha": "cc365bc72205f11b1f8d5f0fd18b4054c041e912",
+      "mode": "100644",
+      "bytes": 91674
+    },
+    {
+      "path": "eval_tools/wider_face_val_file_list.mat",
+      "sha": "90e9fce4f3b8ff358a5f685b787626b53471c4a0",
+      "mode": "100644",
+      "bytes": 22119
+    },
+    {
+      "path": "eval_tools/wider_ground_truth/wider_easy_val.mat",
+      "sha": "5b78df7c006982ab1a2038149f1f5168b2237f07",
+      "mode": "100644",
+      "bytes": 409036
+    },
+    {
+      "path": "eval_tools/wider_ground_truth/wider_face_val_gt.mat",
+      "sha": "7ac47e55b72d04c5fa237321509b2d2319f8ded2",
+      "mode": "100644",
+      "bytes": 397768
+    },
+    {
+      "path": "eval_tools/wider_ground_truth/wider_hard_val.mat",
+      "sha": "061fcab0761d4fb6a0574756ae5c3d4591aecfc7",
+      "mode": "100644",
+      "bytes": 424085
+    },
+    {
+      "path": "eval_tools/wider_ground_truth/wider_medium_val.mat",
+      "sha": "9670c7a96d8af29c59d6b08cab7765b8bc427182",
+      "mode": "100644",
+      "bytes": 412725
+    },
+    {
+      "path": "img/0_Parade_marchingband_1_20.jpg",
+      "sha": "f2d193ae659b15240a9427cf75565eb8c9f0a764",
+      "mode": "100644",
+      "bytes": 142097
+    },
+    {
+      "path": "img/0_Parade_marchingband_1_234.jpg",
+      "sha": "ababe9e37f7fcc631063cdeca472d0b8dd120c88",
+      "mode": "100644",
+      "bytes": 128729
+    },
+    {
+      "path": "img/0_Parade_marchingband_1_329.jpg",
+      "sha": "7b00c51e641f712c7a17827d5a47894eada8b312",
+      "mode": "100644",
+      "bytes": 158558
+    },
+    {
+      "path": "img/0_Parade_marchingband_1_488.jpg",
+      "sha": "4a8c80b667d14a52e34dd12ba8ddadcd6a1b51db",
+      "mode": "100644",
+      "bytes": 131462
+    },
+    {
+      "path": "img/0_Parade_marchingband_1_629.jpg",
+      "sha": "aa196d41773f002869fd52fa6928b0786149c0c5",
+      "mode": "100644",
+      "bytes": 194133
+    },
+    {
+      "path": "layers/bbox_utils.py",
+      "sha": "7e2fe1d3a5eca63dfdaeaf2dc9132c4358c8c1ba",
+      "mode": "100644",
+      "bytes": 13366
+    },
+    {
+      "path": "layers/functions/detection.py",
+      "sha": "ac9931e0b64e65fe9fcd6409798f65dda143328d",
+      "mode": "100644",
+      "bytes": 7530
+    },
+    {
+      "path": "layers/functions/prior_box.py",
+      "sha": "157d68f258958d00c498afa8b3527319b8073d55",
+      "mode": "100644",
+      "bytes": 3749
+    },
+    {
+      "path": "misc/misc.py",
+      "sha": "648889dd1dadaf29905379bc58378737c67d0b11",
+      "mode": "100644",
+      "bytes": 2226
+    },
+    {
+      "path": "models/eresfd.py",
+      "sha": "a58dc7e9cc914053389c606d6ec4055ca0b4129b",
+      "mode": "100644",
+      "bytes": 10861
+    },
+    {
+      "path": "models/eresfd_16.py",
+      "sha": "795ca7dcecee1b62f5b83abdd5318760e1181b93",
+      "mode": "100644",
+      "bytes": 15137
+    },
+    {
+      "path": "models/sepfpn.py",
+      "sha": "63078371a7d17beed6d725a12b513ca21ec9366e",
+      "mode": "100644",
+      "bytes": 7106
+    },
+    {
+      "path": "nsml_package.txt",
+      "sha": "799e3b433ebaddaf87a7ce85c5549b93c4757b20",
+      "mode": "100644",
+      "bytes": 65
+    },
+    {
+      "path": "prepare_wider_data.py",
+      "sha": "19aeae9b1c08b3a6d2170f937baefccd3e19a8ab",
+      "mode": "100644",
+      "bytes": 2476
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "0418e27f153cde6504c9ca2d564ddae90584b145",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "test_wider.py",
+      "sha": "91e05eaf58a825a251455749886006b9744e7417",
+      "mode": "100644",
+      "bytes": 15752
+    },
+    {
+      "path": "tmp/0_Parade_marchingband_1_20.jpg",
+      "sha": "295307e98dbe25282a92b76f9d5e7b27343db1b7",
+      "mode": "100644",
+      "bytes": 275837
+    },
+    {
+      "path": "tmp/0_Parade_marchingband_1_234.jpg",
+      "sha": "d09f73ced8076a06937d56481ab1a13943de0403",
+      "mode": "100644",
+      "bytes": 269383
+    },
+    {
+      "path": "tmp/0_Parade_marchingband_1_329.jpg",
+      "sha": "a108607b3046e33c02993ce76429f1e9ab97a930",
+      "mode": "100644",
+      "bytes": 318962
+    },
+    {
+      "path": "tmp/0_Parade_marchingband_1_488.jpg",
+      "sha": "044b750ad92e160a7aa70774faaedd6e2b892373",
+      "mode": "100644",
+      "bytes": 254372
+    },
+    {
+      "path": "tmp/0_Parade_marchingband_1_629.jpg",
+      "sha": "42c03897b1dae6dc9deadc1338f1cf1dbcbc13bf",
+      "mode": "100644",
+      "bytes": 388686
+    },
+    {
+      "path": "tmp/teaser_widerface.png",
+      "sha": "0890e20e3642598fc8dcb1dc0fe146d63068f42c",
+      "mode": "100644",
+      "bytes": 173885
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "139597f9cb07c5d48bed18984ec4747f4b4f3438",
+      "mode": "100644",
+      "bytes": 2
+    },
+    {
+      "path": "utils/augmentations.py",
+      "sha": "2b02b38abe469eab4bb031042c5d50a02a6badd7",
+      "mode": "100644",
+      "bytes": 34328
+    },
+    {
+      "path": "weights/eresfd_16.pth.act_conf.pth",
+      "sha": "006c1c7b041178baff6639e97f20588520449683",
+      "mode": "100644",
+      "bytes": 559
+    },
+    {
+      "path": "weights/eresfd_16.pth.act_loc.pth",
+      "sha": "006c1c7b041178baff6639e97f20588520449683",
+      "mode": "100644",
+      "bytes": 559
+    },
+    {
+      "path": "weights/eresfd_16.pth.base.pth",
+      "sha": "e93fc0d8ce9cfcbcfa7371b60cce045913215c1a",
+      "mode": "100644",
+      "bytes": 526310
+    },
+    {
+      "path": "weights/eresfd_16.pth.conf.pth",
+      "sha": "69d93a44e22bc84feb0a904f76a2bf39156444ba",
+      "mode": "100644",
+      "bytes": 4907
+    },
+    {
+      "path": "weights/eresfd_16.pth.loc.pth",
+      "sha": "091c44d1fa25b3390f9fca8770285753e6009e58",
+      "mode": "100644",
+      "bytes": 5547
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
