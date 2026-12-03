@@ -1,0 +1,162 @@
+{
+  "folder": "GTP-ViT",
+  "repo": "Ackesnal/GTP-ViT",
+  "resolved_repo": "Ackesnal/GTP-ViT",
+  "status": "imported",
+  "upstream_commit": "97a117814d0ff99edbbe34bec12e851db4be2eb5",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "dcb1f143d3cbce701b6d67cd3453ee844f5d4aa896dcf8327ef670f9f3e78b47",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 23,
+  "code_file_count": 18,
+  "source_bytes": 3451930,
+  "example_file": "augment.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "4683964bafbeb2c835c8eb0bc41209f60e744fa4",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b1395e94b016dd1b95b4c7e3ed493e1d0b342917",
+      "mode": "100644",
+      "bytes": 11354
+    },
+    {
+      "path": "README.md",
+      "sha": "25353856da4a6734029ecb99dda9bbd906bb25cc",
+      "mode": "100644",
+      "bytes": 4675
+    },
+    {
+      "path": "augment.py",
+      "sha": "168c00f3102d915e4bc73d1034f91549ad22e428",
+      "mode": "100644",
+      "bytes": 3456
+    },
+    {
+      "path": "cait_models.py",
+      "sha": "7822b24d074a7d36fe52bf8f345a0e5b7514e8c3",
+      "mode": "100644",
+      "bytes": 17915
+    },
+    {
+      "path": "datasets.py",
+      "sha": "71d9b1835ea729f92860fbbd50042863ed7e85a4",
+      "mode": "100644",
+      "bytes": 4513
+    },
+    {
+      "path": "engine.py",
+      "sha": "ed10cea80dd833dd4d2b7394414248c1f50dd412",
+      "mode": "100644",
+      "bytes": 3638
+    },
+    {
+      "path": "hubconf.py",
+      "sha": "281bb5408dff9841ab960949e66874236a015450",
+      "mode": "100644",
+      "bytes": 227
+    },
+    {
+      "path": "hyperparameter_search.py",
+      "sha": "2207f0ce065345680a17e959881e64ff381fe121",
+      "mode": "100644",
+      "bytes": 1667
+    },
+    {
+      "path": "img/Main_architecture.pdf",
+      "sha": "598f5163280c66b8657588345243238219a22e27",
+      "mode": "100644",
+      "bytes": 616658
+    },
+    {
+      "path": "img/Main_architecture.png",
+      "sha": "dc445a5c9455ea3ec38c219ba627ee4a1a2ce8f7",
+      "mode": "100644",
+      "bytes": 2575320
+    },
+    {
+      "path": "losses.py",
+      "sha": "04b36d1bbba23769f656927cb7590203d6dc97e0",
+      "mode": "100644",
+      "bytes": 3434
+    },
+    {
+      "path": "lvvit.py",
+      "sha": "4a9cbc4cfd0c9d14f4bb2d8caa3749a890fe5d64",
+      "mode": "100644",
+      "bytes": 39103
+    },
+    {
+      "path": "main.py",
+      "sha": "dc29ebfdfec1a12061f305c615868e12203e3d34",
+      "mode": "100644",
+      "bytes": 28063
+    },
+    {
+      "path": "models.py",
+      "sha": "a14f383772830cc34d1f39e3c293ee65ee64739a",
+      "mode": "100644",
+      "bytes": 6986
+    },
+    {
+      "path": "models_v2.py",
+      "sha": "822cc0a8613bc88c015bb3d5063aef2f8d6cf371",
+      "mode": "100644",
+      "bytes": 22173
+    },
+    {
+      "path": "models_v3.py",
+      "sha": "f2bdb6c736e7e603f28dbc1ba09b938e5cbfd451",
+      "mode": "100644",
+      "bytes": 34141
+    },
+    {
+      "path": "patchconvnet_models.py",
+      "sha": "efc0387ee09cc2b617d429d04f7d7b1d0f33bd06",
+      "mode": "100644",
+      "bytes": 16957
+    },
+    {
+      "path": "resmlp_models.py",
+      "sha": "ed3df2159ffb3c954da94f40b029286027a73996",
+      "mode": "100644",
+      "bytes": 6544
+    },
+    {
+      "path": "run_with_submitit.py",
+      "sha": "a0da744ea4eb9421b0108b8f0560b165b323e122",
+      "mode": "100644",
+      "bytes": 4075
+    },
+    {
+      "path": "samplers.py",
+      "sha": "e49775890ec8740f3be1157a75dcec705dfa873d",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "swin_transformer.py",
+      "sha": "6ae96c4c3489c429cafd362ce46ab48a43ffd9e5",
+      "mode": "100644",
+      "bytes": 41338
+    },
+    {
+      "path": "utils.py",
+      "sha": "d1064f6f31863775408a6ca721132c86536a03b5",
+      "mode": "100644",
+      "bytes": 7086
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

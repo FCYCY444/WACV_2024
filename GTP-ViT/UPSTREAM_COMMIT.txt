@@ -1,0 +1,6 @@
+Original source: https://github.com/Ackesnal/GTP-ViT
+Resolved source: https://github.com/Ackesnal/GTP-ViT
+Imported upstream SHA: 97a117814d0ff99edbbe34bec12e851db4be2eb5
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
