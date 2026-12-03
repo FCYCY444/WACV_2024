@@ -1,0 +1,6 @@
+Original source: https://github.com/savinay95n/PatchRefineNet
+Resolved source: https://github.com/savinay95n/PatchRefineNet
+Imported upstream SHA: 6db9315f7d22e60f71e36afa68738eb568903ee1
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

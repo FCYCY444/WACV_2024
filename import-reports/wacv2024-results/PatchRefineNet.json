@@ -1,0 +1,630 @@
+{
+  "folder": "PatchRefineNet",
+  "repo": "savinay95n/PatchRefineNet",
+  "resolved_repo": "savinay95n/PatchRefineNet",
+  "status": "imported",
+  "upstream_commit": "6db9315f7d22e60f71e36afa68738eb568903ee1",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "0b4367496da55c2e4fdc5e61a64df9f0ee66383d1066536c3de05ef024253ee6",
+  "scope_paths": [],
+  "license_label": "GPL-3.0",
+  "source_file_count": 101,
+  "code_file_count": 60,
+  "source_bytes": 2948832,
+  "example_file": "download.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "b581279e44674ffbee8cc43ab6422f132213aa8f",
+      "mode": "100644",
+      "bytes": 25
+    },
+    {
+      "path": "LICENSE",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "mode": "100644",
+      "bytes": 35149
+    },
+    {
+      "path": "README.md",
+      "sha": "a42414b6abdbe73ed363897f508d3e3c165ded6c",
+      "mode": "100644",
+      "bytes": 8805
+    },
+    {
+      "path": "data_utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_utils/csv_generator.py",
+      "sha": "20dc894eea3cf8c065caaaf91b67af2e073d286c",
+      "mode": "100644",
+      "bytes": 7658
+    },
+    {
+      "path": "data_utils/download_data.py",
+      "sha": "4bbbfcc9b58120a11035ce70bd0b9b20ad3b496c",
+      "mode": "100644",
+      "bytes": 1432
+    },
+    {
+      "path": "download.py",
+      "sha": "ded474e4c8fef4163196b09ad33520a1261b94b1",
+      "mode": "100644",
+      "bytes": 3329
+    },
+    {
+      "path": "images/animation.gif",
+      "sha": "9cc5b4e2938f2b784b2cf4cdaa0ecd687da25599",
+      "mode": "100644",
+      "bytes": 817581
+    },
+    {
+      "path": "images/architecture.png",
+      "sha": "3436eeead0353c3f2ce9024a11f64703919f9149",
+      "mode": "100644",
+      "bytes": 362390
+    },
+    {
+      "path": "images/result.png",
+      "sha": "6b7847127d326cf61c8048d98eeb6bfb5917bee9",
+      "mode": "100644",
+      "bytes": 1084977
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "14fc82815460935722fc1bcf5a9784ec243b04b4",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "src/DUTS/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/DUTS/refine-models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/DUTS/refine-models/__pycache__/data_process.cpython-38.pyc",
+      "sha": "54c5130555d92446cee045837373c75df04bcf92",
+      "mode": "100644",
+      "bytes": 5058
+    },
+    {
+      "path": "src/DUTS/refine-models/__pycache__/loss.cpython-38.pyc",
+      "sha": "9e572b97940890d20c92ffd99b9139dc54488e32",
+      "mode": "100644",
+      "bytes": 5128
+    },
+    {
+      "path": "src/DUTS/refine-models/__pycache__/metrics.cpython-38.pyc",
+      "sha": "22a4d3fae340d723453b430c6c8141d46dcb27f7",
+      "mode": "100644",
+      "bytes": 3355
+    },
+    {
+      "path": "src/DUTS/refine-models/__pycache__/network.cpython-38.pyc",
+      "sha": "dc57750e60cff7813eae82faaa265841aa95b3e3",
+      "mode": "100644",
+      "bytes": 37897
+    },
+    {
+      "path": "src/DUTS/refine-models/__pycache__/utils.cpython-38.pyc",
+      "sha": "99cfcfcfdcf2fd9274a3e3cbd7266879db138cb4",
+      "mode": "100644",
+      "bytes": 4542
+    },
+    {
+      "path": "src/DUTS/refine-models/data_process.py",
+      "sha": "2e251727113d23e963b9e3d176757e7b63f5b1d0",
+      "mode": "100644",
+      "bytes": 5130
+    },
+    {
+      "path": "src/DUTS/refine-models/logs/p64/p64_predict_log.log",
+      "sha": "e66d0b84dd2d7cb4f90262e77ca7059a80ba55c3",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "src/DUTS/refine-models/loss.py",
+      "sha": "b2797f2fde08aab4c3d0ff01b4b635481fe9a5ad",
+      "mode": "100644",
+      "bytes": 4911
+    },
+    {
+      "path": "src/DUTS/refine-models/metrics.py",
+      "sha": "b48180ddaff6e407fafa91cca1ab272762832c51",
+      "mode": "100644",
+      "bytes": 4460
+    },
+    {
+      "path": "src/DUTS/refine-models/network.py",
+      "sha": "8594f33bff18971b07761d8b2e73e874b5fd9d75",
+      "mode": "100644",
+      "bytes": 50503
+    },
+    {
+      "path": "src/DUTS/refine-models/predict.py",
+      "sha": "46263d9d4241d723bc90007a9d2e7c11cb3c97a9",
+      "mode": "100644",
+      "bytes": 6709
+    },
+    {
+      "path": "src/DUTS/refine-models/train.py",
+      "sha": "77284b405b003df04bed1c2b2dd3a44865cee6d4",
+      "mode": "100644",
+      "bytes": 12199
+    },
+    {
+      "path": "src/DUTS/refine-models/utils.py",
+      "sha": "0f7cbbc54b7c9059c22843a561187e146bcfa6dd",
+      "mode": "100644",
+      "bytes": 6022
+    },
+    {
+      "path": "src/DUTS/seg-models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/DUTS/seg-models/__pycache__/dataloader.cpython-38.pyc",
+      "sha": "c1df22a66cba5df5ceb9cec8a4314c5482b71060",
+      "mode": "100644",
+      "bytes": 7620
+    },
+    {
+      "path": "src/DUTS/seg-models/__pycache__/loss.cpython-38.pyc",
+      "sha": "1fbd2b89f3943d13876368fa3dbea275a7dbf7a7",
+      "mode": "100644",
+      "bytes": 2208
+    },
+    {
+      "path": "src/DUTS/seg-models/__pycache__/metrics.cpython-38.pyc",
+      "sha": "05a61dd2456eb620298f83f8b22a09ac83d7adf1",
+      "mode": "100644",
+      "bytes": 3352
+    },
+    {
+      "path": "src/DUTS/seg-models/calculate_base_iou.py",
+      "sha": "b80295b753bf0bc33e46623857e7265a69259984",
+      "mode": "100644",
+      "bytes": 1828
+    },
+    {
+      "path": "src/DUTS/seg-models/dataloader.py",
+      "sha": "f0f549e40903b257a2f9006dd3d7e07ed0bb493c",
+      "mode": "100644",
+      "bytes": 9327
+    },
+    {
+      "path": "src/DUTS/seg-models/generate_aux_training_data.py",
+      "sha": "d7084f82f58b100c3460bc1cb3a05fdf3e8f6742",
+      "mode": "100644",
+      "bytes": 3870
+    },
+    {
+      "path": "src/DUTS/seg-models/generate_rst.py",
+      "sha": "322a0a1d75aefff028667dfbb51723a3b2c3c02f",
+      "mode": "100644",
+      "bytes": 2112
+    },
+    {
+      "path": "src/DUTS/seg-models/logs/pfanet/pfanet_miou_log.log",
+      "sha": "2856d792d57aed044bc2f00173845a098e3b913e",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "src/DUTS/seg-models/loss.py",
+      "sha": "277ad0c03117d298d8d277220be78c8f72db6588",
+      "mode": "100644",
+      "bytes": 2474
+    },
+    {
+      "path": "src/DUTS/seg-models/metrics.py",
+      "sha": "e5954645215ff3930e9372ca6564f005e24d836f",
+      "mode": "100644",
+      "bytes": 4341
+    },
+    {
+      "path": "src/DUTS/seg-models/networks/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/DUTS/seg-models/networks/__pycache__/__init__.cpython-38.pyc",
+      "sha": "39b214f981db0ca059f92c99e5edb93e211f8d15",
+      "mode": "100644",
+      "bytes": 224
+    },
+    {
+      "path": "src/DUTS/seg-models/networks/__pycache__/pfanet.cpython-38.pyc",
+      "sha": "39b9a2e527f57b8cd5b64e78f5ccfecb21b0d980",
+      "mode": "100644",
+      "bytes": 6551
+    },
+    {
+      "path": "src/DUTS/seg-models/networks/pfanet.py",
+      "sha": "6db3c3c10fae33286d72b39e009e758bf5617994",
+      "mode": "100644",
+      "bytes": 9682
+    },
+    {
+      "path": "src/DUTS/seg-models/train.py",
+      "sha": "f3203152b824be67bb9d0ed92d93e622786cf9f2",
+      "mode": "100644",
+      "bytes": 6665
+    },
+    {
+      "path": "src/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/deepglobe/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/deepglobe/refine-models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/deepglobe/refine-models/__pycache__/data_process.cpython-38.pyc",
+      "sha": "aefd0cc873b441ae720aab60a64a6bfd59721a83",
+      "mode": "100644",
+      "bytes": 5063
+    },
+    {
+      "path": "src/deepglobe/refine-models/__pycache__/loss.cpython-38.pyc",
+      "sha": "06c1aa3458ff38987be0ed5fb9d3deeef4081f48",
+      "mode": "100644",
+      "bytes": 5133
+    },
+    {
+      "path": "src/deepglobe/refine-models/__pycache__/metrics.cpython-38.pyc",
+      "sha": "531b450668eb972314016c406db9485991a8031b",
+      "mode": "100644",
+      "bytes": 3360
+    },
+    {
+      "path": "src/deepglobe/refine-models/__pycache__/network.cpython-38.pyc",
+      "sha": "c1a0867cf0cbf5333f6f30a8f08c96f8d3b49abe",
+      "mode": "100644",
+      "bytes": 37902
+    },
+    {
+      "path": "src/deepglobe/refine-models/__pycache__/utils.cpython-38.pyc",
+      "sha": "9dbef6c6bc6035e663e60c1cd6200e7b8e1c3265",
+      "mode": "100644",
+      "bytes": 4547
+    },
+    {
+      "path": "src/deepglobe/refine-models/data_process.py",
+      "sha": "f86276025bf76a962ce89d8eb6ac1104da501805",
+      "mode": "100644",
+      "bytes": 5140
+    },
+    {
+      "path": "src/deepglobe/refine-models/logs/p64/p64_predict_log.log",
+      "sha": "4f0e96ceea1dca7d48f06fd98f56871c84d7c98d",
+      "mode": "100644",
+      "bytes": 453
+    },
+    {
+      "path": "src/deepglobe/refine-models/loss.py",
+      "sha": "3258d59d2d01f65e33991a020652dab5b727b2e5",
+      "mode": "100644",
+      "bytes": 4916
+    },
+    {
+      "path": "src/deepglobe/refine-models/metrics.py",
+      "sha": "92ae05d0871da20fa7208c6a1ac70bd1afc47a9b",
+      "mode": "100644",
+      "bytes": 4465
+    },
+    {
+      "path": "src/deepglobe/refine-models/network.py",
+      "sha": "7c65b4793db5ae20737cfe092c6781876b352660",
+      "mode": "100644",
+      "bytes": 50508
+    },
+    {
+      "path": "src/deepglobe/refine-models/predict.py",
+      "sha": "3fa413433c4f24867912d7e8583062ddcdb429c7",
+      "mode": "100644",
+      "bytes": 6736
+    },
+    {
+      "path": "src/deepglobe/refine-models/train.py",
+      "sha": "1f739277dea3cf9f9cb96843c9b874550900a32c",
+      "mode": "100644",
+      "bytes": 10951
+    },
+    {
+      "path": "src/deepglobe/refine-models/utils.py",
+      "sha": "cc2a71853bd9db574bb3baffb6a6e7dc3d5ae2b9",
+      "mode": "100644",
+      "bytes": 6027
+    },
+    {
+      "path": "src/deepglobe/seg-models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/deepglobe/seg-models/__pycache__/data_process.cpython-38.pyc",
+      "sha": "3713a6d52edb9a6a259c708386858e6d0a1886e8",
+      "mode": "100644",
+      "bytes": 9846
+    },
+    {
+      "path": "src/deepglobe/seg-models/__pycache__/metrics.cpython-38.pyc",
+      "sha": "9939f0cb5fdf64e4a98eaeca1bb2d22c8b730cf8",
+      "mode": "100644",
+      "bytes": 4777
+    },
+    {
+      "path": "src/deepglobe/seg-models/calculate_base_iou.py",
+      "sha": "2f12addea96fc05e67c12f59081d49dc6e6f07a5",
+      "mode": "100644",
+      "bytes": 1834
+    },
+    {
+      "path": "src/deepglobe/seg-models/data_process.py",
+      "sha": "93e912ac03b00e87112a3636881d809467ca321e",
+      "mode": "100644",
+      "bytes": 12254
+    },
+    {
+      "path": "src/deepglobe/seg-models/generate_aux_training_data.py",
+      "sha": "da9c301a0c8930be23d92407fea07ea28145fc64",
+      "mode": "100644",
+      "bytes": 3217
+    },
+    {
+      "path": "src/deepglobe/seg-models/generate_rst.py",
+      "sha": "f5eac6dbf740b554f767954c04ce277adfb11f5b",
+      "mode": "100644",
+      "bytes": 2106
+    },
+    {
+      "path": "src/deepglobe/seg-models/logs/dlinknet/dlinknet_miou_log.log",
+      "sha": "e2bd1a09c53256453b30a397d3b0313d2b893cfc",
+      "mode": "100644",
+      "bytes": 464
+    },
+    {
+      "path": "src/deepglobe/seg-models/metrics.py",
+      "sha": "4067cf68a39dedc5b6a139e7771122ff19c8d1ac",
+      "mode": "100644",
+      "bytes": 5550
+    },
+    {
+      "path": "src/deepglobe/seg-models/networks/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/deepglobe/seg-models/networks/__pycache__/__init__.cpython-38.pyc",
+      "sha": "3e3f1a6a95ac1a2d0d1a59e35afe0f7936c7e0d8",
+      "mode": "100644",
+      "bytes": 229
+    },
+    {
+      "path": "src/deepglobe/seg-models/networks/__pycache__/dlinknet.cpython-38.pyc",
+      "sha": "e70c2b78b30e557feada537e7aa881d0d777a2a0",
+      "mode": "100644",
+      "bytes": 10162
+    },
+    {
+      "path": "src/deepglobe/seg-models/networks/dlinknet.py",
+      "sha": "c92fd1936ec7e3f929dc41dcd91ad101564a8616",
+      "mode": "100644",
+      "bytes": 13206
+    },
+    {
+      "path": "src/deepglobe/seg-models/train.py",
+      "sha": "de2ac9ff5131b689f123fcf72e4eda7bbab74524",
+      "mode": "100644",
+      "bytes": 6945
+    },
+    {
+      "path": "src/kvasir/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/kvasir/refine-models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/kvasir/refine-models/__pycache__/data_process.cpython-38.pyc",
+      "sha": "2e8f9e17147c772028d159d1611e3becd8913ee9",
+      "mode": "100644",
+      "bytes": 5060
+    },
+    {
+      "path": "src/kvasir/refine-models/__pycache__/loss.cpython-38.pyc",
+      "sha": "4e8c2727b0ed299054dc5890036786de8f81b6c0",
+      "mode": "100644",
+      "bytes": 5130
+    },
+    {
+      "path": "src/kvasir/refine-models/__pycache__/metrics.cpython-38.pyc",
+      "sha": "b49fd265a42f9d6a05d270c500be7e262c44fc4a",
+      "mode": "100644",
+      "bytes": 3357
+    },
+    {
+      "path": "src/kvasir/refine-models/__pycache__/network.cpython-38.pyc",
+      "sha": "b35ddf87c01f5f2ed5dd74456911e9c1e9c2d953",
+      "mode": "100644",
+      "bytes": 37899
+    },
+    {
+      "path": "src/kvasir/refine-models/__pycache__/utils.cpython-38.pyc",
+      "sha": "aaa92833e861f99f274bd644607c688c3c0584d1",
+      "mode": "100644",
+      "bytes": 4544
+    },
+    {
+      "path": "src/kvasir/refine-models/data_process.py",
+      "sha": "8bbf7c1f35530e6571de4acf1cfb8430d464ba36",
+      "mode": "100644",
+      "bytes": 5138
+    },
+    {
+      "path": "src/kvasir/refine-models/logs/p64/p64_predict_log.log",
+      "sha": "6d99b760dc6f54ddfd02dd929b4ded67d23c814e",
+      "mode": "100644",
+      "bytes": 458
+    },
+    {
+      "path": "src/kvasir/refine-models/loss.py",
+      "sha": "e8d849d1ad6890eb9d3e8db787bd4d7309b3f172",
+      "mode": "100644",
+      "bytes": 4917
+    },
+    {
+      "path": "src/kvasir/refine-models/metrics.py",
+      "sha": "9091961c6c147fc4b7503512bba3bc063a50f88e",
+      "mode": "100644",
+      "bytes": 4462
+    },
+    {
+      "path": "src/kvasir/refine-models/network.py",
+      "sha": "3629f9b088686e6c1babd096f6bc57f51a4245e5",
+      "mode": "100644",
+      "bytes": 50505
+    },
+    {
+      "path": "src/kvasir/refine-models/predict.py",
+      "sha": "4f30ab668a8bb6b2a9eb378e97e39e34d14aa076",
+      "mode": "100644",
+      "bytes": 6729
+    },
+    {
+      "path": "src/kvasir/refine-models/train.py",
+      "sha": "27f98269f9565629293e24925e5a85cf7849fef1",
+      "mode": "100644",
+      "bytes": 10923
+    },
+    {
+      "path": "src/kvasir/refine-models/utils.py",
+      "sha": "64a6beccb69cb7fd2961333754f3f9dae8589038",
+      "mode": "100644",
+      "bytes": 6024
+    },
+    {
+      "path": "src/kvasir/seg-models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/kvasir/seg-models/__pycache__/data_process.cpython-38.pyc",
+      "sha": "8d377e39e3f9870ad1d1f998147e46ed4a22d817",
+      "mode": "100644",
+      "bytes": 10510
+    },
+    {
+      "path": "src/kvasir/seg-models/__pycache__/metrics.cpython-38.pyc",
+      "sha": "161d6e405ef1f8c897b396380b10c815cbce37d0",
+      "mode": "100644",
+      "bytes": 2581
+    },
+    {
+      "path": "src/kvasir/seg-models/calculate_base_miou.py",
+      "sha": "6aef6073c75fa4bebe692749a8d30b50e1384776",
+      "mode": "100644",
+      "bytes": 2421
+    },
+    {
+      "path": "src/kvasir/seg-models/data_process.py",
+      "sha": "6152763928121b29d58ad44e75f621eab1d878d6",
+      "mode": "100644",
+      "bytes": 13648
+    },
+    {
+      "path": "src/kvasir/seg-models/generate_aux_training_data.py",
+      "sha": "f9eb71ada9e6262e894c82ded5e00752044bbd58",
+      "mode": "100644",
+      "bytes": 4082
+    },
+    {
+      "path": "src/kvasir/seg-models/generate_rst.py",
+      "sha": "73091de8d2a7a07fa994df59544d8673e402ad5d",
+      "mode": "100644",
+      "bytes": 1884
+    },
+    {
+      "path": "src/kvasir/seg-models/logs/resunetplusplus/resunetplusplus_miou_log.log",
+      "sha": "0332dd2c8bff99e576fca687d685617825727aad",
+      "mode": "100644",
+      "bytes": 258
+    },
+    {
+      "path": "src/kvasir/seg-models/metrics.py",
+      "sha": "1ca197e0b2e4d5a5fc3905bc33ac9d278c8676dc",
+      "mode": "100644",
+      "bytes": 2503
+    },
+    {
+      "path": "src/kvasir/seg-models/networks/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/kvasir/seg-models/networks/__pycache__/__init__.cpython-38.pyc",
+      "sha": "faa07a79303e68c078c3a5c80f169310a2975ee2",
+      "mode": "100644",
+      "bytes": 226
+    },
+    {
+      "path": "src/kvasir/seg-models/networks/__pycache__/resunetplusplus.cpython-38.pyc",
+      "sha": "0d84d0e7bb720ea4f5b435cf6cce2840b674f406",
+      "mode": "100644",
+      "bytes": 6919
+    },
+    {
+      "path": "src/kvasir/seg-models/networks/resunetplusplus.py",
+      "sha": "aa13d24f9c10a886eaf4f749483af477c981d9b7",
+      "mode": "100644",
+      "bytes": 7514
+    },
+    {
+      "path": "src/kvasir/seg-models/train.py",
+      "sha": "0ce3fa6341ebcf168e0627e8d916d56e3d1833bb",
+      "mode": "100644",
+      "bytes": 6952
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
