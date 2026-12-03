@@ -1,0 +1,6 @@
+Original source: https://github.com/uzh-rpg/svit
+Resolved source: https://github.com/uzh-rpg/svit
+Imported upstream SHA: d2472c13e667f4ef4c098898faec2e6cbe6c8e01
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
