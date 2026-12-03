@@ -1,0 +1,6 @@
+Original source: https://github.com/stamatisalex/OVeNet
+Resolved source: https://github.com/stamatisalex/OVeNet
+Imported upstream SHA: d1d5935b15b0ce6686358e14966f23d2ff9105e3
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

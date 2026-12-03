@@ -1,0 +1,666 @@
+{
+  "folder": "OVeNet",
+  "repo": "stamatisalex/OVeNet",
+  "resolved_repo": "stamatisalex/OVeNet",
+  "status": "imported",
+  "upstream_commit": "d1d5935b15b0ce6686358e14966f23d2ff9105e3",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "02c9889beb462d58e8a04512796ff00101d2ef3cb6b693cd8db22e692297d54b",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 107,
+  "code_file_count": 59,
+  "source_bytes": 2827656,
+  "example_file": "hubconf.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore.swp",
+      "sha": "9353badd19a311422798de666a3c2f6850151b82",
+      "mode": "100644",
+      "bytes": 12288
+    },
+    {
+      "path": "LICENSE",
+      "sha": "4291ff6055df71ef9e770bf599a1ff62b54230d9",
+      "mode": "100644",
+      "bytes": 1362
+    },
+    {
+      "path": "Process_Commands.txt",
+      "sha": "14a876ab3f3f7cfadc45003100812471ca24e680",
+      "mode": "100644",
+      "bytes": 536
+    },
+    {
+      "path": "README.md",
+      "sha": "111645a88a4dc0f0ec160cd8ed2eea2ac9dd051e",
+      "mode": "100644",
+      "bytes": 6505
+    },
+    {
+      "path": "experiments/acdc/seg_hrnet_ocr_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484.yaml",
+      "sha": "5e05b65a8a4bbb1a55658b26e9f2282b2a525a82",
+      "mode": "100644",
+      "bytes": 1697
+    },
+    {
+      "path": "experiments/acdc/seg_offset_hrnet_ocr_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484.yaml",
+      "sha": "a9971267b040e84a57908c983c910d23a0ec5ea3",
+      "mode": "100644",
+      "bytes": 2553
+    },
+    {
+      "path": "experiments/acdc/seg_offset_hrnet_ocr_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484_freezed.yaml",
+      "sha": "1855c29902ff38a4efc034345615cf012af4ee63",
+      "mode": "100644",
+      "bytes": 2535
+    },
+    {
+      "path": "experiments/ade20k/seg_hrnet_ocr_w48_520x520_ohem_sgd_lr2e-2_wd1e-4_bs_16_epoch120.yaml",
+      "sha": "0bd8f1a358900ed07f06f7c06f5d2cb3c29131c9",
+      "mode": "100644",
+      "bytes": 1717
+    },
+    {
+      "path": "experiments/ade20k/seg_hrnet_ocr_w48_520x520_ohem_sgd_lr2e-2_wd1e-4_bs_16_epoch120_paddle.yaml",
+      "sha": "826414189a82f54a1ca581aa69bee64dc348be02",
+      "mode": "100644",
+      "bytes": 1738
+    },
+    {
+      "path": "experiments/ade20k/seg_hrnet_ocr_w48_520x520_ohem_sgd_lr2e-2_wd1e-4_bs_16_epoch120_paddle_pretrained.yaml",
+      "sha": "66fb38122e006116eb26042944e8ce30824508f9",
+      "mode": "100644",
+      "bytes": 1739
+    },
+    {
+      "path": "experiments/ade20k/seg_hrnet_w48_520x520_ohem_sgd_lr2e-2_wd1e-4_bs_16_epoch120.yaml",
+      "sha": "4118c2d91cae3fe139878a3159dd8fa348f80189",
+      "mode": "100644",
+      "bytes": 1684
+    },
+    {
+      "path": "experiments/ade20k/seg_hrnet_w48_520x520_ohem_sgd_lr2e-2_wd1e-4_bs_16_epoch120_paddle.yaml",
+      "sha": "ba58516eefa30f57c16cab0d52c6d81d0caa973a",
+      "mode": "100644",
+      "bytes": 1706
+    },
+    {
+      "path": "experiments/ade20k/seg_hrnet_w48_520x520_sgd_lr2e-2_wd1e-4_bs_16_epoch120.yaml",
+      "sha": "4fd412e8b4b209f1593315de3a11e1dc0923099b",
+      "mode": "100644",
+      "bytes": 1685
+    },
+    {
+      "path": "experiments/ade20k/seg_ovenet_hrnet_ocr_w48_train_520x520_sgd_lr1e-2_wd1e-4_bs_16_epoch120.yaml",
+      "sha": "e0c297a80e81d14a923bc305bc0167885039b116",
+      "mode": "100644",
+      "bytes": 2551
+    },
+    {
+      "path": "experiments/ade20k/seg_ovenet_hrnet_ocr_w48_train_520x520_sgd_lr1e-2_wd1e-4_bs_16_epoch120_paddle.yaml",
+      "sha": "4d5a3edd310b7a46f9e3863835e3cb20ae8a48ba",
+      "mode": "100644",
+      "bytes": 2556
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_ocr_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_16_epoch484_paddle.yaml",
+      "sha": "167ac7715abd0f621d220558e1fa5de7be526a3b",
+      "mode": "100644",
+      "bytes": 1742
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_ocr_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_8_epoch484.yaml",
+      "sha": "d9f19182991f10f0ba7057402dc8ef69fe73f3eb",
+      "mode": "100644",
+      "bytes": 1716
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_ocr_w48_trainval_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484.yaml",
+      "sha": "480402c2ed2f4131b3da12ab4979734c07bec913",
+      "mode": "100644",
+      "bytes": 1715
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484.yaml",
+      "sha": "024705e1ce6ca292095cbe2cc14fb95152ef326b",
+      "mode": "100644",
+      "bytes": 1720
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484_paddle.yaml",
+      "sha": "ebb00600957c8454ccc9518be24662554ba7724e",
+      "mode": "100644",
+      "bytes": 1708
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_16_epoch484_paddle.yaml",
+      "sha": "cf23a1253acf376d4ffb3a1aed9e5e6ec82b31d0",
+      "mode": "100644",
+      "bytes": 1707
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_w48_train_ohem_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484.yaml",
+      "sha": "fdbb21675cbf1c4d028d11f895e0e33193aea87a",
+      "mode": "100644",
+      "bytes": 1688
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_w48_trainval_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484x2.yaml",
+      "sha": "9c1c2d89f5ca7eb2f00c8865fb4cebeba1699aec",
+      "mode": "100644",
+      "bytes": 1776
+    },
+    {
+      "path": "experiments/cityscapes/seg_hrnet_w48_trainval_ohem_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484x2.yaml",
+      "sha": "613c709037047b2d2de02cc7a94fe40fe26b2407",
+      "mode": "100644",
+      "bytes": 1775
+    },
+    {
+      "path": "experiments/cityscapes/seg_offset_hrnet_ocr_w48_train_512x1024_sgd_lr1e-2_wd5e-4_bs_12_epoch484.yaml",
+      "sha": "288362239287b9b87d65f60cb739af3ffe643d26",
+      "mode": "100644",
+      "bytes": 2579
+    },
+    {
+      "path": "experiments/cocostuff/seg_hrnet_ocr_w48_520x520_ohem_sgd_lr1e-3_wd1e-4_bs_16_epoch110.yaml",
+      "sha": "fb4db9c1909890b55b6e52a02d694a3c239560b0",
+      "mode": "100644",
+      "bytes": 1795
+    },
+    {
+      "path": "experiments/cocostuff/seg_hrnet_ocr_w48_520x520_ohem_sgd_lr1e-3_wd1e-4_bs_16_epoch110_paddle.yaml",
+      "sha": "7cf1bfbc03b23398be68dc0af6b9d06b287b2777",
+      "mode": "100644",
+      "bytes": 1819
+    },
+    {
+      "path": "experiments/cocostuff/seg_hrnet_w48_520x520_ohem_sgd_lr1e-3_wd1e-4_bs_16_epoch110.yaml",
+      "sha": "d951b5d26726d5e3b94ae32b6167582792e1cc7e",
+      "mode": "100644",
+      "bytes": 1756
+    },
+    {
+      "path": "experiments/cocostuff/seg_hrnet_w48_520x520_ohem_sgd_lr1e-3_wd1e-4_bs_16_epoch110_paddle.yaml",
+      "sha": "c11085866ffcf5a252f59b60168eec2128ce6135",
+      "mode": "100644",
+      "bytes": 1780
+    },
+    {
+      "path": "experiments/cocostuff/seg_hrnet_w48_520x520_sgd_lr1e-3_wd1e-4_bs_16_epoch110.yaml",
+      "sha": "24b8c717eb774fa690aa053e72d7c07b9e620bc0",
+      "mode": "100644",
+      "bytes": 1757
+    },
+    {
+      "path": "experiments/lip/seg_hrnet_ocr_w48_473x473_sgd_lr7e-3_wd5e-4_bs_40_epoch150.yaml",
+      "sha": "ec7ec25ae65abb5c0686464ef52ef5fa4721d2d2",
+      "mode": "100644",
+      "bytes": 1721
+    },
+    {
+      "path": "experiments/lip/seg_hrnet_w48_473x473_sgd_lr7e-3_wd5e-4_bs_40_epoch150.yaml",
+      "sha": "d0983dc7c653d7fd7961c24906c43306b28810e9",
+      "mode": "100644",
+      "bytes": 1694
+    },
+    {
+      "path": "experiments/lip/seg_hrnet_w48_473x473_sgd_lr7e-3_wd5e-4_bs_40_epoch150_paddle.yaml",
+      "sha": "557dfda0f0521c9e32ae8d4e6b182c632a49de4e",
+      "mode": "100644",
+      "bytes": 1701
+    },
+    {
+      "path": "experiments/pascal_ctx/seg_hrnet_ocr_w48_520x520_sgd_lr1e-3_wd1e-4_bs_16_epoch200.yaml",
+      "sha": "f27a86c639b9602eb0ec6601828cc19d18a98ce4",
+      "mode": "100644",
+      "bytes": 1781
+    },
+    {
+      "path": "experiments/pascal_ctx/seg_hrnet_ocr_w48_cls60_520x520_sgd_lr1e-3_wd1e-4_bs_16_epoch200.yaml",
+      "sha": "21ce39c0d0b115e63b271e8addb8d9552679b432",
+      "mode": "100644",
+      "bytes": 1741
+    },
+    {
+      "path": "experiments/pascal_ctx/seg_hrnet_w48_cls59_520x520_sgd_lr1e-3_wd1e-4_bs_16_epoch200.yaml",
+      "sha": "8f05697f7477b9ea4ee7b4696fb2ca150d6ba2df",
+      "mode": "100644",
+      "bytes": 1725
+    },
+    {
+      "path": "experiments/pascal_ctx/seg_hrnet_w48_cls59_520x520_sgd_lr1e-3_wd1e-4_bs_16_epoch200_paddle.yaml",
+      "sha": "d2469563aa8a1301078e881941045e1ec4a6abcd",
+      "mode": "100644",
+      "bytes": 1779
+    },
+    {
+      "path": "experiments/pascal_voc/seg_hrnet_ocr_w48_520x520_ohem_sgd_lr2e-2_wd1e-4_bs_16_epoch484.yaml",
+      "sha": "755ecd422e36ff3a91ddb4adb92b0f7d3b7c312a",
+      "mode": "100644",
+      "bytes": 1729
+    },
+    {
+      "path": "experiments/pascal_voc/seg_hrnet_ocr_w48_520x520_sgd_lr1e-3_wd1e-4_bs_16_epoch200.yaml",
+      "sha": "5bfc414b530f45bdb54afecd42ee72634ae6962a",
+      "mode": "100644",
+      "bytes": 1741
+    },
+    {
+      "path": "figures/OCR.PNG",
+      "sha": "4b72e990fd559ff19bd91756b08475cff30b5aa9",
+      "mode": "100644",
+      "bytes": 65653
+    },
+    {
+      "path": "figures/SegmentationTransformerOCR.png",
+      "sha": "c9b4258a4be5cd4dda357412064e38974d786b12",
+      "mode": "100644",
+      "bytes": 70063
+    },
+    {
+      "path": "figures/SegmentationTransformerOCR1.png",
+      "sha": "64c8afde6e6327a1dc87ea137d286fc936e98dea",
+      "mode": "100644",
+      "bytes": 34635
+    },
+    {
+      "path": "figures/SegmentationTransformerOCR2.png",
+      "sha": "3970817d6a49295c3e4cf97b995914a61a20cdc2",
+      "mode": "100644",
+      "bytes": 13239
+    },
+    {
+      "path": "figures/seg-hrnet.png",
+      "sha": "30bde155daad20df1442e780ea03e359984d359f",
+      "mode": "100644",
+      "bytes": 117969
+    },
+    {
+      "path": "hubconf.py",
+      "sha": "cabb4b8a1234cf89b148ad66b431710a19f6a1ee",
+      "mode": "100644",
+      "bytes": 861
+    },
+    {
+      "path": "images/git.png",
+      "sha": "2ff778592a60af4861f2c4dbd4f8e16bd14c7a4e",
+      "mode": "100644",
+      "bytes": 315504
+    },
+    {
+      "path": "images/main_pipeline.png",
+      "sha": "3625f9c3a158d11deb3ac025aceb66409dc78015",
+      "mode": "100644",
+      "bytes": 786478
+    },
+    {
+      "path": "lib/config/__init__.py",
+      "sha": "eec7c2d57b94a1fff5f3af445959378441f9c2cf",
+      "mode": "100644",
+      "bytes": 478
+    },
+    {
+      "path": "lib/config/default.py",
+      "sha": "966a2235168bba915c3e7674df20a7e40a7b44a9",
+      "mode": "100644",
+      "bytes": 3214
+    },
+    {
+      "path": "lib/config/hrnet_config.py",
+      "sha": "6edfcc58971184219c713c18e186cd9b40257cf4",
+      "mode": "100644",
+      "bytes": 3668
+    },
+    {
+      "path": "lib/config/models.py",
+      "sha": "46ae2a3babec5cb48901ba1edf4db75e1abef465",
+      "mode": "100644",
+      "bytes": 1672
+    },
+    {
+      "path": "lib/core/criterion.py",
+      "sha": "a6b0d7a0fef02bec84420a89bd749eefe9788271",
+      "mode": "100644",
+      "bytes": 5285
+    },
+    {
+      "path": "lib/core/flow_vis.py",
+      "sha": "9e084af73760c4c6d95b105cd6c132ae0d61dd72",
+      "mode": "100644",
+      "bytes": 4219
+    },
+    {
+      "path": "lib/core/function.py",
+      "sha": "2730090063916d157336e9b012376164f10dc7c8",
+      "mode": "100644",
+      "bytes": 15610
+    },
+    {
+      "path": "lib/datasets/__init__.py",
+      "sha": "1e5a06cc6db5ae93994fe84d711b15a8ea4686ba",
+      "mode": "100644",
+      "bytes": 619
+    },
+    {
+      "path": "lib/datasets/acdc.py",
+      "sha": "f50278f76f4335323320d53f4daf0b05dbf5fcc5",
+      "mode": "100644",
+      "bytes": 12112
+    },
+    {
+      "path": "lib/datasets/ade20k.py",
+      "sha": "038f878bb23db80e409c156e6646c54ce329448e",
+      "mode": "100644",
+      "bytes": 13047
+    },
+    {
+      "path": "lib/datasets/base_dataset.py",
+      "sha": "8f09c55e5b582db3f0a9983dd806d10ed2c730eb",
+      "mode": "100644",
+      "bytes": 14092
+    },
+    {
+      "path": "lib/datasets/cityscapes.py",
+      "sha": "ac03987debb9ffcd048593592ed1d81db4934e06",
+      "mode": "100644",
+      "bytes": 9476
+    },
+    {
+      "path": "lib/datasets/cocostuff.py",
+      "sha": "a0b6f63a5dc717c82da8885af83dc4b9b0fded45",
+      "mode": "100644",
+      "bytes": 4921
+    },
+    {
+      "path": "lib/datasets/lip.py",
+      "sha": "dd35fc1c787e660afaa41302aaed16d8cea7cda4",
+      "mode": "100644",
+      "bytes": 5486
+    },
+    {
+      "path": "lib/datasets/pascal_ctx.py",
+      "sha": "fccd4d710eb067db41f5e0cf154915bff490c6a3",
+      "mode": "100644",
+      "bytes": 3808
+    },
+    {
+      "path": "lib/models/__init__.py",
+      "sha": "b383ba567b9b8c4ce7c6877ba7a4aeb3153af1f4",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "lib/models/bn_helper.py",
+      "sha": "4c8538ecd280da9d67d3600bc0abcebc9318b2df",
+      "mode": "100644",
+      "bytes": 349
+    },
+    {
+      "path": "lib/models/functions_plane.py",
+      "sha": "400096a58258a7e1e3d087fbb46e21e38f48a1b1",
+      "mode": "100644",
+      "bytes": 686
+    },
+    {
+      "path": "lib/models/hrnet.py",
+      "sha": "6981eb05149633f59ae5fccf49c0c72360580390",
+      "mode": "100644",
+      "bytes": 21632
+    },
+    {
+      "path": "lib/models/seg_hrnet.py",
+      "sha": "e396178b0eb0763ce1197c355e2be1c942e175b6",
+      "mode": "100644",
+      "bytes": 18879
+    },
+    {
+      "path": "lib/models/seg_hrnet_ocr.py",
+      "sha": "9facabf8da890610de20e2b50b7612e67b3710c7",
+      "mode": "100644",
+      "bytes": 39160
+    },
+    {
+      "path": "lib/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lib/utils/coloring.py",
+      "sha": "2898aa65fed3bd7c97a329108c6fe9c557b9e86d",
+      "mode": "100644",
+      "bytes": 4944
+    },
+    {
+      "path": "lib/utils/distributed.py",
+      "sha": "537325b416e570e4054825c9d77287938f5502fa",
+      "mode": "100644",
+      "bytes": 606
+    },
+    {
+      "path": "lib/utils/modelsummary.py",
+      "sha": "48af67d249774dbc07bbe64bd1bf9d3a41d4207c",
+      "mode": "100644",
+      "bytes": 4817
+    },
+    {
+      "path": "lib/utils/utils.py",
+      "sha": "e3bba19696ed3f160049c4088f3ba1e1ac88254b",
+      "mode": "100644",
+      "bytes": 5262
+    },
+    {
+      "path": "lib_old/config/__init__.py",
+      "sha": "eec7c2d57b94a1fff5f3af445959378441f9c2cf",
+      "mode": "100644",
+      "bytes": 478
+    },
+    {
+      "path": "lib_old/config/default.py",
+      "sha": "eb7b512239c462bc1cfb73e3683633df761d138a",
+      "mode": "100644",
+      "bytes": 3094
+    },
+    {
+      "path": "lib_old/config/hrnet_config.py",
+      "sha": "6edfcc58971184219c713c18e186cd9b40257cf4",
+      "mode": "100644",
+      "bytes": 3668
+    },
+    {
+      "path": "lib_old/config/models.py",
+      "sha": "46ae2a3babec5cb48901ba1edf4db75e1abef465",
+      "mode": "100644",
+      "bytes": 1672
+    },
+    {
+      "path": "lib_old/core/criterion.py",
+      "sha": "bec236b7addabe6bf6b208e3220be6ffcb7d4afe",
+      "mode": "100644",
+      "bytes": 3815
+    },
+    {
+      "path": "lib_old/core/function.py",
+      "sha": "39abeb27d2d5df8e44398e25d023462d0b53aaa0",
+      "mode": "100644",
+      "bytes": 8199
+    },
+    {
+      "path": "lib_old/datasets/__init__.py",
+      "sha": "13998f20e8e3355bd208815a8d0e7a2174b0600b",
+      "mode": "100644",
+      "bytes": 667
+    },
+    {
+      "path": "lib_old/datasets/acdc.py",
+      "sha": "02c5cf02192bb94058bccf4a567ca79c1aab1bf3",
+      "mode": "100644",
+      "bytes": 13492
+    },
+    {
+      "path": "lib_old/datasets/ade20k.py",
+      "sha": "fef7a0971b1b78350ce07e15d59514268ce93d60",
+      "mode": "100644",
+      "bytes": 11173
+    },
+    {
+      "path": "lib_old/datasets/base_dataset.py",
+      "sha": "b7f5469deaf4f8cf239b4cf8159ebddaa30886cc",
+      "mode": "100644",
+      "bytes": 10806
+    },
+    {
+      "path": "lib_old/datasets/cityscapes.py",
+      "sha": "66cf4343b261d325e41c5c631348d550075c2611",
+      "mode": "100644",
+      "bytes": 8441
+    },
+    {
+      "path": "lib_old/datasets/cocostuff.py",
+      "sha": "7fc37884883428cb8002dd516d4275ecf1022b60",
+      "mode": "100644",
+      "bytes": 4918
+    },
+    {
+      "path": "lib_old/datasets/lip.py",
+      "sha": "dd35fc1c787e660afaa41302aaed16d8cea7cda4",
+      "mode": "100644",
+      "bytes": 5486
+    },
+    {
+      "path": "lib_old/datasets/pascal_ctx.py",
+      "sha": "bcb3aa19e4bfebda7677c2d529a98b7b86789539",
+      "mode": "100644",
+      "bytes": 3836
+    },
+    {
+      "path": "lib_old/datasets/pascal_voc.py",
+      "sha": "00c25ea6f2b2bd597141d99fa31244e41538013f",
+      "mode": "100644",
+      "bytes": 4109
+    },
+    {
+      "path": "lib_old/models/__init__.py",
+      "sha": "b383ba567b9b8c4ce7c6877ba7a4aeb3153af1f4",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "lib_old/models/bn_helper.py",
+      "sha": "4c8538ecd280da9d67d3600bc0abcebc9318b2df",
+      "mode": "100644",
+      "bytes": 349
+    },
+    {
+      "path": "lib_old/models/hrnet.py",
+      "sha": "6981eb05149633f59ae5fccf49c0c72360580390",
+      "mode": "100644",
+      "bytes": 21632
+    },
+    {
+      "path": "lib_old/models/seg_hrnet.py",
+      "sha": "e396178b0eb0763ce1197c355e2be1c942e175b6",
+      "mode": "100644",
+      "bytes": 18879
+    },
+    {
+      "path": "lib_old/models/seg_hrnet_ocr.py",
+      "sha": "da19d2369e06e76db22bf2f4929fafd4b59905aa",
+      "mode": "100644",
+      "bytes": 26818
+    },
+    {
+      "path": "lib_old/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lib_old/utils/distributed.py",
+      "sha": "537325b416e570e4054825c9d77287938f5502fa",
+      "mode": "100644",
+      "bytes": 606
+    },
+    {
+      "path": "lib_old/utils/modelsummary.py",
+      "sha": "48af67d249774dbc07bbe64bd1bf9d3a41d4207c",
+      "mode": "100644",
+      "bytes": 4817
+    },
+    {
+      "path": "lib_old/utils/utils.py",
+      "sha": "fee803ffca1f5f35e20c988ad9da5d5c13f16696",
+      "mode": "100644",
+      "bytes": 4378
+    },
+    {
+      "path": "local_log.txt",
+      "sha": "5913078b3b5e42f401c21ced5758f88c6899ee82",
+      "mode": "100644",
+      "bytes": 945055
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "3b71f9f0bf3f5911c86cd203106482ea26564e7b",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "run_dist.sh",
+      "sha": "8ef755e3b3cc14e68c2cf0a53554461e7e5ef767",
+      "mode": "100644",
+      "bytes": 270
+    },
+    {
+      "path": "run_local.sh",
+      "sha": "00fe1f4ff06fd26147a0116196da016c0c9e8526",
+      "mode": "100644",
+      "bytes": 369
+    },
+    {
+      "path": "tools/_init_paths.py",
+      "sha": "07170d6670c1934d2f46afa76b1ec196f7db23a4",
+      "mode": "100644",
+      "bytes": 591
+    },
+    {
+      "path": "tools/test.py",
+      "sha": "38d3a94d87c5dca38a4a8310d8a2c1099605eb4e",
+      "mode": "100644",
+      "bytes": 4980
+    },
+    {
+      "path": "tools/train.py",
+      "sha": "1e556bd8126d1595ae9a77664a3b42d7da7f0ae3",
+      "mode": "100644",
+      "bytes": 12588
+    },
+    {
+      "path": "tools_old/_init_paths.py",
+      "sha": "07170d6670c1934d2f46afa76b1ec196f7db23a4",
+      "mode": "100644",
+      "bytes": 591
+    },
+    {
+      "path": "tools_old/test.py",
+      "sha": "1f978092e0ee2a68bce636fc45a2b18410de2343",
+      "mode": "100644",
+      "bytes": 4697
+    },
+    {
+      "path": "tools_old/train.py",
+      "sha": "ce36070c42f50fd549df2beca60116aede98e47f",
+      "mode": "100644",
+      "bytes": 12269
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
