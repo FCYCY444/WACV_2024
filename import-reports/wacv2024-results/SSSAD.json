@@ -1,0 +1,733 @@
+{
+  "folder": "SSSAD",
+  "repo": "RbtJhs/SSSAD",
+  "resolved_repo": "RbtJhs/SSSAD",
+  "status": "imported",
+  "upstream_commit": "321fbb7a18ca2d7ec34e8ae00866a5e748d85aef",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "8e31657fd7aaf0731dba38e008250dfe7f1fca1213f20853388b5df4b7abf414",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 117,
+  "code_file_count": 70,
+  "source_bytes": 872581,
+  "example_file": "evalCOCO.py",
+  "omitted": [
+    {
+      "path": "thirdparty/mmdetection",
+      "sha": "31c84958f54287a8be2b99cbf87a6dcf12e57753",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "8085ca7314835ebbe494aaf09f06d816a01b1ff9",
+      "mode": "100644",
+      "bytes": 1066
+    },
+    {
+      "path": "Makefile",
+      "sha": "af9acdeac1ba07dc30dd6bca03fced73a6f85dfc",
+      "mode": "100644",
+      "bytes": 485
+    },
+    {
+      "path": "README.md",
+      "sha": "a369ef6fc4087398cc2d8eac6b25a6d4a6348348",
+      "mode": "100644",
+      "bytes": 3733
+    },
+    {
+      "path": "configs/baseline/base.py",
+      "sha": "9e8550e772e1bb0339fad36132e12b13318187e5",
+      "mode": "100644",
+      "bytes": 3532
+    },
+    {
+      "path": "configs/baseline/faster_rcnn_r101_caffe_fpn_coco_full_720k.py",
+      "sha": "e7be3993d08209361fa1744321ed4fc92c12f077",
+      "mode": "100644",
+      "bytes": 501
+    },
+    {
+      "path": "configs/baseline/faster_rcnn_r50_caffe_fpn_coco_full_720k.py",
+      "sha": "fbf7922dbae9c5e7cd60d7df16b398a0ac3df24b",
+      "mode": "100644",
+      "bytes": 349
+    },
+    {
+      "path": "configs/baseline/faster_rcnn_r50_caffe_fpn_coco_partial_180k.py",
+      "sha": "333719b2d64667379229f97a1b5cdceb58647e50",
+      "mode": "100644",
+      "bytes": 851
+    },
+    {
+      "path": "configs/soft_teacher/base.py",
+      "sha": "65af57f5a0693c80cdf91a77f95cb0ff6e4c220c",
+      "mode": "100644",
+      "bytes": 8790
+    },
+    {
+      "path": "configs/soft_teacher/soft_teacher_faster_rcnn_r101_caffe_fpn_coco_full_1080k.py",
+      "sha": "9878ac476d09cca64d73ea527bed2c686b1b9848",
+      "mode": "100644",
+      "bytes": 329
+    },
+    {
+      "path": "configs/soft_teacher/soft_teacher_faster_rcnn_r50_caffe_fpn_coco_180k.py",
+      "sha": "2f7ead2377da384504e619d73533bef7d0cd7bbf",
+      "mode": "100644",
+      "bytes": 1237
+    },
+    {
+      "path": "configs/soft_teacher/soft_teacher_faster_rcnn_r50_caffe_fpn_coco_full_1440k.py",
+      "sha": "772441bb32ea0cf1b2fae941e5233982eab44f06",
+      "mode": "100644",
+      "bytes": 193
+    },
+    {
+      "path": "configs/soft_teacher/soft_teacher_faster_rcnn_r50_caffe_fpn_coco_full_720k.py",
+      "sha": "66e7a064bfbd8e77501c0a24bf93c52f6296a51d",
+      "mode": "100644",
+      "bytes": 693
+    },
+    {
+      "path": "demo/image_demo.py",
+      "sha": "7bc790aa518f5af0941bfd5240aceceae9b3f68c",
+      "mode": "100644",
+      "bytes": 3509
+    },
+    {
+      "path": "evalCOCO.py",
+      "sha": "0c133ff828bdcd0e7a75cea2bb04b8736d1df689",
+      "mode": "100644",
+      "bytes": 1029
+    },
+    {
+      "path": "evalTreeAttention.py",
+      "sha": "dfe3a32ec64070440ae83aa49423362d94fc8d66",
+      "mode": "100644",
+      "bytes": 2282
+    },
+    {
+      "path": "gen_TreeAttentionGt.py",
+      "sha": "c89fc6fb8d7dea510ccd8ba18eed0dc16e6d5b77",
+      "mode": "100644",
+      "bytes": 4552
+    },
+    {
+      "path": "gen_TreeAttentionGt.sh",
+      "sha": "a5329e14ff8aaa04d5f8ad6054975abd593a545b",
+      "mode": "100644",
+      "bytes": 459
+    },
+    {
+      "path": "image_demo.py",
+      "sha": "f7b282ae9324caf800bf109eef93730c76c5de1a",
+      "mode": "100644",
+      "bytes": 4085
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "ceba148c97a9f898f8e119c7b25011faaa51578c",
+      "mode": "100644",
+      "bytes": 83
+    },
+    {
+      "path": "resources/pipeline.png",
+      "sha": "74f146683a3de28cf436eefb79a38097ec2c3bef",
+      "mode": "100644",
+      "bytes": 505743
+    },
+    {
+      "path": "setup.py",
+      "sha": "cd88f3849264601f6c272625a0ace7bd6f66b1d2",
+      "mode": "100644",
+      "bytes": 3554
+    },
+    {
+      "path": "ssod.egg-info/PKG-INFO",
+      "sha": "ddb33dcfc73bb0c9e934fdbfc39e742856d8b5aa",
+      "mode": "100644",
+      "bytes": 224
+    },
+    {
+      "path": "ssod.egg-info/SOURCES.txt",
+      "sha": "3fb462c0cf9d5da2e064e39ee4622e9b161f6e4c",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "ssod.egg-info/dependency_links.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "ssod.egg-info/not-zip-safe",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "ssod.egg-info/requires.txt",
+      "sha": "2b4ab48a015db8b3cbbe9e451c91701412043596",
+      "mode": "100644",
+      "bytes": 18
+    },
+    {
+      "path": "ssod.egg-info/top_level.txt",
+      "sha": "fb71f90d0ae57e6eb782541f6defe0f0f3c3d9d1",
+      "mode": "100644",
+      "bytes": 5
+    },
+    {
+      "path": "ssod/__init__.py",
+      "sha": "aed4fa323c2c8001593fdfdcd878a21718800167",
+      "mode": "100644",
+      "bytes": 22
+    },
+    {
+      "path": "ssod/__pycache__/__init__.cpython-38.pyc",
+      "sha": "3e049798a3c66a69fec9e2578944e207586f5c04",
+      "mode": "100644",
+      "bytes": 166
+    },
+    {
+      "path": "ssod/apis/__init__.py",
+      "sha": "f87a80d8f47b762e8795e5cfff2792e4aef0f477",
+      "mode": "100644",
+      "bytes": 136
+    },
+    {
+      "path": "ssod/apis/__pycache__/__init__.cpython-38.pyc",
+      "sha": "e20adcd12ef100d1c56a6e498a82c43de2cc1a1e",
+      "mode": "100644",
+      "bytes": 280
+    },
+    {
+      "path": "ssod/apis/__pycache__/inference.cpython-38.pyc",
+      "sha": "82f68a20f3c61a3cbae9bf2ef979576675be95ab",
+      "mode": "100644",
+      "bytes": 2403
+    },
+    {
+      "path": "ssod/apis/__pycache__/train.cpython-38.pyc",
+      "sha": "7005603ba1f30bfd332da04fba0a54a53f28881f",
+      "mode": "100644",
+      "bytes": 4691
+    },
+    {
+      "path": "ssod/apis/inference.py",
+      "sha": "6761dd0bee3da8c0295bf0803904ba08e9ae724e",
+      "mode": "100644",
+      "bytes": 2762
+    },
+    {
+      "path": "ssod/apis/train.py",
+      "sha": "b8bf516e12454d95bac76c3299621dec0a4d6970",
+      "mode": "100644",
+      "bytes": 6946
+    },
+    {
+      "path": "ssod/core/__init__.py",
+      "sha": "f7a82a1c58672aa888a8b3eba65f754605d1e347",
+      "mode": "100644",
+      "bytes": 31
+    },
+    {
+      "path": "ssod/core/__pycache__/__init__.cpython-38.pyc",
+      "sha": "7c7d6c7bcbb9f31a3541a17e098f99e9096facac",
+      "mode": "100644",
+      "bytes": 189
+    },
+    {
+      "path": "ssod/core/masks/__init__.py",
+      "sha": "c410fc686627c3f97c18c64d2d61d345cbc37a85",
+      "mode": "100644",
+      "bytes": 36
+    },
+    {
+      "path": "ssod/core/masks/__pycache__/__init__.cpython-38.pyc",
+      "sha": "fbe8cd214708fb2aa5998d99f496bd9e89b608cf",
+      "mode": "100644",
+      "bytes": 200
+    },
+    {
+      "path": "ssod/core/masks/__pycache__/structures.cpython-38.pyc",
+      "sha": "2a4f9eaeadee902ca2089d60d14f917f16073f55",
+      "mode": "100644",
+      "bytes": 1928
+    },
+    {
+      "path": "ssod/core/masks/structures.py",
+      "sha": "045d04a638a7af4eed026dba80d38d73a7bab418",
+      "mode": "100644",
+      "bytes": 2157
+    },
+    {
+      "path": "ssod/datasets/__init__.py",
+      "sha": "726976c3ea6f80cf8c3da00d07a4709269472daf",
+      "mode": "100644",
+      "bytes": 393
+    },
+    {
+      "path": "ssod/datasets/__pycache__/__init__.cpython-38.pyc",
+      "sha": "ba8d52981ceeed4f89c6cb065f9d1219f896471e",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "ssod/datasets/__pycache__/builder.cpython-38.pyc",
+      "sha": "c7394376e359a2692c3ce096e3da8192c9d0279a",
+      "mode": "100644",
+      "bytes": 5004
+    },
+    {
+      "path": "ssod/datasets/__pycache__/dataset_wrappers.cpython-38.pyc",
+      "sha": "4da21aa2d3b5861098d82ecb67a4cc5da311c78a",
+      "mode": "100644",
+      "bytes": 1003
+    },
+    {
+      "path": "ssod/datasets/__pycache__/pseudo_coco.cpython-38.pyc",
+      "sha": "588bad858b619c92590936883c86881d358c3162",
+      "mode": "100644",
+      "bytes": 2901
+    },
+    {
+      "path": "ssod/datasets/builder.py",
+      "sha": "1c02d5460a4d4784219ca82ba6e987205d16105f",
+      "mode": "100644",
+      "bytes": 6323
+    },
+    {
+      "path": "ssod/datasets/dataset_wrappers.py",
+      "sha": "6fd3bcc1e68acf722b02aafb012c13c7f44b4305",
+      "mode": "100644",
+      "bytes": 443
+    },
+    {
+      "path": "ssod/datasets/pipelines/__init__.py",
+      "sha": "a0efbc36094ce5eee259e9fc2b42d89e2676a79d",
+      "mode": "100644",
+      "bytes": 50
+    },
+    {
+      "path": "ssod/datasets/pipelines/__pycache__/__init__.cpython-38.pyc",
+      "sha": "3572192ed6770d4394780b844f998cdd848b8f94",
+      "mode": "100644",
+      "bytes": 209
+    },
+    {
+      "path": "ssod/datasets/pipelines/__pycache__/formatting.cpython-38.pyc",
+      "sha": "bdd60f5bdd4870c2ada49c890d52ca1b0b41bf73",
+      "mode": "100644",
+      "bytes": 2859
+    },
+    {
+      "path": "ssod/datasets/pipelines/__pycache__/geo_utils.cpython-38.pyc",
+      "sha": "061c4a1e67fbc6ede5383e5f3d0e176fbcb654ca",
+      "mode": "100644",
+      "bytes": 3219
+    },
+    {
+      "path": "ssod/datasets/pipelines/__pycache__/rand_aug.cpython-38.pyc",
+      "sha": "436d6005cda7110815d4703cb43d9d0b060b6ac2",
+      "mode": "100644",
+      "bytes": 29702
+    },
+    {
+      "path": "ssod/datasets/pipelines/formatting.py",
+      "sha": "4f1bd3c9803e2b422f3b6dc4689d252edd8cb362",
+      "mode": "100644",
+      "bytes": 2644
+    },
+    {
+      "path": "ssod/datasets/pipelines/geo_utils.py",
+      "sha": "b628f88a2fd123f9a16a094db7813f2a2fa153c6",
+      "mode": "100644",
+      "bytes": 3319
+    },
+    {
+      "path": "ssod/datasets/pipelines/rand_aug.py",
+      "sha": "140a4dcf602547ef9c0f2f7d4a6521083b1501e8",
+      "mode": "100644",
+      "bytes": 34137
+    },
+    {
+      "path": "ssod/datasets/pseudo_coco.py",
+      "sha": "6db16662a700e89927a8b2ecd2fe4aa594919aaf",
+      "mode": "100644",
+      "bytes": 2516
+    },
+    {
+      "path": "ssod/datasets/samplers/__init__.py",
+      "sha": "5bdc2259ad0146e810286d026b441dd613446ea2",
+      "mode": "100644",
+      "bytes": 117
+    },
+    {
+      "path": "ssod/datasets/samplers/__pycache__/__init__.cpython-38.pyc",
+      "sha": "1ace8b2088264700e2f9b2d24426a03baed80a42",
+      "mode": "100644",
+      "bytes": 256
+    },
+    {
+      "path": "ssod/datasets/samplers/__pycache__/semi_sampler.cpython-38.pyc",
+      "sha": "613fd78d12e0ee6f37f9e4e4dac69dc7621028bf",
+      "mode": "100644",
+      "bytes": 5088
+    },
+    {
+      "path": "ssod/datasets/samplers/semi_sampler.py",
+      "sha": "89b0b078194ef39a029b1f4dfb83c2358ea85b8f",
+      "mode": "100644",
+      "bytes": 7878
+    },
+    {
+      "path": "ssod/models/__init__.py",
+      "sha": "8e811cfe001772ce5e0716ee799d1650e592c7b6",
+      "mode": "100644",
+      "bytes": 37
+    },
+    {
+      "path": "ssod/models/__pycache__/__init__.cpython-38.pyc",
+      "sha": "b101293435b8bbc3bf6b8e359c902a1db6d65232",
+      "mode": "100644",
+      "bytes": 198
+    },
+    {
+      "path": "ssod/models/__pycache__/multi_stream_detector.cpython-38.pyc",
+      "sha": "48f67582be9b13d140e6ee79f4a4919b4148d1bb",
+      "mode": "100644",
+      "bytes": 2793
+    },
+    {
+      "path": "ssod/models/__pycache__/soft_teacher.cpython-38.pyc",
+      "sha": "eea1ebb16ec555431a7c3ec127049404597b6763",
+      "mode": "100644",
+      "bytes": 16363
+    },
+    {
+      "path": "ssod/models/multi_stream_detector.py",
+      "sha": "38e8b29604346fc09455169c65ae96ed50a98206",
+      "mode": "100644",
+      "bytes": 2233
+    },
+    {
+      "path": "ssod/models/soft_teacher.py",
+      "sha": "1f53c2528156cc845b7017c52b45a7a0c183fc51",
+      "mode": "100644",
+      "bytes": 19006
+    },
+    {
+      "path": "ssod/models/utils/__init__.py",
+      "sha": "5b1fb55fe8955587161acbca986d008d68d3811c",
+      "mode": "100644",
+      "bytes": 52
+    },
+    {
+      "path": "ssod/models/utils/__pycache__/__init__.cpython-38.pyc",
+      "sha": "c179bc6f574fc2471a74f648c49acf1d57151024",
+      "mode": "100644",
+      "bytes": 227
+    },
+    {
+      "path": "ssod/models/utils/__pycache__/bbox_utils.cpython-38.pyc",
+      "sha": "7c8d849b7e896f76350af9d7829c72392c7a4f81",
+      "mode": "100644",
+      "bytes": 6780
+    },
+    {
+      "path": "ssod/models/utils/bbox_utils.py",
+      "sha": "a811d8091c1ea1a42a40fdf189de350ce86d005d",
+      "mode": "100644",
+      "bytes": 8148
+    },
+    {
+      "path": "ssod/utils/__init__.py",
+      "sha": "3b5f2e4bb82481390f815aa74907d32c7ac4a508",
+      "mode": "100644",
+      "bytes": 540
+    },
+    {
+      "path": "ssod/utils/__pycache__/__init__.cpython-38.pyc",
+      "sha": "8ee0ef17b27f01fa2bc1a2b995b9458a299c7c1c",
+      "mode": "100644",
+      "bytes": 631
+    },
+    {
+      "path": "ssod/utils/__pycache__/logger.cpython-38.pyc",
+      "sha": "d2a9178176142830c5bb042e0a5e2a766585d534",
+      "mode": "100644",
+      "bytes": 4813
+    },
+    {
+      "path": "ssod/utils/__pycache__/patch.cpython-38.pyc",
+      "sha": "5725839a108f62edf1ef4c1f81603bc00819c03a",
+      "mode": "100644",
+      "bytes": 2383
+    },
+    {
+      "path": "ssod/utils/__pycache__/signature.cpython-38.pyc",
+      "sha": "a063cfd124c529bb8f44fc3a66dd1e6d2cbc178b",
+      "mode": "100644",
+      "bytes": 344
+    },
+    {
+      "path": "ssod/utils/__pycache__/structure_utils.cpython-38.pyc",
+      "sha": "0272f5f50ba05e3e93eeea1ca87a82509bc11db2",
+      "mode": "100644",
+      "bytes": 6488
+    },
+    {
+      "path": "ssod/utils/__pycache__/vars.cpython-38.pyc",
+      "sha": "290ad8087724a1de22550a1fdf4f1443ddebcf5f",
+      "mode": "100644",
+      "bytes": 1569
+    },
+    {
+      "path": "ssod/utils/exts/__init__.py",
+      "sha": "306fb0f36b371a73311bf8033804ab824b926764",
+      "mode": "100644",
+      "bytes": 61
+    },
+    {
+      "path": "ssod/utils/exts/__pycache__/__init__.cpython-38.pyc",
+      "sha": "7250726c56fa70cd80f367ff318fc37ce8a9600b",
+      "mode": "100644",
+      "bytes": 225
+    },
+    {
+      "path": "ssod/utils/exts/__pycache__/optimizer_constructor.cpython-38.pyc",
+      "sha": "c1f55d679d89b260fcd8a75ef9729f4c363b2598",
+      "mode": "100644",
+      "bytes": 3268
+    },
+    {
+      "path": "ssod/utils/exts/optimizer_constructor.py",
+      "sha": "999e16c1594ec6563c57027db77c82e3658ce066",
+      "mode": "100644",
+      "bytes": 5163
+    },
+    {
+      "path": "ssod/utils/hooks/__init__.py",
+      "sha": "38e2cc3641bae9c1398d1c84cc99ed7e1dba0339",
+      "mode": "100644",
+      "bytes": 359
+    },
+    {
+      "path": "ssod/utils/hooks/__pycache__/__init__.cpython-38.pyc",
+      "sha": "3eacaa2097fdb89d9d57ef4ccb7aec6086832241",
+      "mode": "100644",
+      "bytes": 477
+    },
+    {
+      "path": "ssod/utils/hooks/__pycache__/evaluation.cpython-38.pyc",
+      "sha": "3b00ec6df79cc8c5dfc142e57b02223ca8f7a412",
+      "mode": "100644",
+      "bytes": 1787
+    },
+    {
+      "path": "ssod/utils/hooks/__pycache__/mean_teacher.cpython-38.pyc",
+      "sha": "b84f03c8bcad551380b842835f2030009b4ffd84",
+      "mode": "100644",
+      "bytes": 2321
+    },
+    {
+      "path": "ssod/utils/hooks/__pycache__/submodules_evaluation.cpython-38.pyc",
+      "sha": "ed90b75d2ec084399a1592087af3b3fe541af525",
+      "mode": "100644",
+      "bytes": 3421
+    },
+    {
+      "path": "ssod/utils/hooks/__pycache__/weight_adjust.cpython-38.pyc",
+      "sha": "d8778f4d14d666e20be0c98013365e171b44e703",
+      "mode": "100644",
+      "bytes": 1370
+    },
+    {
+      "path": "ssod/utils/hooks/__pycache__/weights_summary.cpython-38.pyc",
+      "sha": "1c1eccc1b88b9349689a860f41946a47416d79a4",
+      "mode": "100644",
+      "bytes": 2980
+    },
+    {
+      "path": "ssod/utils/hooks/evaluation.py",
+      "sha": "e0e6689f24d8964ca4be6c3bb872ae10563f1c71",
+      "mode": "100644",
+      "bytes": 2247
+    },
+    {
+      "path": "ssod/utils/hooks/mean_teacher.py",
+      "sha": "be71dab4af4ef2a8b709bf0059c1be9e4ae4ee78",
+      "mode": "100644",
+      "bytes": 2283
+    },
+    {
+      "path": "ssod/utils/hooks/submodules_evaluation.py",
+      "sha": "4e2e1600911a988f7e9ff09b5c32d883bd44c378",
+      "mode": "100644",
+      "bytes": 4468
+    },
+    {
+      "path": "ssod/utils/hooks/weight_adjust.py",
+      "sha": "c8746855e3602996ccd0246abaaa5e32334360a5",
+      "mode": "100644",
+      "bytes": 1045
+    },
+    {
+      "path": "ssod/utils/hooks/weights_summary.py",
+      "sha": "11dbd611d01706cc0d81c5dcd682c4f2e69ee107",
+      "mode": "100644",
+      "bytes": 2954
+    },
+    {
+      "path": "ssod/utils/logger.py",
+      "sha": "d4e050becdffa0e09613dcf4322f37b82d39261f",
+      "mode": "100644",
+      "bytes": 5204
+    },
+    {
+      "path": "ssod/utils/patch.py",
+      "sha": "3c74225606eaf5bdf34de8bf33bcd50b761c18d0",
+      "mode": "100644",
+      "bytes": 2491
+    },
+    {
+      "path": "ssod/utils/signature.py",
+      "sha": "abe83e0211a1980d4f506b8843b7188c6bd41fbd",
+      "mode": "100644",
+      "bytes": 130
+    },
+    {
+      "path": "ssod/utils/structure_utils.py",
+      "sha": "fc480677b321e1843fe0812d2b7ce6bbeeb5090e",
+      "mode": "100644",
+      "bytes": 4345
+    },
+    {
+      "path": "ssod/utils/vars.py",
+      "sha": "49da8fdef9932072a28ea405a29caa743ca71401",
+      "mode": "100644",
+      "bytes": 1076
+    },
+    {
+      "path": "ssod/version.py",
+      "sha": "8d885d2e27c76d8efe0580a80b93c0aae24ef8d0",
+      "mode": "100644",
+      "bytes": 49
+    },
+    {
+      "path": "test_SoftTeacher.py",
+      "sha": "939246693c00a55f586976384e239a1b6cdadf96",
+      "mode": "100644",
+      "bytes": 9542
+    },
+    {
+      "path": "test_TreeAttention.py",
+      "sha": "9728cde407c14058200c7b6caaccdfdd53f527ad",
+      "mode": "100644",
+      "bytes": 4480
+    },
+    {
+      "path": "tileImgs.py",
+      "sha": "262a3f455e71556c77e1d708b1f3aa49edc325e4",
+      "mode": "100644",
+      "bytes": 7530
+    },
+    {
+      "path": "tileImgs.sh",
+      "sha": "6a623ccb481c1dec8a874097b3c956efff38652c",
+      "mode": "100644",
+      "bytes": 1143
+    },
+    {
+      "path": "tileImgsUnlabeled.py",
+      "sha": "0e0fb2ab144ceee2c1c68836f92d37927551a4ee",
+      "mode": "100644",
+      "bytes": 5297
+    },
+    {
+      "path": "tileImgsUnlabeled_TreeAttention.py",
+      "sha": "da6ed03354393f2fc5e724e48e42f7c5af087f55",
+      "mode": "100644",
+      "bytes": 6083
+    },
+    {
+      "path": "tools/dataset/prepare_coco_data.sh",
+      "sha": "ce4304d01f3fafbdc046aa0b8b43b7b451cf0f9d",
+      "mode": "100644",
+      "bytes": 1367
+    },
+    {
+      "path": "tools/dataset/semi_coco.py",
+      "sha": "b2b30460ecf650b4032f1a0bfb611e0676d4ebad",
+      "mode": "100644",
+      "bytes": 4794
+    },
+    {
+      "path": "tools/dataset/semi_coco.sh",
+      "sha": "2d28e673769eca07733aacfbcd91e0b7dd3920a8",
+      "mode": "100644",
+      "bytes": 223
+    },
+    {
+      "path": "tools/dist_test.sh",
+      "sha": "3c74ec6ecd1f08049a3234f2562f8be7107ed6ec",
+      "mode": "100755",
+      "bytes": 272
+    },
+    {
+      "path": "tools/dist_train.sh",
+      "sha": "f5f677675d62dffefac2372d79053b419d2a4e41",
+      "mode": "100755",
+      "bytes": 259
+    },
+    {
+      "path": "tools/dist_train_partially.sh",
+      "sha": "465d3b33741ec3bd40cedd1172fe8bfc85a67658",
+      "mode": "100644",
+      "bytes": 708
+    },
+    {
+      "path": "tools/misc/browse_dataset.py",
+      "sha": "041f98c252b8d7ed272d38a035491f4e624fcaf9",
+      "mode": "100644",
+      "bytes": 5583
+    },
+    {
+      "path": "tools/test.py",
+      "sha": "a36971e58dcce0559cd1be502f7fecfaccf8426c",
+      "mode": "100644",
+      "bytes": 9741
+    },
+    {
+      "path": "tools/train.py",
+      "sha": "0467cb3c249c599ee50b13e95b887b6c472e1b61",
+      "mode": "100644",
+      "bytes": 7684
+    },
+    {
+      "path": "train.sh",
+      "sha": "f4f4f0d618bc19eff9542d431d9882e7ffeea86c",
+      "mode": "100644",
+      "bytes": 86
+    },
+    {
+      "path": "training_TreeAttention.py",
+      "sha": "1d3fa7e07ee23ff71eb5e8ba6ccdd61fad7ea81f",
+      "mode": "100644",
+      "bytes": 8377
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

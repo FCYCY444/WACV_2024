@@ -1,0 +1,6 @@
+Original source: https://github.com/RbtJhs/SSSAD
+Resolved source: https://github.com/RbtJhs/SSSAD
+Imported upstream SHA: 321fbb7a18ca2d7ec34e8ae00866a5e748d85aef
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
