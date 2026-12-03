@@ -1,0 +1,6 @@
+Original source: https://github.com/jsleeg98/NuSPM
+Resolved source: https://github.com/jsleeg98/NuSPM
+Imported upstream SHA: 62041c6a5710ae7bd77e4cf05bc1614e87054c34
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

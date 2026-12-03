@@ -1,0 +1,192 @@
+{
+  "folder": "NuSPM",
+  "repo": "jsleeg98/NuSPM",
+  "resolved_repo": "jsleeg98/NuSPM",
+  "status": "imported",
+  "upstream_commit": "62041c6a5710ae7bd77e4cf05bc1614e87054c34",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "14329eeeb96dcd6dd58c9625aaeb415cbe43d919934be9636ad8797dfd0e556a",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 28,
+  "code_file_count": 23,
+  "source_bytes": 2310971,
+  "example_file": "CLS/PruneHandler.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "68bc17f9ff2104a9d7b6777058bb4c343ca72609",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "CLS/PruneHandler.py",
+      "sha": "22ac8fd811cecab8fd137d34a009aa53bc4ab166",
+      "mode": "100644",
+      "bytes": 26715
+    },
+    {
+      "path": "CLS/image_classification/__init__.py",
+      "sha": "86926c7129861a19eebe180bd97123c3b25e664d",
+      "mode": "100644",
+      "bytes": 762
+    },
+    {
+      "path": "CLS/image_classification/autoaugment.py",
+      "sha": "4abd02d007ce2fb3ac1da5d5dd95da60ff821c90",
+      "mode": "100644",
+      "bytes": 6079
+    },
+    {
+      "path": "CLS/image_classification/dataloaders.py",
+      "sha": "1466fe987c7a00a6b4563667a597ee38a2693731",
+      "mode": "100644",
+      "bytes": 17874
+    },
+    {
+      "path": "CLS/image_classification/gpu_affinity.py",
+      "sha": "7fec67b4f41d7f9df73f7a0b1d8a054315d55d6f",
+      "mode": "100644",
+      "bytes": 15247
+    },
+    {
+      "path": "CLS/image_classification/logger.py",
+      "sha": "054fa2ff721ddd3f4bc408cb79271256885e9d86",
+      "mode": "100644",
+      "bytes": 15838
+    },
+    {
+      "path": "CLS/image_classification/mixup.py",
+      "sha": "b135f336c403dda62b0917a3ec117031ebf84aed",
+      "mode": "100644",
+      "bytes": 2086
+    },
+    {
+      "path": "CLS/image_classification/models/__init__.py",
+      "sha": "310a55764012870084669b5648233932bf2edbc0",
+      "mode": "100644",
+      "bytes": 1031
+    },
+    {
+      "path": "CLS/image_classification/models/common.py",
+      "sha": "213d8ba696320994386f89053eef52ee93daaf0b",
+      "mode": "100644",
+      "bytes": 10076
+    },
+    {
+      "path": "CLS/image_classification/models/efficientnet.py",
+      "sha": "2f4f807e79930cd534422d7e19fc2b05d1a33664",
+      "mode": "100644",
+      "bytes": 19975
+    },
+    {
+      "path": "CLS/image_classification/models/entrypoints.py",
+      "sha": "554b07f6556c3396fd44c1e1273a3f1d3d507409",
+      "mode": "100644",
+      "bytes": 4767
+    },
+    {
+      "path": "CLS/image_classification/models/model.py",
+      "sha": "d2e277a0b1c73264d2907fbfb706935ecd97c93e",
+      "mode": "100644",
+      "bytes": 5398
+    },
+    {
+      "path": "CLS/image_classification/models/resnet.py",
+      "sha": "4a4ee629f6d8f9f6d470bf5c60c643ee8c45e7b3",
+      "mode": "100644",
+      "bytes": 27086
+    },
+    {
+      "path": "CLS/image_classification/optimizers.py",
+      "sha": "f3f8ad771f588624e2f24410a9fc90a53e5ee772",
+      "mode": "100644",
+      "bytes": 4687
+    },
+    {
+      "path": "CLS/image_classification/quantization.py",
+      "sha": "b144ea8691a07ba46ad923f91939077c509e5cbb",
+      "mode": "100644",
+      "bytes": 4699
+    },
+    {
+      "path": "CLS/image_classification/smoothing.py",
+      "sha": "4c8a51d2c1cc3941d462584c3e28e7168d0f653e",
+      "mode": "100644",
+      "bytes": 1364
+    },
+    {
+      "path": "CLS/image_classification/training.py",
+      "sha": "404adc7c48d46e682df403f126b4e57f1ccaa4da",
+      "mode": "100644",
+      "bytes": 29135
+    },
+    {
+      "path": "CLS/image_classification/utils.py",
+      "sha": "4b550334fa242cc8b58f4b8a764da2ca66560644",
+      "mode": "100644",
+      "bytes": 5611
+    },
+    {
+      "path": "CLS/main.py",
+      "sha": "d7f61e33728ccc84ea10bce5df82537df518c0a2",
+      "mode": "100644",
+      "bytes": 22966
+    },
+    {
+      "path": "CLS/multiproc.py",
+      "sha": "6e21b338f74f9d08396ac110fb20451d942f4168",
+      "mode": "100644",
+      "bytes": 7250
+    },
+    {
+      "path": "CLS/reconfigure.py",
+      "sha": "90e9a93e4c8b6468e3908f550caf877cf7c32834",
+      "mode": "100644",
+      "bytes": 9080
+    },
+    {
+      "path": "CLS/scripts/extract_ILSVRC.sh",
+      "sha": "2c90ef5ad5276aec2f0706f41119d17155a7ffaf",
+      "mode": "100644",
+      "bytes": 2646
+    },
+    {
+      "path": "CLS/scripts/train.sh",
+      "sha": "f9ddf7398bbc372f8e9cbb89b1610f928b377202",
+      "mode": "100644",
+      "bytes": 548
+    },
+    {
+      "path": "Figures/Overall method.jpg",
+      "sha": "526f7c7cf8236fc031adfa55264de81f54bc33b0",
+      "mode": "100644",
+      "bytes": 2005642
+    },
+    {
+      "path": "Figures/macs_acc_gragh.png",
+      "sha": "f7a78d42137a2fd0d9f0203b2538ba33ba8a51cf",
+      "mode": "100644",
+      "bytes": 57796
+    },
+    {
+      "path": "LICENSE",
+      "sha": "e64f79c396c0fd18b37c6e277070e1828f893859",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "README.md",
+      "sha": "dcac42414dc007fa2a017f77b4ed6fb9e03d0304",
+      "mode": "100644",
+      "bytes": 2465
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
