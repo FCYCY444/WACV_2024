@@ -1,0 +1,6 @@
+Original source: https://github.com/Ruxie189/WSS_POLE
+Resolved source: https://github.com/Ruxie189/WSS_POLE
+Imported upstream SHA: 094f19b1fc10be4a962627e18a19ddf4fe34f0a3
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

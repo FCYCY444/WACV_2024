@@ -1,0 +1,834 @@
+{
+  "folder": "WSS_POLE",
+  "repo": "Ruxie189/WSS_POLE",
+  "resolved_repo": "Ruxie189/WSS_POLE",
+  "status": "imported",
+  "upstream_commit": "094f19b1fc10be4a962627e18a19ddf4fe34f0a3",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "3a6067c9200a1894f85ac72dee7484713f3d8b023e76ccc2f4405e335066976c",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 135,
+  "code_file_count": 53,
+  "source_bytes": 30630777,
+  "example_file": "clip_selection.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "68bc17f9ff2104a9d7b6777058bb4c343ca72609",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "LICENSE",
+      "sha": "2775e844490d87306cd0f61e0255dc6da3ecb09d",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha": "b69bb28795f043cb173b8e79b4a690a541b4be77",
+      "mode": "100644",
+      "bytes": 1238
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000032.npy",
+      "sha": "4427cf79489ce6c912bbc5500a7fe4f3f9b19fe6",
+      "mode": "100644",
+      "bytes": 1196097
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000039.npy",
+      "sha": "ccbe93a59ba080b00331b893b5c6da2db618857c",
+      "mode": "100644",
+      "bytes": 798086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000063.npy",
+      "sha": "663c8f715b1dfaf7d102932a863efc471baee555",
+      "mode": "100644",
+      "bytes": 1595097
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000121.npy",
+      "sha": "ed4d92372cf773cac7099048b7edc2e61d022faa",
+      "mode": "100644",
+      "bytes": 798086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000170.npy",
+      "sha": "dbef2e5daa02f839ae1523cc4a8ef0f81eb29ebd",
+      "mode": "100644",
+      "bytes": 1595090
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000241.npy",
+      "sha": "3a4010d739cf44da7191c2f42b5a1974a5f82b04",
+      "mode": "100644",
+      "bytes": 798082
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000243.npy",
+      "sha": "8cd018810c197490bd6dd14145003f64d0b99601",
+      "mode": "100644",
+      "bytes": 709086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000256.npy",
+      "sha": "479db637e74b12a20f204ace3b06166224cd01e6",
+      "mode": "100644",
+      "bytes": 730086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_000364.npy",
+      "sha": "74c40b0a6d71d5702eda48f7a9d09646ffb52a8a",
+      "mode": "100644",
+      "bytes": 1595097
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_001825.npy",
+      "sha": "1c2810b6ce73a90303bba04c05264f3a378da2bc",
+      "mode": "100644",
+      "bytes": 1595086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_001857.npy",
+      "sha": "9cad69064624d02194bdbf0775d48e33b0646cdd",
+      "mode": "100644",
+      "bytes": 1595086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_001872.npy",
+      "sha": "9541bd8a8e0d7f8cee1869adfafc92a18963b36f",
+      "mode": "100644",
+      "bytes": 798082
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_002281.npy",
+      "sha": "633e2eb57517edd41383ff2344fe027475ec8208",
+      "mode": "100644",
+      "bytes": 1013085
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_003451.npy",
+      "sha": "3d8af26b85de722f6279b65e7ec4d0e5a738bc9a",
+      "mode": "100644",
+      "bytes": 2833105
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_004951.npy",
+      "sha": "15fd5fbc193163273104262e80b4486bdd7f1740",
+      "mode": "100644",
+      "bytes": 798078
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_006477.npy",
+      "sha": "179c786ae6d128260e02c49197654d509527063f",
+      "mode": "100644",
+      "bytes": 1595086
+    },
+    {
+      "path": "assets/CAM_MASKS/2007_006900.npy",
+      "sha": "1827d672b60919a0fdef486cbe761dd001959d28",
+      "mode": "100644",
+      "bytes": 798078
+    },
+    {
+      "path": "assets/CAM_MASKS/2008_002069.npy",
+      "sha": "f6e6df69ef21d6c51cd390f4cd0136a9bd6d2e21",
+      "mode": "100644",
+      "bytes": 1595093
+    },
+    {
+      "path": "assets/COMBINED/2007_000032/class_0.jpg",
+      "sha": "e3a1b1ca58866242c67b43a66d6d234c8587ec06",
+      "mode": "100644",
+      "bytes": 11491
+    },
+    {
+      "path": "assets/COMBINED/2007_000032/class_14.jpg",
+      "sha": "8c27b8f8c2ec2b44e1bb466dc7ef52340b9b2468",
+      "mode": "100644",
+      "bytes": 6791
+    },
+    {
+      "path": "assets/COMBINED/2007_000039/class_19.jpg",
+      "sha": "290dcdab87c2e8877c7c641f950c6dabd26c64bb",
+      "mode": "100644",
+      "bytes": 15712
+    },
+    {
+      "path": "assets/COMBINED/2007_000063/class_11.jpg",
+      "sha": "0204f1305f501962f41292175b1ef3dd6da1a44e",
+      "mode": "100644",
+      "bytes": 15292
+    },
+    {
+      "path": "assets/COMBINED/2007_000063/class_8.jpg",
+      "sha": "5b7314bf6663abadae2d8c4ba0768bd4cae7fc8e",
+      "mode": "100644",
+      "bytes": 31393
+    },
+    {
+      "path": "assets/COMBINED/2007_000121/class_19.jpg",
+      "sha": "c48ee6c6162e36a707d37ce93349f2a7c5718172",
+      "mode": "100644",
+      "bytes": 24654
+    },
+    {
+      "path": "assets/COMBINED/2007_000170/class_14.jpg",
+      "sha": "8881cf119d17538df2b5e1486b863a01dc35261c",
+      "mode": "100644",
+      "bytes": 21942
+    },
+    {
+      "path": "assets/COMBINED/2007_000170/class_4.jpg",
+      "sha": "d78e6526bb62d6d48900601088aa4131909e13af",
+      "mode": "100644",
+      "bytes": 13121
+    },
+    {
+      "path": "assets/COMBINED/2007_000241/class_3.jpg",
+      "sha": "4a72639f8d610f3a00eb1305f86867999acfc391",
+      "mode": "100644",
+      "bytes": 24891
+    },
+    {
+      "path": "assets/COMBINED/2007_000243/class_0.jpg",
+      "sha": "e1cade3107973d7bf2258cb0fbed3a6d9b41677b",
+      "mode": "100644",
+      "bytes": 8156
+    },
+    {
+      "path": "assets/COMBINED/2007_000256/class_0.jpg",
+      "sha": "b2b47af181bf339f23f19001734e8feee4ee2b91",
+      "mode": "100644",
+      "bytes": 25180
+    },
+    {
+      "path": "assets/COMBINED/2007_000364/class_13.jpg",
+      "sha": "d52e02bc675912f9584f8f620e4233ac52b803bc",
+      "mode": "100644",
+      "bytes": 37376
+    },
+    {
+      "path": "assets/COMBINED/2007_000364/class_14.jpg",
+      "sha": "3d27b47ed91b9842ea536c8ed3f86d651c1973b5",
+      "mode": "100644",
+      "bytes": 12770
+    },
+    {
+      "path": "assets/COMBINED/2007_001825/class_11.jpg",
+      "sha": "c5f8ce0e4e535ab76f150c1796eb065898a51c4e",
+      "mode": "100644",
+      "bytes": 36476
+    },
+    {
+      "path": "assets/COMBINED/2007_001825/class_7.jpg",
+      "sha": "c747f951c12de94acfd0169c7cde475465de794d",
+      "mode": "100644",
+      "bytes": 14149
+    },
+    {
+      "path": "assets/COMBINED/2007_001857/class_14.jpg",
+      "sha": "156c20b5068ebd41a2323f2e407881ad27e8e7bb",
+      "mode": "100644",
+      "bytes": 26896
+    },
+    {
+      "path": "assets/COMBINED/2007_001857/class_6.jpg",
+      "sha": "8bf89a0f06a15410be46e61ea02e8d146d4a7234",
+      "mode": "100644",
+      "bytes": 27542
+    },
+    {
+      "path": "assets/COMBINED/2007_001872/class_16.jpg",
+      "sha": "12ef9273189bf16f808a967a27ef76d237d73f08",
+      "mode": "100644",
+      "bytes": 16445
+    },
+    {
+      "path": "assets/COMBINED/2007_002281/class_14.jpg",
+      "sha": "abd4d8ed2d080a01557eeb6f8be4f3608e01f0ad",
+      "mode": "100644",
+      "bytes": 10811
+    },
+    {
+      "path": "assets/COMBINED/2007_002281/class_6.jpg",
+      "sha": "436000bbeeb9ad8fe8b01a7ced6a59d45b55e56e",
+      "mode": "100644",
+      "bytes": 29980
+    },
+    {
+      "path": "assets/COMBINED/2007_003451/class_17.jpg",
+      "sha": "1f8d70674342917d6bebe04ad82116b1764b2fbb",
+      "mode": "100644",
+      "bytes": 8994
+    },
+    {
+      "path": "assets/COMBINED/2007_003451/class_19.jpg",
+      "sha": "02c65ee4a758ac6607f1836e376558e851c36638",
+      "mode": "100644",
+      "bytes": 15749
+    },
+    {
+      "path": "assets/COMBINED/2007_003451/class_4.jpg",
+      "sha": "5a5360f5946368abbc23cc0bb8712a6fedb4c9d4",
+      "mode": "100644",
+      "bytes": 9545
+    },
+    {
+      "path": "assets/COMBINED/2007_003451/class_8.jpg",
+      "sha": "0f598a7730da21632747a0c13ad8a24308ce268a",
+      "mode": "100644",
+      "bytes": 12819
+    },
+    {
+      "path": "assets/COMBINED/2007_004951/class_18.jpg",
+      "sha": "0f8ba723cf038908daf86b32928dd9eb0429600a",
+      "mode": "100644",
+      "bytes": 46781
+    },
+    {
+      "path": "assets/COMBINED/2007_006477/class_14.jpg",
+      "sha": "81e585dba471578e37c66d896e92c540023da3e5",
+      "mode": "100644",
+      "bytes": 29180
+    },
+    {
+      "path": "assets/COMBINED/2007_006477/class_8.jpg",
+      "sha": "3dc14ed1a83557450f018743ca34680d51287da2",
+      "mode": "100644",
+      "bytes": 17356
+    },
+    {
+      "path": "assets/COMBINED/2007_006900/class_6.jpg",
+      "sha": "64c1804aeae88e133a63030b5c46879f04c02aad",
+      "mode": "100644",
+      "bytes": 33111
+    },
+    {
+      "path": "assets/COMBINED/2008_002069/class_14.jpg",
+      "sha": "7455dab0a4552feded04461d256f878cf9e4b33a",
+      "mode": "100644",
+      "bytes": 37816
+    },
+    {
+      "path": "assets/COMBINED/2008_002069/class_19.jpg",
+      "sha": "735ed1541e91432ce0e6e94a38bd7013d899ac9a",
+      "mode": "100644",
+      "bytes": 5948
+    },
+    {
+      "path": "assets/GPT_v2_4.json",
+      "sha": "08156179aff4d6f0a149fed72c3c7c3887d39aac",
+      "mode": "100644",
+      "bytes": 751892
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000032.jpg",
+      "sha": "b111b5a0bece6b89630ef0c9ebdaab2c887474a4",
+      "mode": "100644",
+      "bytes": 54757
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000039.jpg",
+      "sha": "1a3b717acc6e3f803c96b92fe09c26977d8142ee",
+      "mode": "100644",
+      "bytes": 64668
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000063.jpg",
+      "sha": "2b7d3b8ad55a2e63c6db02fdcc85b6040ad9603b",
+      "mode": "100644",
+      "bytes": 126171
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000121.jpg",
+      "sha": "6a5012e62d2ac4162b02aa84d66209f5d4dc26b3",
+      "mode": "100644",
+      "bytes": 79911
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000170.jpg",
+      "sha": "6a5917d8ffdfcc08bf678a0de852b7ceeae0a84c",
+      "mode": "100644",
+      "bytes": 77994
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000241.jpg",
+      "sha": "7bf86c14d808dce06f9a23893249dd92140b1a25",
+      "mode": "100644",
+      "bytes": 81999
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000243.jpg",
+      "sha": "d0e9c5220ed12819e2c21bf840e3a7eff45e95e0",
+      "mode": "100644",
+      "bytes": 23509
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000256.jpg",
+      "sha": "269d18aff47b54ffb9269e099e28dc2fece0a125",
+      "mode": "100644",
+      "bytes": 67039
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_000364.jpg",
+      "sha": "b75878993ae05cc92282b73467f7813f56986a04",
+      "mode": "100644",
+      "bytes": 113514
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_001825.jpg",
+      "sha": "28ee447dfa85805470dde704e845b0a73e4ec0e9",
+      "mode": "100644",
+      "bytes": 106597
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_001857.jpg",
+      "sha": "58087f1f67740fb1d878caeee9204ca6f9948071",
+      "mode": "100644",
+      "bytes": 69782
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_001872.jpg",
+      "sha": "18824459d541a59a1821e9dd2b553b480c9360fa",
+      "mode": "100644",
+      "bytes": 92270
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_002281.jpg",
+      "sha": "b3d0b500b5b2b7ab26b34097915b2075083dee40",
+      "mode": "100644",
+      "bytes": 64172
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_003451.jpg",
+      "sha": "208edb7fa149802e2eb07f4302962f66643f24c3",
+      "mode": "100644",
+      "bytes": 62858
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_004951.jpg",
+      "sha": "4a707979bdee8a942bd15503393fd1056f885cf7",
+      "mode": "100644",
+      "bytes": 134150
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_006477.jpg",
+      "sha": "196dbfeb2c60fee6e226dc6411e2804cc40d8c90",
+      "mode": "100644",
+      "bytes": 146342
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2007_006900.jpg",
+      "sha": "1bd74160a5e40c1af0b4f504af73fbaa4fe78248",
+      "mode": "100644",
+      "bytes": 61473
+    },
+    {
+      "path": "assets/JPEG_IMAGES/2008_002069.jpg",
+      "sha": "4ef263de17e7f5cd2c2a766c3e837cb14103e6c4",
+      "mode": "100644",
+      "bytes": 119599
+    },
+    {
+      "path": "assets/WACV-24-1.png",
+      "sha": "36f4359dd2646e761d51bb89b589354373c2a308",
+      "mode": "100644",
+      "bytes": 1940420
+    },
+    {
+      "path": "clip_selection.py",
+      "sha": "1cf87302edd59487b5c68b3b5075c577bcb87b1c",
+      "mode": "100644",
+      "bytes": 33825
+    },
+    {
+      "path": "clip_tools/clip_adapter_utils.py",
+      "sha": "4cb41b4f192147b14cd49efd3b8b57785609a114",
+      "mode": "100644",
+      "bytes": 11363
+    },
+    {
+      "path": "clip_tools/clip_coop_adapter_utils.py",
+      "sha": "07e20f87510b770b9377761f6f6d0bc6b72d2294",
+      "mode": "100644",
+      "bytes": 8737
+    },
+    {
+      "path": "clip_tools/clip_coop_utils.py",
+      "sha": "9e92297d5707c1669e132b388ab2f0284e35f16a",
+      "mode": "100644",
+      "bytes": 11672
+    },
+    {
+      "path": "clip_tools/clip_defo_utils.py",
+      "sha": "af1678ec484cb9138b824583cad9c55b20728e19",
+      "mode": "100644",
+      "bytes": 12832
+    },
+    {
+      "path": "clip_tools/clip_loss.py",
+      "sha": "3a084e495c8ece38d0239426b57c2b4689af1851",
+      "mode": "100644",
+      "bytes": 9226
+    },
+    {
+      "path": "clip_tools/clip_utils.py",
+      "sha": "37eff90bb86e768f837737820a962a466a1e96b4",
+      "mode": "100644",
+      "bytes": 12481
+    },
+    {
+      "path": "imutils.py",
+      "sha": "25e453ac28d0f0bea3740c3b3b8e17f58218516f",
+      "mode": "100644",
+      "bytes": 5402
+    },
+    {
+      "path": "misc/calutils.py",
+      "sha": "10cdcbfd23b3fe0a4bf4f2b0af2deb0922ce8188",
+      "mode": "100644",
+      "bytes": 3477
+    },
+    {
+      "path": "misc/imutils.py",
+      "sha": "be27ff4a96aa7f4efa436b7f126274970d1c0dc5",
+      "mode": "100644",
+      "bytes": 8750
+    },
+    {
+      "path": "misc/indexing.py",
+      "sha": "8f10242bfdc72e720d4d1935563b2a7beb827499",
+      "mode": "100644",
+      "bytes": 5703
+    },
+    {
+      "path": "misc/pyutils.py",
+      "sha": "ab7e90350835b51f1bab110346b4994257187c52",
+      "mode": "100644",
+      "bytes": 2605
+    },
+    {
+      "path": "misc/torchutils.py",
+      "sha": "811b394f9a82108e4d234f22afc28e3ec8231ec0",
+      "mode": "100644",
+      "bytes": 2432
+    },
+    {
+      "path": "net/conformer_cam.py",
+      "sha": "507c1a53d95c7fd30e035373cfe02b0aae3bd504",
+      "mode": "100644",
+      "bytes": 13397
+    },
+    {
+      "path": "net/conformer_clims.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "net/mctformer_cam.py",
+      "sha": "c44e545db9ef3f5dc02d63d312f2c128b964f629",
+      "mode": "100644",
+      "bytes": 7603
+    },
+    {
+      "path": "net/mctformer_clims.py",
+      "sha": "3ff94deeaca570eece382dc570f8bf9336330db6",
+      "mode": "100644",
+      "bytes": 9958
+    },
+    {
+      "path": "net/mctformer_irn.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "net/resnet50.py",
+      "sha": "03099f2f7bf1e7a7f5b265a23f9dedb0ee94d822",
+      "mode": "100644",
+      "bytes": 4971
+    },
+    {
+      "path": "net/resnet50_aff.py",
+      "sha": "2e29f86b4494d6e91d962ee860094ef08fcd9424",
+      "mode": "100644",
+      "bytes": 4451
+    },
+    {
+      "path": "net/resnet50_cam.py",
+      "sha": "76872027f6b1031a321de54faf4e1e4124b025a5",
+      "mode": "100644",
+      "bytes": 5537
+    },
+    {
+      "path": "net/resnet50_cam_adapt.py",
+      "sha": "a60572b666249d628319c37a37a7b5a5bf6f9396",
+      "mode": "100644",
+      "bytes": 5988
+    },
+    {
+      "path": "net/resnet50_clims.py",
+      "sha": "20b805fbf8de53fa7b3fa8d6ca37a3b74cacbefb",
+      "mode": "100644",
+      "bytes": 9311
+    },
+    {
+      "path": "net/resnet50_clims_adapt.py",
+      "sha": "ea0dbf3ee327a300a2ecbe9f7e627e0e7f4ae1b5",
+      "mode": "100644",
+      "bytes": 9388
+    },
+    {
+      "path": "net/resnet50_irn.py",
+      "sha": "26108fb641c73af19d173d97ab6544432be03cce",
+      "mode": "100644",
+      "bytes": 8610
+    },
+    {
+      "path": "net/resnet50_v2.py",
+      "sha": "e643bd4ecc0c77c3061497173e271aeabd1865a9",
+      "mode": "100644",
+      "bytes": 4038
+    },
+    {
+      "path": "net/trans_utils.py",
+      "sha": "aa9c50f8e7e42926573980f30e5ebbf0bc66eb2a",
+      "mode": "100644",
+      "bytes": 10605
+    },
+    {
+      "path": "net/vision_transformer.py",
+      "sha": "f4e07a6ee531c08a8e1b2a5a900a51a3b13d2c83",
+      "mode": "100644",
+      "bytes": 15565
+    },
+    {
+      "path": "reqs.txt",
+      "sha": "3fc52a4b5b4549b5d8d60ac40ed3ddb9e61b7b70",
+      "mode": "100644",
+      "bytes": 148
+    },
+    {
+      "path": "run_CLIMS.sh",
+      "sha": "f1ba0e7f6d598cef49bc4f9959522618d070ecd5",
+      "mode": "100644",
+      "bytes": 3418
+    },
+    {
+      "path": "sim_test.ipynb",
+      "sha": "809c549d48ea2c15736467275f46a8d55fd6680f",
+      "mode": "100644",
+      "bytes": 153178
+    },
+    {
+      "path": "step/.train_clims.py.swo",
+      "sha": "0f6293b839a6021acfb756b0c7e7fd43807e2fb7",
+      "mode": "100644",
+      "bytes": 16384
+    },
+    {
+      "path": "step/cam_to_ir_label.py",
+      "sha": "daea851284abdcbcd5188f71d732f7f9e2dda77a",
+      "mode": "100644",
+      "bytes": 2487
+    },
+    {
+      "path": "step/eval_cam.py",
+      "sha": "72aaaf89818b609aa75c00dc61cad1095db8a2be",
+      "mode": "100644",
+      "bytes": 3245
+    },
+    {
+      "path": "step/eval_classifier.py",
+      "sha": "c8eda5d7014d15c65563a7952ca5d60787d4a7be",
+      "mode": "100644",
+      "bytes": 3887
+    },
+    {
+      "path": "step/eval_sem_seg.py",
+      "sha": "7218539cbac608d6012fa825a49bd465143ced0c",
+      "mode": "100644",
+      "bytes": 1112
+    },
+    {
+      "path": "step/make_cam.py",
+      "sha": "dc1a01ef2ba3d451740bf66ba8cd8c157e3c236d",
+      "mode": "100644",
+      "bytes": 4745
+    },
+    {
+      "path": "step/make_clims.py",
+      "sha": "45bf1c4ed0274cb7165a7eddea7964105661070f",
+      "mode": "100644",
+      "bytes": 6118
+    },
+    {
+      "path": "step/make_clims_adapt.py",
+      "sha": "8fe21f41ba9025557f46631902ccce15c9717a26",
+      "mode": "100644",
+      "bytes": 5547
+    },
+    {
+      "path": "step/make_clims_coop.py",
+      "sha": "9e2b9b6af4971b69626e453f6ad2c6da9c0210a9",
+      "mode": "100644",
+      "bytes": 5289
+    },
+    {
+      "path": "step/make_clims_coop_adapt.py",
+      "sha": "9e2b9b6af4971b69626e453f6ad2c6da9c0210a9",
+      "mode": "100644",
+      "bytes": 5289
+    },
+    {
+      "path": "step/make_clims_defo.py",
+      "sha": "9e2b9b6af4971b69626e453f6ad2c6da9c0210a9",
+      "mode": "100644",
+      "bytes": 5289
+    },
+    {
+      "path": "step/make_sem_seg_labels.py",
+      "sha": "6f46020c7b30b5aecd12ddf04df75d6cf27cfc5a",
+      "mode": "100644",
+      "bytes": 3203
+    },
+    {
+      "path": "step/make_vis.py",
+      "sha": "f15fae68a5a368b2f75982c57356337bc90fd8ab",
+      "mode": "100644",
+      "bytes": 3779
+    },
+    {
+      "path": "step/train_cam.py",
+      "sha": "830dc41878d9bc402982da9f1dc18719f2f104b5",
+      "mode": "100644",
+      "bytes": 5542
+    },
+    {
+      "path": "step/train_clims.py",
+      "sha": "e720ecb700f53ad6e5b1c0aae6a57f3d1c28c597",
+      "mode": "100644",
+      "bytes": 11588
+    },
+    {
+      "path": "step/train_clims_adapt.py",
+      "sha": "8facf44f1a226b666b1baaa7f746fd01bc9429ec",
+      "mode": "100644",
+      "bytes": 9497
+    },
+    {
+      "path": "step/train_clims_coop.py",
+      "sha": "ecb7cfc4d1422c6e72a8b2d308387927dc96c87c",
+      "mode": "100644",
+      "bytes": 9615
+    },
+    {
+      "path": "step/train_clims_coop_adapt.py",
+      "sha": "4e4d300700354d11270eb43b59bf1a1b15399178",
+      "mode": "100644",
+      "bytes": 10095
+    },
+    {
+      "path": "step/train_clims_defo.py",
+      "sha": "9c1ebc9a36f243421431ca3fd81b435d5edfc596",
+      "mode": "100644",
+      "bytes": 9441
+    },
+    {
+      "path": "step/train_irn.py",
+      "sha": "e60769a812be1c97a9f9a6f124daa2be49bbe6f8",
+      "mode": "100644",
+      "bytes": 5370
+    },
+    {
+      "path": "torch_utils.py",
+      "sha": "b3c4ff16f3287eced54c341049e2e447bc2c1768",
+      "mode": "100644",
+      "bytes": 3683
+    },
+    {
+      "path": "utils.py",
+      "sha": "31d76ac52b911aea2fa21c907790deb94248c3b3",
+      "mode": "100644",
+      "bytes": 17754
+    },
+    {
+      "path": "voc12/cls_labels.npy",
+      "sha": "f685ec90467e891f3d013d0be82b59db591dd891",
+      "mode": "100644",
+      "bytes": 2437767
+    },
+    {
+      "path": "voc12/dataloader.py",
+      "sha": "c37fb8d8595bb880cbd5a0d1865fab85b7cd9566",
+      "mode": "100644",
+      "bytes": 16232
+    },
+    {
+      "path": "voc12/make_cls_labels.py",
+      "sha": "32e17da14813d517ee223f6fb2b917e352cfb6d2",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "voc12/new_infer.txt",
+      "sha": "359921a6619438b8c392989c7a6332bf841e1af8",
+      "mode": "100644",
+      "bytes": 14352
+    },
+    {
+      "path": "voc12/new_infer_clims.txt",
+      "sha": "df0c8873e83270e17f1cf69a416e2d737b84488b",
+      "mode": "100644",
+      "bytes": 3204
+    },
+    {
+      "path": "voc12/new_train.txt",
+      "sha": "c9267fc617b9947cdd538c51a1522ef1fb259d9b",
+      "mode": "100644",
+      "bytes": 106860
+    },
+    {
+      "path": "voc12/new_train_clims.txt",
+      "sha": "a22a35529bf929aee795ee9cb7874f41c21459ff",
+      "mode": "100644",
+      "bytes": 19860
+    },
+    {
+      "path": "voc12/test.txt",
+      "sha": "cb1bdf76fdb32f19885d6c88f6ba0cbc2a34a7b8",
+      "mode": "100644",
+      "bytes": 17472
+    },
+    {
+      "path": "voc12/train.txt",
+      "sha": "7e9b6e0f53ed3842fa08b25f1e00570bc4efc50e",
+      "mode": "100644",
+      "bytes": 17568
+    },
+    {
+      "path": "voc12/train_aug.txt",
+      "sha": "f5b3dba4ffb4f527920c1fafee9e43ff854b9ffe",
+      "mode": "100644",
+      "bytes": 126984
+    },
+    {
+      "path": "voc12/val.txt",
+      "sha": "0c7a2f96b1d955021ba42c52e82ef74739f9871b",
+      "mode": "100644",
+      "bytes": 17388
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
